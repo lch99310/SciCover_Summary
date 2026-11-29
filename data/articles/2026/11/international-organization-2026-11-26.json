@@ -1,0 +1,41 @@
+{
+  "id": "international-organization-2026-11-26",
+  "journal": "International Organization",
+  "volume": "80",
+  "issue": "4",
+  "date": "2026-11-26",
+  "coverImage": {
+    "url": "",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "經貿交織是和平護欄，還是勒索陷阱？解開大國「去風險」的博弈算盤",
+      "en": "The Dependence Dilemma: How Strategic Derisking Can Secure Peace—or Accelerate War"
+    },
+    "summary": {
+      "zh": "【總結】長期以來，「貿易促進和平」被視為自由主義國際秩序的基石，然而在美中科技戰與全球供應鏈重組的當下，經濟依賴卻頻繁轉化為地緣脅迫的致命軟肋。本研究由政治學者 Benson、Dong 與 Smith 發表於《國際組織》（International Organization），提出了一個劃時代的動態博弈模型，首次在單一理論框架中融合了貿易的「和平機會成本」與「依賴威脅」。研究指出，國家並非因當前的依賴而開戰，而是害怕「未來的自己被勒索」——當預期依賴將迅速惡化時，弱勢方往往會發動預防性戰爭。為了逃避這場惡夢，大國普遍採取「去風險」（derisking）而非全面「脫鉤」，試圖精準限制敏感技術來重置未來槓桿；然而，去風險本身也是雙面刃，一旦它過度削弱了和平的經濟紅利，反而可能弄巧成拙、提前點燃戰火。\n\n【研究問題】傳統國際關係理論陷入了長達數十年的兩極爭端：商業自由主義強調貿易中斷的龐大代價能有效嚇阻戰爭；現實主義則反駁，不對稱的經貿依賴會成為強權壓迫的工具，甚至引發衝突。過去文獻的最大盲點在於將貿易視為外生給定的靜態狀態，既無法解釋為何依賴常導致脅迫卻極少真正爆發大戰，也無法剖析當代決策者為何集體倒向「去風險」這條中間路線。在美歐力推「小院高牆」、中國以稀土為反制籌碼的今天，國際體系面臨最關鍵的提問：在什麼條件下，經濟依存是維持和平的錨，又在何時會淪為誘發衝突的導火線？\n\n【研究方法】作者構建了一個無限期的動態完全訊息議程博弈模型（dynamic Markov perfect equilibrium model）。模型巧妙引入了兩個核心維度：其一是「動態調整成本」，當雙邊關係破裂時，高度依賴方必須耗費時間、資本重組替代供應鏈，這項成本會隨著長期專業化分工而呈指數型增長；其二是「戰時殘餘收益」，衡量衝突爆發後雙方仍可透過中立國或非管制領域保留的經貿份額。更重要的是，該模型將貿易政策內生化，賦予國家自主設定「去風險管制強度」（τ）的權利。透過精確的微積分邊際分析，作者推導出國家如何在「遏制未來依賴積累速度」與「保留當下商業紅利」之間權衡取捨，並利用反事實推演，量化去風險對戰爭爆發門檻的淨效應。\n\n【結果】研究揭示了三項顛覆性的核心發現。首先，靜態且穩定的依賴其實有利於和平，強國僅會藉此在談判桌上榨取讓步；真正的戰爭引信是依賴的「動態預期惡化」——當未來的脆弱性增長過大或速度過快時，弱勢方寧可承受當前較低的戰火代價發動「預防性戰爭」，也不願在未來淪為政治附庸。其次，歷史上因依賴而引發的戰爭之所以罕見，是因為理性領導人會以內生政策避險：當衝突總成本過高時選擇脫鉤，或在可控範圍內推行去風險。最後，研究證明「去風險」具有極度微妙的雙重效應：若它抑制依賴增長的效果大於其摧毀的貿易利潤，去風險便能化解承諾困境、守護和平；但若過度的出口管制和供應鏈割裂摧毀了過多經貿價值，大幅拉低了開戰的機會成本，去風險反而會把雙方直接推入衝突深淵。當前歐美針對中國稀土與先進晶片的針鋒相對，正是這場高危險博弈的現實縮影。",
+      "en": "**Summary:** For decades, the liberal tenet that economic interdependence guarantees peace has anchored global order, yet today's weaponized supply chains suggest that deep integration can also invite strategic extortion. In this groundbreaking study published in *International Organization*, political scientists Brett Benson, Haonan Dong, and Bradley Smith develop a unified dynamic bargaining model that reconciles these contradictory forces. They demonstrate that states do not fight over current trade vulnerabilities, but rather launch preventive wars to escape anticipated, catastrophic shifts in future dependence. To preempt such capitulation, forward-looking states adopt \"derisking\" as an equilibrium strategy—selectively curbing critical dependencies to blunt future leverage while preserving commercial gains. However, the authors reveal that derisking is a volatile double-edged sword: if poorly calibrated, the erosion of trade's opportunity costs can paradoxically accelerate the very wars it was designed to prevent.\n\n**Problem:** International relations scholarship has long been divided into two warring camps. Commercial liberals maintain that the opportunity costs of forgone trade deter militarized conflict, while realists counter that asymmetric dependencies create exit costs and political leverage that provoke coercion and crisis. Prior research, however, suffers from a critical blind spot: it treats economic dependence as static or exogenously given. This leaves two urgent puzzles unresolved: why dependence-driven wars are historically rare despite routine economic coercion, and why major powers are currently pivoting away from both laissez-faire globalization and outright decoupling toward \"derisking.\" In an era marked by export controls on advanced semiconductors and mineral chokeholds, understanding how endogenous trade restrictions reshape interstate bargaining is essential to preventing systemic conflict.\n\n**Approach:** The authors resolve the dilemma through an infinite-horizon dynamic bargaining game solved for Markov perfect equilibria under complete information. The model operationalizes economic dependence not merely as trade volume, but as the friction and adjustment costs a state incurs when seeking substitute suppliers and reconfiguring markets upon severance. Crucially, these adjustment costs evolve dynamically over time as specialization deepens. The model nests war's opportunity costs by allowing a fraction of commercial surplus to survive conflict (e.g., via third-party rerouting). It then endogenizes trade policy, allowing a vulnerable state to choose a derisking level (τ) that simultaneously dampens future dependency accumulation while sacrificing marginal trade efficiency. By comparing counterfactual equilibriums across policy regimes, the framework formally maps the precise boundary conditions governing peace, preventive war, and strategic disengagement.\n\n**Results:** The formal analysis yields three foundational insights. First, stable economic dependence produces robust peace; bargaining concessions fluidly compensate for existing leverage. Second, dynamic shifts generate a severe commitment problem: when anticipated future dependence grows too large or arrives too swiftly, the disadvantaged state rationally initiates preventive war today rather than face perpetual political extortion tomorrow. Third, dependence-driven wars remain rare because states strategically deploy derisking to manage this commitment trap without paying the ruinous costs of complete decoupling. However, derisking is structurally ambiguous: if regulatory barriers curb future vulnerabilities faster than they erode immediate trade surplus, derisking cements peace; but if restrictions destroy excessive commercial value, they strip away the opportunity costs that deter fighting, inadvertently precipitating war. This elegant dynamic explains both the architecture of Western \"small yard, high fence\" policies and the precarious nature of modern US-China strategic competition."
+    },
+    "keyArticle": {
+      "title": "The Dependence Dilemma: Engagement, Vulnerability, and the Politics of Derisking",
+      "authors": [
+        "Brett V. Benson",
+        "Haonan Dong",
+        "Bradley C. Smith"
+      ],
+      "doi": "10.1017/s0020818326101519",
+      "pages": "725-758"
+    },
+    "images": [],
+    "links": {
+      "official": "https://doi.org/10.1017/s0020818326101519",
+      "doi": "https://doi.org/10.1017/s0020818326101519"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-11-29T00:34:21.320284+00:00",
+    "source": "openalex"
+  }
+}

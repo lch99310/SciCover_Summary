@@ -1,0 +1,48 @@
+{
+  "id": "journal-of-development-economics-2026-11-21",
+  "journal": "Journal of Development Economics",
+  "volume": "186",
+  "issue": "",
+  "date": "2026-11-21",
+  "coverImage": {
+    "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-11-21-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "信仰的代價：古爾邦節的跨國牲畜貿易如何點燃動物疫情？",
+      "en": "The Epidemiological Toll of Faith: How Eid al-Adha’s Global Livestock Trade Fuels Animal Disease Outbreaks"
+    },
+    "summary": {
+      "zh": "【總結】這項發表於《發展經濟學雜誌》（Journal of Development Economics）的前沿研究，揭示了全球最大宗教儀式之一如何意外引發跨境公共衛生外溢效應。每年伊斯蘭教的古爾邦節（宰牲節，Eid al-Adha）牽涉近二十億穆斯林，儀式要求宰殺清真牲畜，進而引發短時間內活體動物的超大規模跨國調度與境內流動。研究發現，高度依賴跨國活體牲畜進口的國家，在古爾邦節期間會面臨顯著的動物傳染病激增；相較之下，國內流動造成的影響則極不穩定。這項研究首次以嚴謹的計量經濟學方法，量化了大型宗教集會與全球活體貿易交織下的流行病代價，為發展中國家的生物安全與防疫體系敲響警鐘。\n\n【研究問題】過去關於宗教經濟學的文獻，多聚焦於宗教對社會資本、勞動生產力或節慶消費的影響，部分公共衛生研究也僅探討齋戒月對人體健康或朝聖人流的傳染病風險。然而，學界長期忽視了一個巨大的流行病盲點：伴隨宗教義務而來的「活體動植物與商品流動」所帶來的跨國生物安全風險。在許多發展中國家，獸醫檢疫與疾病監測基礎設施薄弱，而古爾邦節引發的極端短期需求激增，究竟是透過「跨國貿易引入新病原體」還是「國內農村向城市的牲畜調運」造成疫情擴散？釐清兩者的相對重要性，對於制定精準的跨國檢疫政策至關重要。\n\n【研究方法】研究團隊構建了一個涵蓋 2004 至 2019 年、跨越 60 個穆斯林國家與 3 種清真牲畜類別（牛、綿羊與山羊、家禽）的「國家—產品—月份」高頻面板數據庫。他們巧妙整合了糧農組織（FAO）EMPRES-i 全球動物疾病資料庫中近 9.5 萬起疫情紀錄、聯合國商品貿易統計（UN Comtrade）的月度貿易流、以及全球路網密度（GRIP4）數據。利用古爾邦節依據伊斯蘭陰曆每年提前約 11 天的自然時間變異，作者建立嚴密的雙重差分與事件研究模型，控制了國家×年月、產品×年月等高維固定效應，精準分離出節慶進口暴露度（過去三年進口強度）與國內流動性（牲畜存欄量×道路密度）的各自影響，並以非穆斯林國家及非清真動物（如豬、馬）作為安慰劑檢驗。\n\n【結果】實證結果顯示，歷史上在古爾邦節期間高度依賴活體清真牲畜進口的國家與產品組合，在節慶月份的牲畜感染數呈現統計上顯著且劇烈的上升（回歸係數約 0.031，p < 0.01）。這種疫情衝擊具有高度的時間集中性：感染在節慶當月達到高峰，並在兩個月後迅速消退回基準線。相反地，非清真動物、非穆斯林國家以及清真冷凍肉品（不帶活體病原）均未出現此類疫情爆發，證實傳播鏈確實來自「活體進口」。此外，國內運輸代理變數的係數極易隨模型設定而變動，無法提供穩健證據。研究進一步發現，出口國的嚴格產地篩檢能顯著緩解進口國的疫情爆發（係數 -0.015，p < 0.05）。這表明在宗教盛宴來臨前，加強源頭檢疫與口岸協同監測，是防範重大人畜共患病危機的核心解方。",
+      "en": "**Summary:** Published in the *Journal of Development Economics*, this pioneering study uncovers an overlooked epidemiological externality embedded in modern religious practice: the link between the Islamic festival of Eid al-Adha and transnational livestock epidemics. The festival, celebrated by nearly two billion Muslims, mandates the ritual slaughter of halal livestock, triggering a massive, temporary surge in animal mobilization across borders and domestic territories. Analyzing a granular 2004–2019 monthly panel across sixty Muslim countries, the authors demonstrate that nations historically dependent on live halal animal imports experience a sharp, significant rise in animal disease outbreaks during Eid. This impact peaks immediately and vanishes within two months. By rigorously decoupling trade exposure from internal transit, the paper exposes how seasonal ritual demand interacts with global supply chains to generate acute biosafety hazards in developing nations.\n\n**Problem:** While economists of religion have extensively studied how rituals influence social cohesion, consumer spending, or human physical health (such as the physiological toll of Ramadan fasting), the epidemiological spillovers of ritual-induced *commodity and livestock flows* have remained largely unaddressed. Developing countries frequently face acute trade-offs between religious observance and fragile veterinary infrastructures. When Eid al-Adha generates astronomical short-term demand spikes, do infectious outbreaks surge because pathogens hitchhike across borders via live trade networks, or because domestic livestock are packed and transported from rural hinterlands to urban slaughter sites? Distinguishing between these mechanisms is vital for designing cost-effective containment strategies that respect religious traditions while preventing catastrophic zoonotic transmissions.\n\n**Approach:** The authors assembled an unprecedented country–product–month panel dataset spanning 60 Muslim nations, three categories of halal livestock (bovine, sheep/goats, and poultry), and two non-halal categories (swine and equines) from 2004 to 2019. They linked disease outbreak reports from the FAO EMPRES-i database—containing approximately 95,000 global animal disease incidents—with UN Comtrade monthly live animal and meat trade records and the GRIP4 global road infrastructure raster. Because the Islamic lunar calendar shifts the festival backward by roughly 11 days on the Gregorian calendar each year, the timing provides exogenous temporal variation. Employing high-dimensional fixed effects (country × month-year, product × month-year, and country × product × year), the authors isolated the distinct effects of historical Eid import exposure versus domestic mobility proxies (livestock inventory interacted with national road density), supported by rigorous placebo tests on non-Muslim countries, non-halal livestock, and processed meat trade.\n\n**Results:** The empirical findings demonstrate that country-product pairs with higher historical reliance on live halal imports during Eid experience a statistically significant surge in reported livestock infections around the festival (baseline coefficient of 0.0310, p < 0.01). Event-study dynamics confirm that this epidemiological spike tracks the movable timing of Eid rather than generic calendar seasonality, peaking in the festival month and dissipating completely after two months. In stark contrast, domestic livestock mobility proxies proved highly fragile and sensitive to functional specifications and road density measures, failing to provide robust evidence for an internal transport channel. Crucially, placebo checks confirmed zero infection spikes for non-halal livestock, non-Muslim nations, or processed meat imports. Finally, the analysis demonstrates that robust pre-export screening practices in source countries significantly reduce destination infection risks (interaction coefficient -0.0147, p < 0.05), proving that international supply-chain biosafety, rather than border closures, is the linchpin for preventing ritual-induced epidemics."
+    },
+    "keyArticle": {
+      "title": "Religious rituals, livestock mobility and infectious diseases: Evidence from Eid al-Adha",
+      "authors": [
+        "Rohit Ticku",
+        "Cosimo Beverelli"
+      ],
+      "doi": "10.1016/j.jdeveco.2026.103969",
+      "pages": "103969"
+    },
+    "images": [
+      {
+        "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-11-21-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.jdeveco.2026.103969",
+      "doi": "https://doi.org/10.1016/j.jdeveco.2026.103969"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-11-29T00:39:00.849977+00:00",
+    "source": "openalex"
+  }
+}

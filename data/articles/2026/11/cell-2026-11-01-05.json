@@ -1,0 +1,76 @@
+{
+  "id": "cell-2026-11-01-05",
+  "journal": "Cell",
+  "volume": "189",
+  "issue": "24",
+  "date": "2026-11-01",
+  "coverImage": {
+    "url": "data/images/cell/cell-2026-11-01-05-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "重新定義血腦屏障：大腦並非孤島，它如何「定向快遞」血液中的護腦蛋白？",
+      "en": "Rethinking the Fortress: How the Blood-Brain Barrier Selectively Imports Guardians of Cognitive Health"
+    },
+    "summary": {
+      "zh": "【總結】長期以來，教科書總將血腦屏障（BBB）描繪成一道冷酷的「高牆」，其核心任務是將血液中的外來物質拒之門外。然而發表於《Cell》的最新重磅研究徹底顛覆了這項百年認知：研究團隊發現健康的血腦屏障其實是一個高度精密、主動運作的「物流口岸」，在生理狀態下會專一性地從血液中挑選並輸入92種功能各異的神經保護蛋白。其中，源自肝臟的載脂蛋白 APOA1 在穿透屏障後，能專一對接大腦的星狀膠質細胞，驅動膽固醇外流以守護神經突觸的健康。\n\n【研究問題】過去神經科學界對血腦屏障的理解存在巨大的認知盲區：我們清楚知道它阻擋了什麼，卻幾乎不了解它主動「放行」了什麼。過往研究多半將疾病中的屏障變化歸咎於「非特異性的血管滲漏破裂」，缺乏在健康生理狀態下追蹤血液蛋白如何入腦的高解析度工具。由於大腦自身也會製造許多與血液相同的蛋白，傳統蛋白質質譜技術難以辨識這些分子究竟是「本土自產」還是「外來輸入」。這種技術壁壘導致大腦與身體周邊器官的分子對話長期成為未解之謎，更掩蓋了阿茲海默症早期血腦屏障功能失調的真實機制。\n\n【研究方法】為突破此瓶頸，研究團隊開創了一套「生物正交蛋白質體學」（Bioorthogonal Proteomics）技術。他們先從供體小鼠血漿中提取蛋白質，利用化學探針為其打上「反式環辛烯」（TCO）標籤並回輸體內。待這些循環蛋白穿過血腦屏障進入腦實質後，再利用四嗪（Tetrazine）觸發極其快速且專一的「點擊化學」（IEDDA）反應將其抓取，結合高靈敏度質譜鑑定。團隊進一步整合 AlphaFold 蛋白質結構預測、單細胞轉錄組定序（scRNA-seq）、原代神經膠質細胞共培養體系，以及 5xFAD 阿茲海默症小鼠模型，層層剖析外源蛋白跨越屏障後的分子命運與受體接力機制。\n\n【結果】研究揭示了令人震撼的數據：健康 BBB 血管共檢測到191種互作血漿蛋白，其中多達92種能真正進入腦實質，且多數具備豐富的 α-螺旋結構並來自肝臟。這些蛋白具有高度的「細胞靶向性」：例如抗胰蛋白酶 SERPINA1 專門流向微膠質細胞，而 APOA1 則透過內皮細胞的 SR-B1 受體通關後，轉交給星狀膠質細胞表面的 ABCA1 受體，有效緩解細胞脂質堆積，並促使神經元樹突棘密度與突觸蛋白 PSD-95 顯著提升。更關鍵的是，在阿茲海默症早期小鼠中，血腦屏障並未全面崩潰破裂，而是出現了「選擇性輸入障礙」——APOA1 的入腦量大幅暴跌。研究人員透過 AAV 基因療法在肝臟過表達 APOA1，成功修復了腦內 APOA1 水平，不僅重塑了星狀膠質細胞穩態，更一舉挽救了阿茲海默症小鼠的突觸退化與認知記憶障礙，為從周邊器官治療神經退化疾病開闢了嶄新路徑。",
+      "en": "**Summary:** For over a century, the blood-brain barrier (BBB) has been conceptualized primarily as an impenetrable fortress defined by what it excludes from entering the delicate central nervous system. A groundbreaking study published in *Cell* fundamentally reframes this dogma, demonstrating that the healthy BBB functions as an active, selective gateway that recruits neuroprotective circulatory proteins to sustain brain health. Using an innovative bioorthogonal proteomics pipeline, researchers discovered that the intact BBB samples 191 plasma proteins and ferries 92 of them directly into the brain parenchyma. Crucially, this transport network is selectively remodeled in the earliest stages of Alzheimer's disease, and replenishing peripheral carriers like apolipoprotein A1 (APOA1) rescues astrocytic homeostasis, synaptic integrity, and cognitive deficits.\n\n**Problem:** Measuring systemic brain-body communication at the macromolecular level has historically been confounded by severe methodological limits. Because brain cells endogenously synthesize many of the same functional proteins present in blood plasma, conventional mass spectrometry could never definitively determine whether a cerebral protein originated from peripheral organs or local transcription. Furthermore, vascular involvement in neurodegenerative diseases has long been treated as a blunt, non-specific vascular leakage triggered by late-stage inflammation. Neuroscience lacked the tools to decipher whether physiological protein import occurs at scale, what molecular rules govern BBB penetration, and whether selective transport failure precedes overt structural breakdown in neurodegenerative disorders.\n\n**Approach:** To map blood-to-brain protein trafficking without disrupting physiological integrity, the authors pioneered a chemoproteomic strategy in mice. They tagged donor plasma proteins with trans-cyclooctene (TCO) and intravenously administered them into recipient mice. Following physiological circulation and barrier traversal, brain vascular and parenchymal fractions were isolated and subjected to an ultrafast, bioorthogonal inverse electron-demand Diels-Alder (IEDDA) click reaction with tetrazine-biotin for selective streptavidin pull-down and mass spectrometry. They coupled this with AlphaFold structural predictions to identify barrier-crossing protein features, single-cell RNA sequencing to define target cell states, and primary astrocyte-neuron co-cultures. Finally, they tracked transport alterations in the 5xFAD mouse model of Alzheimer's disease and administered an adeno-associated virus (AAV) to selectively overexpress APOA1 in the liver.\n\n**Results:** The healthy BBB was found to selectively import 92 circulating proteins—predominantly derived from the liver and enriched for carrier and lipid metabolic functions, characterized by high alpha-helical content. Upon crossing the barrier, these molecules exhibited precise cellular tropism: while alpha-1 antitrypsin (SERPINA1) homed to microglia, APOA1 traversed the endothelium via SR-B1 and was transferred to astrocytic ABCA1. This receptor hand-off cleared lipid droplet burden in astrocytes and stimulated cholesterol efflux that significantly elevated neuronal dendritic spine density and PSD-95 expression. Strikingly, early-stage 5xFAD mice displayed specific transport remodeling rather than indiscriminate leakage, marked by a sharp drop in parenchymal APOA1 import. Restoring circulating APOA1 via hepatic AAV transduction re-established cerebral APOA1 concentrations, entirely reversing astrocytic lipid pathology, synaptic loss, and spatial memory impairment."
+    },
+    "keyArticle": {
+      "title": "The blood-brain barrier imports diverse neuroprotective proteins through pathways impaired early in Alzheimer’s disease models",
+      "authors": [
+        "Haoyue Zhou",
+        "Jason C. Maynard",
+        "Alexander J. Pennacchio",
+        "Amanda Apolonio",
+        "Xi Liu",
+        "Lei Yao",
+        "Mina Negahban",
+        "Zimo Zhang",
+        "Bella Ding",
+        "Jane Oberhauser",
+        "Xinlan Wen",
+        "Myung Jin Yang",
+        "Fionna Huang",
+        "Yuichi Chayama",
+        "Sahith Doddipalli",
+        "Mylinh Bernardi",
+        "Lane Domke",
+        "Iris Lo",
+        "Jeffrey A. Simms",
+        "Andrew Pan",
+        "杜思凝",
+        "Ning-Sum To",
+        "Pui Shuen Wong",
+        "Duc M. Duong",
+        "Eddie Fox",
+        "Nicholas T. Seyfried",
+        "Tom H. Cheung",
+        "Tara E. Tracy",
+        "Alma L. Burlingame",
+        "Andrew C. Yang"
+      ],
+      "doi": "10.1016/j.cell.2026.10.039",
+      "pages": "7730-7751.e17"
+    },
+    "images": [
+      {
+        "url": "data/images/cell/cell-2026-11-01-05-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.cell.2026.10.039",
+      "doi": "https://doi.org/10.1016/j.cell.2026.10.039"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-11-29T00:19:47.996927+00:00",
+    "source": "openalex"
+  }
+}

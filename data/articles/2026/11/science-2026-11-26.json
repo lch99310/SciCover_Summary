@@ -1,0 +1,47 @@
+{
+  "id": "science-2026-11-26",
+  "journal": "Science",
+  "volume": "394",
+  "issue": "6827",
+  "date": "2026-11-26",
+  "coverImage": {
+    "url": "data/images/science/science-2026-11-26-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "給免疫殺手戴上「分子手銬」：T細胞接合器會是自體免疫疾病的終極解藥嗎？",
+      "en": "Handcuffing Rogue Cells: How T Cell Engagers Could Eclipse CAR-T in the Battle Against Autoimmunity"
+    },
+    "summary": {
+      "zh": "【總結】自體免疫疾病長期以來被視為無法根治的慢性折磨，患者的免疫大軍調轉槍頭攻擊自身組織。近年醫界原對能「重置免疫系統」的CAR-T細胞療法寄予厚望，但高昂的成本與近期的臨床試驗猝死意外，讓這股熱潮遭遇寒流。在此轉折點上，「T細胞接合器」（T cell engagers）正強勢崛起成為更有前景的替代方案。這種實驗室合成的雙特異性抗體，能像副精準手銬般將體內現成的T細胞直接銬在作亂的B細胞上，誘發自相殘殺以清除病灶。不僅製造成本遠低於CAR-T，還具備現貨即用、劑量可控與安全性更高的優勢，目前已在紅斑性狼瘡與硬皮症等臨床測試中展現驚人的緩解潛力。\n\n【研究問題】類風濕性關節炎、紅斑性狼瘡與多發性硬化症等自體免疫疾病，核心肇因往往是失控的B細胞製造出攻擊自體的抗體。傳統單株抗體藥物（如莫須瘤）療效短暫且容易復發；而CAR-T療法雖曾在個別患者身上達成近乎「治癒」的長期停藥緩解，其代價卻極度高昂且凶險。患者必須先接受摧毀骨髓免疫的化療預處理，再注入量身定做的基因改造細胞，極易引發致命的細胞激素風暴或嚴重感染。近期諾華與必治妥施貴寶的多起受試者死亡案例，更迫使數項跨國試驗緊急喊卡。醫學界迫切需要一種既能徹底殲滅致病B細胞、達成免疫重置，又無需高風險化療且能大規模普及的「現成型」治療策略。\n\n【研究方法】T細胞接合器的設計概念巧妙化解了客製化細胞治療的繁複工序。研究人員利用基因工程改造哺乳動物細胞，量產出一種人工合成的雙功能抗體。這類抗體一端鎖定T細胞表面的特徵受體，另一端則緊扣致病B細胞的表面抗原；當接合器在血液中同時抓住兩種細胞時，如同將行刑官與罪犯銬在一起，瞬間啟動常規T細胞的殺傷機制以處決失控的B細胞。相較於CAR-T需耗時數週自患者體內抽血、基因改裝再輸回體內，接合器是標準化的現成藥物，存放在診所即可透過皮下注射或點滴施用。更重要的是，醫師能從小劑量開始逐步調升（漸進式滴定），精準監控並阻斷過度發炎反應。\n\n【結果】臨床數據已釋放出令人振奮的破局訊號。《自然醫學》（Nature Medicine）最新公布的12名紅斑性狼瘡患者第一期臨床試驗中，新型接合器A-319未引發任何嚴重副作用，並成功讓部分患者維持長達一年以上的無症狀長期緩解。在另一項納入10名結締組織疾病患者的小型研究中，使用博納吐單抗（blinatumomab）等接合器後全數獲得臨床改善，硬皮症患者甚至出現了皮膚組織逆轉再生的奇蹟；血液檢測證實致病的記憶B細胞被徹底清空，取而代之的是新生的健康B細胞，實現了夢寐以求的「免疫系統重置」。面對動輒數十億美元的藥企併購潮與超過50項進行中的臨床試驗，新一代能僅鎖定自體反應性B細胞、避免無差別殺傷的智慧型接合器亦已進入人體試驗，自體免疫醫學正迎來翻天覆地的範式轉移。",
+      "en": "**Summary:** For millions living with autoimmune disorders like lupus and multiple sclerosis, modern medicine has offered management rather than cure. The recent dream of utilizing chimeric antigen receptor (CAR)-T cell therapy to achieve a permanent \"immune reset\" was profoundly shaken after fatal inflammatory complications and infections halted multiple high-profile clinical trials by Novartis and Bristol Myers Squibb. Into this vacuum has stepped a simpler, potentially safer off-the-shelf alternative: T cell engagers. These laboratory-engineered antibodies act as molecular handcuffs that tether a patient's existing, unmanipulated T cells directly to pathogenic B cells, commanding them to eliminate the culprits. By sidestepping the grueling chemotherapy and bespoke cellular engineering required by CAR-T, engagers are rapidly demonstrating the capacity to induce drug-free remissions with unprecedented commercial scalability and clinical agility.\n\n**Problem:** Autoimmune diseases are driven by rogue B cells churning out autoantibodies against the body's own tissues. Standard biologic treatments fail to produce lasting remission, creating a continuous cycle of relapses. While CAR-T therapy proved that completely wiping out B cells could reset the immune system—yielding drug-free remissions in early lupus patients—its operational bottlenecks and toxicity profiles are daunting. CAR-T requires weeks of custom ex vivo genetic engineering for every individual patient, preceded by aggressive lymphodepleting chemotherapy to prepare the body for cellular infusion. When several clinical trial participants died from septic pneumonia and uncontrolled cytokine storms in 2026, the field confronted an uncomfortable truth: CAR-T might be too hazardous and logistically cumbersome for widespread non-oncological applications.\n\n**Approach:** T cell engagers circumvent the pitfalls of living cell therapies by functioning as modular bi-specific proteins. Engineered using mammalian expression systems, each antibody possesses two binding arms: one latches onto a constant signaling receptor on cytotoxic T cells, while the other grabs a distinct surface marker on B cells. Physically cross-linking the two forces the native T cell to activate and destroy the targeted B cell. Crucially, these biologics can be mass-produced, stored in standard clinical refrigerators, and administered via straightforward injections. Furthermore, unlike CAR-T's \"all-or-nothing\" single-dose paradigm, clinicians can initiate engager therapy at micro-doses and incrementally escalate the concentration, maintaining tight control over immunological side effects without subjecting the patient to cytotoxic conditioning chemotherapy.\n\n**Results:** Compelling clinical evidence is validating this pharmacological pivot. A landmark Phase 1 trial published in *Nature Medicine* involving 12 lupus patients treated with the engager A-319 demonstrated durable symptom remission lasting beyond a year without inducing severe adverse events. In an independent cohort of 10 patients with severe connective tissue disorders, agents like blinatumomab and teclistamab induced clinical improvement in 100% of participants, even spurring skin regeneration in scleroderma patients. Mechanistic analyses confirmed a true immunological reset: memory B cells were purged and supplanted by naive, healthy B cell populations. With pharmaceutical giants deploying billions to acquire engager platforms and over 50 trials underway, researchers are already testing next-generation constructs that selectively target auto-reactive B cells while ignoring benign bystanders, heralding a transformative chapter in rheumatology."
+    },
+    "keyArticle": {
+      "title": "Are T cell engagers the next big thing in autoimmune disease treatment?",
+      "authors": [
+        "Mitch Leslie"
+      ],
+      "doi": "10.1126/science.aeo3728",
+      "pages": "925-926"
+    },
+    "images": [
+      {
+        "url": "data/images/science/science-2026-11-26-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1126/science.aeo3728",
+      "doi": "https://doi.org/10.1126/science.aeo3728"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-11-29T00:16:33.624830+00:00",
+    "source": "openalex"
+  }
+}
