@@ -1,0 +1,47 @@
+{
+  "id": "science-2026-11-26-02",
+  "journal": "Science",
+  "volume": "394",
+  "issue": "6827",
+  "date": "2026-11-26",
+  "coverImage": {
+    "url": "data/images/science/science-2026-11-26-02-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "39米巨眼還沒睜開，歐洲已在賭下一個天文霸業",
+      "en": "Europe's Next Giant Eye: Five Radical Bets to Outlive the World's Largest Telescope"
+    },
+    "summary": {
+      "zh": "【總結】在智利阿塔卡馬沙漠的山頂上，一座80公尺高的鋁製圓頂正包覆著預計2030年啟用的「極大望遠鏡」（ELT）——39公尺主鏡由數百塊六角形鏡片拼成，屆時將成為地表最大的光學望遠鏡。然而，建造它的歐洲南方天文台（ESO）還沒等它完工，就已經在盤算下一步：2028年底前，16個成員國將從五、六個競逐案中挑出「唯一」一個新旗艦計畫。候選者包括能同時解析3.2萬個天體光譜的12公尺廣視場望遠鏡、由100座2公尺鏡組成的瞬變天體陣列、把ALMA無線電陣列擴編數百座天線，以及用1公里級光學干涉儀直窺系外行星表面。這不只是一次設備採購，而是決定2040年代人類「怎麼看宇宙」的路線之爭。\n\n【研究問題】天文學正面臨一個甜蜜卻棘手的岔路。過去半世紀，ESO的成長公式很單純：把鏡面愈做愈大——從VLT的四座8.2公尺反射鏡，到€15億的ELT。但「一路放大」的時代暫時喊停：構想中的100公尺「超級大望遠鏡」這回根本沒進候選名單。問題因此變成：在望遠鏡孔徑之外，還有哪些能力真正稀缺？ESO在2025年廣邀天文界提出2040年代的科學問題，卻收到204份白皮書、其中超過一半在談「我要什麼儀器」——這暴露了社群的盲點：大家習慣從硬體出發，而非從科學缺口出發。若選錯方向，歐洲可能在下一代全球天文競賽中喪失領先地位。\n\n【研究方法】這是一場大規模的「集體構思加同儕篩選」。ESO先在意見徵集階段劃出紅線：任何上太空的提案（例如把月球當重力波探測器）一律出局，確保競爭集中在地面觀測。2026年8月正式發出提案邀請，12月1日先交初步構想；由愛爾蘭科克大學學院的卡拉南（Paul Callanan）主持的委員會預期有10個以上團隊投入，用一年時間把概念磨成完整提案，再向ESO理事會提出建議。各團隊提出的方案，本質上是在回答同一個工程問題：如何用可負擔的經費，換取「光譜解析」、「視場廣度」、「反應速度」或「角解析度」其中一項的極致。\n\n【結果】目前跑在最前面的，是12公尺的廣視域光譜望遠鏡（WST）：Rubin、Roman等巡天巨獸雖能記錄數十億天體的颜色與亮度，卻難以判定其成分與距離，WST計畫一次抓取32,000個天體的光譜，還能逐像素成像光譜，掃出星系內的化學梯度。第二案「時域望遠鏡」針對的是統計上的難堪：每晚被巡天抓到、亮度會變化的「瞬變天體」中，不到10%能取得光譜追蹤；他們打算用100座2公尺鏡、靠AI調度，在警報發出後1分鐘內鎖定目標。第三路線是無線電：15歲的ALMA需在2040年代升級，ALMA2040主張加裝數百座新天線；另一案AtLAST則要造一座50公尺單碟，專門掃描餵養星系的「宇宙網」冷氣體。最野心勃勃的是公里級光學干涉陣列——把VLT級望遠鏡拉開1公里以上，理論上足以分辨遙遠系外行星上的大陸與海洋。",
+      "en": "**Summary:** High in Chile's Atacama Desert, an 80-meter aluminum dome already encloses what will become the world's largest optical telescope: the 39-meter Extremely Large Telescope (ELT), a mirror of hundreds of hexagonal segments slated to open in 2030. Yet even before the concrete dries, the European Southern Observatory (ESO) is asking what comes after. By late 2028 its 16 member nations will pick exactly one new flagship from a slate of audacious proposals — a 12-meter survey spectroscopy machine, a swarm of 100 small telescopes chasing exploding stars, an expanded ALMA array, a 50-meter submillimeter dish, and a kilometer-scale optical interferometer that might resolve continents on alien worlds. It is less an equipment purchase than a vote on how humanity will look at the universe in the 2040s.\n\n**Problem:** For decades ESO's formula was simple: build a bigger mirror. Its 25-year-old Very Large Telescope — four 8.2-meter reflectors, second only to Hubble in scientific output — gave way to the €1.5 billion ELT. But the logic of endless scaling has paused; the imagined 100-meter Overwhelmingly Large Telescope is not even on the table. So a harder question emerges: if not raw aperture, which capability is actually scarce? When ESO solicited science questions for the 2040s in 2025, it received 204 white papers — and more than half asked for specific instruments rather than articulating scientific gaps. Choose badly, and Europe risks ceding leadership in the next global astronomical race.\n\n**Approach:** The process is a structured exercise in collective imagination followed by ruthless triage. ESO first drew a boundary: any proposal involving space — such as using the Moon as a gravitational-wave detector — was ruled out, keeping the contest grounded. Formal proposals were invited in August 2026, with initial concepts due 1 December. A committee chaired by Paul Callanan of University College Cork expects ten or more teams to spend the following year developing full cases before recommending a single winner to ESO's council. Each concept is essentially an engineering answer to one question: how do you buy world-beating spectral grasp, field of view, response speed, or angular resolution on a €285 million annual budget?\n\n**Results:** The early front-runner is the Wide-field Spectroscopic Telescope, a 12-meter reflector designed to capture spectra of 32,000 objects at once — plus an instrument that records a spectrum for every pixel, mapping chemical gradients across galaxies. The Time Domain Telescope attacks an embarrassing statistic: fewer than 10% of the transients detected nightly by surveys like Rubin and Roman ever get spectroscopic follow-up. Its answer is 100 independently steerable 2-meter telescopes, coordinated by AI to slew onto an alert in under a minute. On the radio side, ALMA2040 would add several hundred dishes to the 15-year-old array, while AtLAST proposes a single 50-meter dish to map the cold cosmic web feeding galaxies. Boldest of all is kilometer-scale optical interferometry — VLT-class scopes spaced a kilometer apart, potentially sharp enough to reveal oceans on exoplanets."
+    },
+    "keyArticle": {
+      "title": "Europe looks past its giant telescope to its next big bet",
+      "authors": [
+        "Daniel Clery"
+      ],
+      "doi": "10.1126/science.aeo3729",
+      "pages": "927-928"
+    },
+    "images": [
+      {
+        "url": "data/images/science/science-2026-11-26-02-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1126/science.aeo3729",
+      "doi": "https://doi.org/10.1126/science.aeo3729"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-02T15:26:53.689472+00:00",
+    "source": "openalex"
+  }
+}

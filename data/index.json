@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-11-29T00:39:00.888463+00:00",
+  "lastUpdated": "2026-12-02T15:32:12.695928+00:00",
   "articles": [
+    {
+      "id": "international-organization-2026-11-26-02",
+      "journal": "International Organization",
+      "date": "2026-11-26",
+      "path": "articles/2026/11/international-organization-2026-11-26-02.json",
+      "title_zh": "地圖上是一個日本，地面上是兩百多個國：江戶幕府如何親手養大了自己的對手",
+      "title_en": "The Map Said One Japan; the Ground Said Two Hundred: How the Shogun's Cartographers Built Their Own Rivals",
+      "cover_url": "data/images/international-organization/international-organization-2026-11-26-02-cover.jpg"
+    },
     {
       "id": "international-organization-2026-11-26",
       "journal": "International Organization",
@@ -11,6 +20,15 @@
       "cover_url": ""
     },
     {
+      "id": "science-2026-11-26-02",
+      "journal": "Science",
+      "date": "2026-11-26",
+      "path": "articles/2026/11/science-2026-11-26-02.json",
+      "title_zh": "39米巨眼還沒睜開，歐洲已在賭下一個天文霸業",
+      "title_en": "Europe's Next Giant Eye: Five Radical Bets to Outlive the World's Largest Telescope",
+      "cover_url": "data/images/science/science-2026-11-26-02-cover.jpg"
+    },
+    {
       "id": "science-2026-11-26",
       "journal": "Science",
       "date": "2026-11-26",
@@ -18,6 +36,15 @@
       "title_zh": "給免疫殺手戴上「分子手銬」：T細胞接合器會是自體免疫疾病的終極解藥嗎？",
       "title_en": "Handcuffing Rogue Cells: How T Cell Engagers Could Eclipse CAR-T in the Battle Against Autoimmunity",
       "cover_url": "data/images/science/science-2026-11-26-cover.jpg"
+    },
+    {
+      "id": "journal-of-development-economics-2026-11-24",
+      "journal": "Journal of Development Economics",
+      "date": "2026-11-24",
+      "path": "articles/2026/11/journal-of-development-economics-2026-11-24.json",
+      "title_zh": "當關稅下降，教育的階梯也隨之凍結：印度1991年改革如何讓「出身」更難被超越",
+      "title_en": "When the Tariffs Fell, the Ladder Froze: How India's 1991 Reforms Made Education Inherited",
+      "cover_url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-11-24-cover.jpg"
     },
     {
       "id": "journal-of-development-economics-2026-11-21",
@@ -225,6 +252,15 @@
       "title_zh": "看見電子的量子華爾茲：科學家首次直視「對稱性破缺」陳絕緣體及其量子熔化",
       "title_en": "Watching Quantum Crystals Melt: Real-Space Visualization of Symmetry-Broken Chern Insulators",
       "cover_url": "data/images/science/science-2026-10-22-cover.jpg"
+    },
+    {
+      "id": "cell-2026-10-21",
+      "journal": "Cell",
+      "date": "2026-10-21",
+      "path": "articles/2026/10/cell-2026-10-21.json",
+      "title_zh": "帝國熔爐與過客貴族：古DNA揭開伊比利半島千年的基因洗牌史",
+      "title_en": "Empire of Strangers: How Rome and the Barbarian Migrations Remade the Iberian Genome",
+      "cover_url": "data/images/cell/cell-2026-10-21-cover.jpg"
     },
     {
       "id": "science-2026-10-15",

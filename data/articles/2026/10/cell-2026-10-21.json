@@ -1,0 +1,106 @@
+{
+  "id": "cell-2026-10-21",
+  "journal": "Cell",
+  "volume": "189",
+  "issue": "24",
+  "date": "2026-10-21",
+  "coverImage": {
+    "url": "data/images/cell/cell-2026-10-21-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "帝國熔爐與過客貴族：古DNA揭開伊比利半島千年的基因洗牌史",
+      "en": "Empire of Strangers: How Rome and the Barbarian Migrations Remade the Iberian Genome"
+    },
+    "summary": {
+      "zh": "【總結】羅馬帝國的擴張與後續日耳曼「蠻族」的大遷徙，究竟如何重塑歐洲的人口版圖？一項發表於《Cell》的重磅古基因組研究，由哈佛大學與西班牙演化生物學研究所主導，分析了西元100至800年間伊比利半島的243具古代遺骸DNA。研究顛覆了傳統認知：羅馬時期的伊比利半島經歷了前所未有的人口大融合，來自東地中海與北非的移民如潮水般湧入，將半島塑造成一個極度多元的「基因馬賽克」，然而真正的義大利本土血統卻極為罕見。隨後的日耳曼王國（如西哥德、蘇維匯人）統治時期，雖然帶來了中北歐血統，甚至出現相隔725公里安葬的貴族親兄妹，但外來者並未引發大規模人口替換，而是以菁英階層的身份融入早已形成的「西斯班諾—羅馬」多元社會。\n\n【研究問題】長久以來，歷史學界與考古學界對羅馬化以及西羅馬帝國崩解後的「蠻族入侵」存在激烈爭論：這些重大政治與文化變革，到底是大規模人口置換的結果，還是僅僅是文化與菁英階層的轉移？在不列顛，羅馬撤離後盎格魯-撒克遜人帶來了高達76%的基因置換；在中歐與巴爾幹，斯拉夫遷徙也造成了巨幅人口洗牌。然而，位處西地中海樞紐的伊比利半島，過去因羅馬時期的火葬習俗導致樣本稀缺，科學界始終無法釐清羅馬統治與日耳曼遷徙（西哥德人、蘇維匯人、汪達爾人）在此留下了怎樣的遺傳烙印。\n\n【研究方法】研究團隊蒐集了伊比利半島31個考古遺址、橫跨西元2世紀至8世紀的243名個體樣本，成功為212名高質量個體完成全基因組抓取（結合1240k與Twist高通量捕獲技術），並整合先前已發表的古代與現代基因組數據。研究採用主成分分析（PCA）量化族群多樣性，並利用qpAdm等群體遺傳學演算法進行三源祖源成分建模（前羅馬鐵器時代伊比利本土、東地中海安納托利亞、北非迦太基/布匿源），精確追蹤人口變遷的比例與地理動態。此外，研究結合碳十四測年、放射性同位素及全基因組親緣比對，成功重建出橫跨四代的家族譜系網絡。\n\n【結果】研究揭示了令人震撼的歷史圖像：羅馬統治徹底瓦解了前羅馬時代鐵器時代的單純基因庫。超過83%的羅馬時期個體帶有東地中海（如小亞細亞）血統，且南部與中部出現高達27%的顯著北非血統輸入（如早期的盧塞納基督教會堂遺址，幾乎全體家族成員均帶有北非血統），但義大利本土血統在全體樣本中僅有2例。相較之下，5世紀後的日耳曼大遷徙雖引進了中北歐血統，但整體平均僅占12%至23%，純日耳曼血統僅限於少數貴族。研究更在Via Augusta羅馬大道沿線發現了古代DNA史上相距最遠的一級親屬：一對被分葬於東北部宿站與西部首府、相距達725公里的親兄妹，見證了羅馬帝國交通網絡在動盪晚期仍支持著驚人的跨區域菁英流動。",
+      "en": "**Summary:** For centuries, historians have debated whether the rise and fall of the Roman Empire fundamentally altered the biological makeup of Western Europe or merely imposed political and cultural veneers. In a landmark study published in *Cell*, an international consortium led by researchers from Harvard and the Institute of Evolutionary Biology in Barcelona sequenced the genomes of 243 ancient individuals spanning 100 to 800 CE across the Iberian Peninsula. The findings reveal a dramatic asymmetry: Roman colonization ignited an unprecedented demographic revolution, flooding Iberia with Eastern Mediterranean and North African ancestry to create a vibrant genetic mosaic. In contrast, the subsequent Germanic migrations of the early Middle Ages acted primarily through elite cultural dominance and intermarriage, leaving the remarkably resilient Hispano-Roman demographic core largely intact.\n\n**Problem:** While ancient genomics has thoroughly mapped the transformations of post-Roman Britain—where Anglo-Saxon migrations replaced up to 76% of the local gene pool—and the Slavic migrations in the Balkans, Roman and late antique Iberia remained a vast genomic blind spot. This gap was largely due to widespread Roman cremation practices that destroyed skeletal DNA. Consequently, it remained impossible to determine whether the dramatic Romanization and subsequent barbarian kingdoms (Suebi, Vandals, and Visigoths) represented massive demographic turnovers or the influence of small administrative and military elites atop an unchanged indigenous substrate.\n\n**Approach:** To bridge this divide, the researchers sampled 31 archaeological sites across four distinct geographic zones of Iberia, spanning rural hamlets, provincial capitals like Augusta Emerita, and early Christian basilicas. Utilizing in-solution hybridization enrichment targeting over 1.2 to 1.4 million single-nucleotide polymorphisms, they assembled 212 pristine ancient genomes alongside 35 new radiocarbon dates. The team applied West-Eurasian Principal Component Analysis and formal *f*-statistics via *qpAdm* modeling to deconvolve ancestry vectors into local Iron Age Iberian, Roman-era Western Anatolian, and North African Punic sources, alongside kinship analyses to trace familial networks across space and time.\n\n**Results:** The data delivered striking revelations. Roman rule sparked a profound diversification: 83% of Roman-period Iberians carried substantial Eastern Mediterranean ancestry, while North African ancestry surged across southern and central regions (averaging ~27% in the southeast, epitomized by a four-generation Christian basilica kinship group carrying heavy North African signatures). Remarkably, direct Central Italian (Italic) ancestry was virtually absent (found in only two Roman-period individuals), proving that imperial mobility was driven by provincial subjects rather than Italian colonizers. When Germanic groups arrived in the 5th century, Central-Northern European ancestry appeared in roughly 32% of individuals, averaging only 12–23% across non-elite contexts, showing integration rather than displacement. Furthermore, the team uncovered the widest geographical separation between first-degree relatives in ancient DNA history: a brother and sister buried ~725 kilometers apart with Danubian-Pontic gold adornments, providing visceral proof that Roman highways still enabled continent-scale aristocratic journeys amid the collapse of empire."
+    },
+    "keyArticle": {
+      "title": "Contrasting demographic impacts of Roman colonization and early medieval migrations in the Iberian Peninsula",
+      "authors": [
+        "Pablo J. Aguirre Carrión",
+        "Íñigo Olalde",
+        "Michael McCormick",
+        "Kyle Harper",
+        "Maite Iris García Collado",
+        "Vanessa Villalba‐Mouco",
+        "Juan Manuel Jiménez-Arenas",
+        "Neus Coromina",
+        "David Vivó",
+        "Josep María Vergès",
+        "Ana Costa",
+        "Daniel Botella Ortega",
+        "Macarena Bustamante-Álvarez",
+        "Javier Heras Mora",
+        "Ricardo Ortega-Ruiz",
+        "Celia Chaves",
+        "Juan Antonio Quirós-Castillo",
+        "Jordi Roig",
+        "José Suárez-Padilla",
+        "Ildelfonso Navarro-Luengo",
+        "Miguel Ángel Cuadrado-Prieto",
+        "Isidro Aguilera",
+        "Jordi Morera",
+        "Raul Catalan",
+        "Ma Luisa Cerdeño",
+        "Josep F. Roig-Perez",
+        "Moises Diaz-Garcia",
+        "Paula Chirosa-Canavate",
+        "Tatiana Piza-Ruiz",
+        "Elena Vallejo‐Casas",
+        "Sergio Vidal-Alvarez",
+        "Josep Burch",
+        "Jordi Sagrera",
+        "Jordi Vivo",
+        "Adria Cubo-Cordoba",
+        "Virgilio Martinez-Enamorado",
+        "Francisca Rengel-Castro",
+        "Virginia García-Entero",
+        "Alicia Rodero",
+        "Enrique Viguera",
+        "Nadin Rohland",
+        "Juan Ignacio Morales",
+        "María Soto",
+        "Mallick Swapan",
+        "Artur Cebrià",
+        "Pablo García-Borja",
+        "Paz Calduch Bardoll",
+        "Pilar Ulloa-Eres",
+        "Andrés Carretero-Pérez",
+        "Teresa Gómez-Espinosa",
+        "Beatriz I. Campderá Gutiérrez",
+        "Paula Pages-Alonso",
+        "Consuelo Vara-Izquierdo",
+        "Jose Martinez-Penarroya",
+        "Samuel Sardà-Seuma",
+        "Jose Manuel Castano-Aguilar",
+        "Sonia López-Chamizo",
+        "Ron Pinhasi",
+        "Carles Lalueza‐Fox",
+        "David Reich"
+      ],
+      "doi": "10.1016/j.cell.2026.09.052",
+      "pages": "7752-7765.e7"
+    },
+    "images": [
+      {
+        "url": "data/images/cell/cell-2026-10-21-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.cell.2026.09.052",
+      "doi": "https://doi.org/10.1016/j.cell.2026.09.052"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-02T15:28:21.267267+00:00",
+    "source": "openalex"
+  }
+}

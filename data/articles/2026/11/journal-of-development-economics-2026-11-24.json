@@ -1,0 +1,49 @@
+{
+  "id": "journal-of-development-economics-2026-11-24",
+  "journal": "Journal of Development Economics",
+  "volume": "186",
+  "issue": "",
+  "date": "2026-11-24",
+  "coverImage": {
+    "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-11-24-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "當關稅下降，教育的階梯也隨之凍結：印度1991年改革如何讓「出身」更難被超越",
+      "en": "When the Tariffs Fell, the Ladder Froze: How India's 1991 Reforms Made Education Inherited"
+    },
+    "summary": {
+      "zh": "【總結】1991年，印度在國際貨幣基金的條件下大幅削減進口關稅，平均稅率從1990-91年的87%降到1996-97年的24.6%。這常被視為印度經濟起飛的起點。但Dey與Pathapati在本刊的研究指出一個反差強烈的後果：在受關稅衝擊較深的地區，家庭的「教育階級」反而更難鬆動。若某地區關稅下降10個百分點，完全暴露於改革後的世代，其跨代停留在同一教育五分位的機率提高4.1個百分點；向上流動沒有任何變化。換句話說，自由化並沒有打開新的上升通道，反而把家庭更牢固地釘在原本的樓層。這項發現的張力在於：它挑戰了「開放市場必然帶來機會重分配」的直覺，也解釋了為何印度經濟高速成長、絕對教育水準大幅提升的同時，相對流動性卻停滯不前。\n\n【研究問題】過去關於貿易與不平等的文獻，多半關注工資、就業與貧窮，少有人追問：改革是否改變了「子女能否超越父母」這件事。印度的特殊性在於，1991年後每個人的受教育年限都在增加，因此用「受教育年數」比較會失真——父親讀三年、兒子讀七年，看起來躍升，但若同世代的人都讀七年，兒子的相對位置其實原地不動。真正的問題因此是相對位置的傳遞。既有研究（如Ahsan與Chatterjee 2017）發現貿易開放提高了印度都市兒子的職業向上流動，但他們自己也承認教育層面的效果不顯著，並把更長期的觀察留給後續研究。此外，舊有研究多採用混合橫斷面設計，難以排除地區間長期不變特質的干擾。這正是本文要補上的缺口。\n\n【研究方法】作者使用2011-12年「印度人類發展調查」(IHDS-II) 這個罕見能把兩代人放在同一家庭內對接的資料，先為每位第二代成員在其出生世代內計算教育百分位排名，再看子女排名相對父母排名的升降，樣本共12,399人。關鍵的因果識別來自地區關稅衝擊：依改革前各區產業就業結構加權，計算出每個地區實際承受的關稅降幅。接著作者設計「同地區跨世代比較」——在同一地區內，把1991年時已滿19歲、教育決策早在改革前完成的世代（1970-72年出生）當作對照組，與改革後才做升學決定的世代相比。更精細的是，暴露程度不是簡單的「前／後」二分，而是連續變數：個人14至21歲的升學關鍵期中，有多少比例落在1991年之後；1970年出生者為0.125，1977年後出生者為1。機制部分則以NSS區域資料計算1987、1999、2004年的技術溢價變化，並檢驗家庭教育部門支出。\n\n【結果】核心數字很鮮明：關稅每降10個百分點，完全暴露世代停留在同一教育五分位的機率上升4.1個百分點（二分編碼下為3.6），向上流動的係數統計上不顯著，向下流動則為負但不精確。受教育年數的效果方向一致（+0.28年）卻不精確，原因是印度的學制有明顯的「文憑節點」，一年學習對排名的邊際影響集中在九到十年級的中學完成階段，其他地方幾乎不動排名。機制上，關稅削減集中於技術密集產業，導致區域技術溢價下降，家庭教育部門支出（及其佔預算比重）隨之縮減，投資教育的誘因被削弱。效果主要出現在農村；以2012-22年關稅做的安慰劑檢定則無效果。這意味著：若開放沒有同步創造對技能的需求，教育擴張只會讓所有人一起往上搭電扶梯，而彼此距離不變。\n\n【研究問題】",
+      "en": "**Summary:** India's 1991 tariff liberalisation is usually told as an origin story of growth. Dey and Pathapati tell a more ambivalent one. Combining the India Human Development Survey (2011-12), which links two generations within the same household, with district-level tariff shocks, they find that districts hit hardest by tariff cuts became *more* rigid, not less. A 10-percentage-point tariff cut raised the probability that a household stayed in the same educational quintile across generations by 4.1 percentage points at full exposure (3.6 under a binary coding); upward mobility did not move at all. The reform did not open new rungs on the educational ladder — it fastened families more firmly to the ones they already stood on. The paper's deeper point is methodological and substantive at once: in a period when everyone's schooling rose, only rank-based measures can reveal whether opportunity actually shifted.\n\n**Problem:** Economists have studied trade liberalisation's effects on wages, employment and poverty extensively, but rarely asked whether it changed the odds that a child surpasses their parent. India is an ideal — and treacherous — test case. Absolute attainment climbed steeply after 1991, which makes absolute comparisons misleading: a father with three years of schooling and a son with seven looks like dramatic progress until you notice the son's entire cohort also has seven. What matters is relative position. Existing work (notably Ahsan and Chatterjee, 2017) found that trade exposure raised *occupational* upgrading for urban sons, yet their own estimates showed no significant effect on education, and they explicitly left longer horizons to future research. Prior designs also relied on pooled cross-sectional variation, which cannot rule out fixed differences between districts. This paper fills both gaps.\n\n**Approach:** The authors rank each Generation-2 individual within their own birth cohort, rank their parents within the parental cohort, and subtract: the gap is relative mobility (N = 12,399). Causal identification comes from district tariff exposure, weighted by pre-reform industrial employment shares, following Topalova. The design then compares cohorts *within* the same district — those who had finished school before 1991 (born 1970-72) against those whose continuation decisions came after — so district fixed effects absorb every time-invariant local trait, and pre-reform cohorts act as a built-in placebo. Crucially, exposure is continuous rather than binary: the share of an individual's schooling-continuation years (ages 14-21) falling in 1991 or later, running from 0.125 for the 1970 cohort to 1 for those born 1977 onward. A mechanism test then traces regional skill premia (NSS 1987, 1999, 2004) and household education spending.\n\n**Results:** The estimates are precise where it counts. A 10-point tariff cut raises educational persistence by 4.1 percentage points at full exposure; the upward-mobility coefficient is indistinguishable from zero in every specification and subsample. Years of schooling move in the same direction (+0.28 years) but imprecisely — because in India a year of schooling shifts rank most sharply around the secondary-completion margin of nine to ten years, exactly where the response concentrates. The mechanism is supply-and-incentive, not aptitude: tariff cuts fell disproportionately on skill-intensive industries, compressing regional skill premia, and households responded by cutting education spending and its budget share. Effects are significant in rural but not urban districts, and a placebo using 2012-22 tariffs yields nothing. The implication is uncomfortable: liberalisation without rising demand for skills expands schooling for everyone while leaving the distance between them unchanged."
+    },
+    "keyArticle": {
+      "title": "Trade liberalisation and intergenerational educational mobility in India",
+      "authors": [
+        "Subhasish Dey",
+        "Aslesha Pathapati"
+      ],
+      "doi": "10.1016/j.jdeveco.2026.103974",
+      "pages": "103974"
+    },
+    "images": [
+      {
+        "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-11-24-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.jdeveco.2026.103974",
+      "doi": "https://doi.org/10.1016/j.jdeveco.2026.103974",
+      "preprint": "https://doi.org/10.2139/ssrn.5223523"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-02T15:32:12.659364+00:00",
+    "source": "openalex"
+  }
+}
