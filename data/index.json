@@ -1,6 +1,33 @@
 {
-  "lastUpdated": "2026-12-02T15:32:12.695928+00:00",
+  "lastUpdated": "2026-12-05T01:36:30.753133+00:00",
   "articles": [
+    {
+      "id": "science-2026-12-03",
+      "journal": "Science",
+      "date": "2026-12-03",
+      "path": "articles/2026/12/science-2026-12-03.json",
+      "title_zh": "斬斷父系粒線體的分子鐮刀：果蠅體內的「螢火蟲」酵素如何守護母系遺傳法則",
+      "title_en": "The Molecular Scythe of Paternal Lineage: How Hotaru Enforces Maternal Mitochondrial Inheritance",
+      "cover_url": "data/images/science/science-2026-12-03-cover.jpg"
+    },
+    {
+      "id": "nature-2026-12-02",
+      "journal": "Nature",
+      "date": "2026-12-02",
+      "path": "articles/2026/12/nature-2026-12-02.json",
+      "title_zh": "光量子晶片的「大一統」革命：氮化矽晶圓成功融合三五族半導體超能力",
+      "title_en": "Light Unified on Chip: Wafer-Scale Platform Solves Quantum Photonics' Greatest Materials Dilemma",
+      "cover_url": "data/images/nature/nature-2026-12-02-cover.jpg"
+    },
+    {
+      "id": "journal-of-development-economics-2026-11-28",
+      "journal": "Journal of Development Economics",
+      "date": "2026-11-28",
+      "path": "articles/2026/11/journal-of-development-economics-2026-11-28.json",
+      "title_zh": "平價硬折扣超市開進小鎮，如何意外撬動了發展中國家的「非正規經濟」？",
+      "title_en": "How Hard Discount Supermarkets Quietly Catalyze Formalization in Emerging Markets",
+      "cover_url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-11-28-cover.jpg"
+    },
     {
       "id": "international-organization-2026-11-26-02",
       "journal": "International Organization",
@@ -234,6 +261,15 @@
       "title_zh": "零磁場下的自旋「左右手」：物理學家在交錯磁體中捕獲手性磁振子",
       "title_en": "The Handedness of Zero: Physicists Uncover Chiral Magnons in an Altermagnetic Frontier",
       "cover_url": "data/images/science/science-2026-10-29-cover.jpg"
+    },
+    {
+      "id": "international-organization-2026-10-26",
+      "journal": "International Organization",
+      "date": "2026-10-26",
+      "path": "articles/2026/10/international-organization-2026-10-26.json",
+      "title_zh": "戰場之外的日常微暴力：平民衝突如何淬鍊出強硬的政治激進立場？",
+      "title_en": "Beyond the Battlefield: How Everyday Civilian Clashes Harden Political Militancy",
+      "cover_url": "data/images/international-organization/international-organization-2026-10-26-cover.jpg"
     },
     {
       "id": "science-2026-10-22-02",
@@ -639,6 +675,15 @@
       "title_zh": "善意囚籠裡的「策略倒錯」：難民如何將人道救濟演成掩護，在地下建立尊嚴經濟？",
       "title_en": "The Art of Strategic Inversion: How Refugees Turn Humanitarian Paternalism into Clandestine Dignity Economies",
       "cover_url": ""
+    },
+    {
+      "id": "cell-2026-09-15",
+      "journal": "Cell",
+      "date": "2026-09-15",
+      "path": "articles/2026/09/cell-2026-09-15.json",
+      "title_zh": "核糖體「急煞車」的陰謀：病毒如何藉由程式化移碼劫持宿主翻譯工廠？",
+      "title_en": "Hijacking the Protein Factory: How Viral Ribosomal Frameshifting Sparks Cellular Stress to Fuel Replication",
+      "cover_url": "data/images/cell/cell-2026-09-15-cover.jpg"
     },
     {
       "id": "journal-of-development-economics-2026-09-14",

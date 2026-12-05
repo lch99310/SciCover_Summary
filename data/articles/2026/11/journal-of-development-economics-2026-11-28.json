@@ -1,0 +1,50 @@
+{
+  "id": "journal-of-development-economics-2026-11-28",
+  "journal": "Journal of Development Economics",
+  "volume": "186",
+  "issue": "",
+  "date": "2026-11-28",
+  "coverImage": {
+    "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-11-28-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "平價硬折扣超市開進小鎮，如何意外撬動了發展中國家的「非正規經濟」？",
+      "en": "How Hard Discount Supermarkets Quietly Catalyze Formalization in Emerging Markets"
+    },
+    "summary": {
+      "zh": "【總結】在多數發展中國家，地下經濟與非正規就業一直是難以根治的結構性頑疾。街頭攤販與家族雜貨店雖然提供了生存生計，卻也伴隨著低生產力、缺乏勞動保障與稅收流失。本研究深入哥倫比亞的經濟變革前線，發現以歐洲奧迪（Aldi）模式為雛形的「硬折扣超市」（Hard Discount Stores）在中小城鎮的擴張，意外扮演了體制正規化的強大推手。這類超市不僅創造了合規的勞動合約，更透過本土供應鏈將溢出效應擴散至製造業與營建業，推動當地正規就業率顯著成長約 10%，並顯著充實了地方財政稅收。這項研究顛覆了過去跨國零售巨頭必然摧毀在地生計的悲觀敘事，揭示了現代零售業作為發展中國家經濟升級催化劑的全新可能。\n\n【研究問題】過去關於現代連鎖零售擴張的文獻，多聚焦於美國的沃爾瑪（Walmart）模式，主流觀點認為大型零售商往往憑藉買方壟斷力量壓低工資，並衝垮社區零售商與就業。然而，在勞動力超過半數未投保社保、九成企業屬於未登記黑戶的高非正規經濟環境中，現代零售的引進究竟會加劇失業還是促成制度轉型？現有文獻對此知之甚少。小型傳統「街角雜貨店」（tiendas de barrio）在面對既具備現代供應鏈效率、又深植鄰里社區的硬折扣店進駐時，地方勞動市場與產業鏈將產生何種連鎖反應？解答這個問題，對發展中國家制定非正規經濟減縮與稅基擴張政策至關重要。\n\n【研究方法】作者群建立了一套獨特的微觀數據庫，精確整合了 2010 年至 2019 年哥倫比亞社保繳費行政紀錄（涵蓋全國所有合法正規勞工）、微觀家戶就業調查（GEIH）、地方政府稅收與三大硬折扣龍頭品牌（D1、Ara、Justo & Bueno）逐年逐店的地理座標網絡。面對零售選址與經濟發展水平內生的難題，研究團隊巧妙地利用硬折扣店依據交通距離與潛在人口規模進行的分期鋪點策略，排除大都會區，聚焦於 370 多個中小市鎮，並運用現代計量經濟學的 Callaway & Sant’Anna 雙重差分事件研究法（Event Study），以「尚未進駐市鎮」為對照組，嚴格排除共同趨勢與其他政策改革的干擾，精準評估硬折扣店進駐前後的動態影響。\n\n【結果】研究結果顯示，當硬折扣超市進駐一個非正規比率居高不下的市鎮後，當地正規就業人口比例隨時間推移穩健攀升了約 10%。更令人驚豔的是，正規化就業的紅利並未侷限於零售業內部，反而外溢到了製造業與建築營造領域。因為硬折扣店採用高比例自有品牌且仰賴境內採購以規避高昂物流成本，進而強力拉動了在地合規供應商的誕生與擴張。與此同時，市鎮工商業稅收平均躍升 7.5%，改善了公共財政。而在光譜的另一端，傳統非正規雜貨店就業並未如預期般崩盤，反倒展現出以生鮮蔬果和微型賒帳維持生存的韌性；然而其微薄利潤確實受到擠壓，凸顯出經濟現代化進程中兼具制度外溢與競爭轉型的深刻張力。",
+      "en": "**Summary:** In developing economies, high labor informality remains a persistent barrier to growth, leaving workers without social protection, depriving governments of tax revenues, and dampening aggregate productivity. While conventional wisdom often views the expansion of modern retail giants with skepticism, this study reveals an unexpected engine of formalization: the rapid rollout of hard discount stores across small Colombian municipalities between 2010 and 2019. Combining administrative social security data, household labor surveys, and municipal tax records, the authors demonstrate that the arrival of discount chains spurred a roughly 10 percent increase in the formal employment-to-population ratio. Crucially, this formalization wave spilled beyond retail into manufacturing and construction through domestic supply chain linkages, boosting local tax revenues without precipitating the collapse of informal employment.\n\n**Problem:** Much of the existing literature on modern retail expansion draws from the American experience with big-box supercenters like Walmart, which frequently exerted monopsony power to lower wages and displace local commerce. Yet, this model rarely translates to developing countries, where car ownership is sparse, infrastructure is fragmented, and corner shops dominate up to half of grocery sales. Economists knew remarkably little about what happens when modern retail enters environments where more than 50 percent of the labor force and 90 percent of businesses are informal. Does modern retail decimate the fragile livelihoods of traditional mom-and-pop stores, or does it provide a bridge that pulls informal markets into the formal fold?\n\n**Approach:** The authors tackled this question by examining the staggered geographical expansion of Colombia’s three primary hard discount chains (D1, Ara, and Justo & Bueno) into non-capital urban municipalities. By merging comprehensive administrative records of social security contributions (PILA) with national household labor force surveys (GEIH) and municipal fiscal data, they assembled an exhaustive panel tracking formal and informal dynamics. To overcome the endogeneity of store location choices, the authors leveraged the logistics-driven, staggered rollout across municipalities, employing the robust Callaway and Sant’Anna difference-in-differences estimator. Using not-yet-treated municipalities as counterfactuals and verifying parallel pre-trends across employment, wages, and revenue, they isolated the causal effect of retail entry.\n\n**Results:** The empirical findings demonstrate that hard discount stores serve as powerful conduits for economic formalization. Following chain entry, municipal formal employment ratios expanded by approximately 10 percent, accompanied by a 7.5 percent increase in local tax revenue ratios, heavily driven by manufacturing and commerce levies. Upstream supply chains accounted for substantial inter-sectoral formal employment spillovers into light manufacturing and food processing, as chains minimized transport costs by sourcing private-label goods from domestic formal suppliers. Remarkably, informal employment did not contract sharply; incumbent neighborhood shops adapted by leaning into niche advantages such as fresh perishables and proximity credit, though their self-reported earnings faced mild competitive pressure. Modern discount retail thus demonstrates a viable private-sector pathway toward formalizing labor and trade in developing nations."
+    },
+    "keyArticle": {
+      "title": "Retail expansion in developing countries: Evidence from hard discount stores",
+      "authors": [
+        "Lukas Delgado-Prieto",
+        "Andrea Otero-Cortés",
+        "Andrés Calderón"
+      ],
+      "doi": "10.1016/j.jdeveco.2026.103955",
+      "pages": "103955"
+    },
+    "images": [
+      {
+        "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-11-28-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.jdeveco.2026.103955",
+      "doi": "https://doi.org/10.1016/j.jdeveco.2026.103955",
+      "preprint": "https://doi.org/10.2139/ssrn.5349035"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-05T01:36:30.687264+00:00",
+    "source": "openalex"
+  }
+}

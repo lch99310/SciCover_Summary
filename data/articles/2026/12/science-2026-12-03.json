@@ -1,0 +1,52 @@
+{
+  "id": "science-2026-12-03",
+  "journal": "Science",
+  "volume": "394",
+  "issue": "6828",
+  "date": "2026-12-03",
+  "coverImage": {
+    "url": "data/images/science/science-2026-12-03-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "斬斷父系粒線體的分子鐮刀：果蠅體內的「螢火蟲」酵素如何守護母系遺傳法則",
+      "en": "The Molecular Scythe of Paternal Lineage: How Hotaru Enforces Maternal Mitochondrial Inheritance"
+    },
+    "summary": {
+      "zh": "【總結】粒線體DNA（mtDNA）嚴格的「母系遺傳」是真核生物演化史上最著名也最普遍的鐵律之一，但雄性配子究竟如何主動銷毀自身基因組，數十年來一直是細胞生物學的未解之謎。最新發表於《科學》（Science）的研究中，科學家在果蠅體內鑑定出一種睪丸特異性GIY-YIG家族核酸內切酶，並將其命名為「螢火蟲」（Hotaru）。該酵素精準進駐粒線體基質，專門辨識mtDNA非編碼調控區所形成的「十字形」（cruciform）拓撲立體結構並實施雙鏈切割，充當清除父系粒線體的第一把關鍵剪刀。這項發現不僅填補了母系遺傳執行機制的長期空白，更揭示了基因組立體拓撲結構作為「自我毀滅」分子開關的非凡機制。\n\n【研究問題】作為內共生演化遺留的發電胞器，動物的粒線體擁有獨立的環狀DNA。為了避免雙親粒線體共存引發細胞內基因組衝突與有害突變積累，包括果蠅、小鼠和人類在內的諸多動物，都會在精子生成過程中主動將mtDNA清除殆盡。然而，由於mtDNA為共價閉合環狀分子且深鎖於粒線體基質中，其降解必須先由某種基質核酸內切酶進行初次切斷。過去被寄予厚望的候選蛋白如EndoG，實際上居於粒線體膜間隙而非基質，且基因剔除後僅推遲降解；另一蛋白POLDIP2則更偏向蛋白酶適配器而非具催化活性的核酸酶。究竟哪顆分子扳機在基質中主動切斷父系mtDNA，一直是學界難以攻克的研究缺口。\n\n【研究方法】研究團隊首先設計了精巧的分裂綠色螢光蛋白（split-GFP）互補篩選體系：將GFP的前十段胜肽繫於已知基質蛋白TFAM，另一端繫於果蠅候選內切酶，在27個候選蛋白中成功捕獲唯一高效定位於粒線體基質的未註釋核酸內切酶CG42391（Hotaru）。隨後，團隊利用CRISPR-Cas9技術構建果蠅基因敲除品系，結合DAPI螢光顯微鏡檢與微滴數位PCR（ddPCR）精準定量精子中的殘留mtDNA。在分子機制層面，研究者於昆蟲細胞系統中純化出野生型與活性位點點突變（Y88F、E186Q）蛋白，在體外測定其對各類分叉DNA底物的切割專一性，並開創性地結合牛津奈米孔（ONT）長讀長定序技術，高解析度繪製其在整個粒線體基因組及人工十字形質體上的確切切割圖譜。\n\n【結果】實驗結果顯示，在缺失Hotaru的突變精子中，mtDNA清除機制徹底崩潰，每顆成熟精子保留了約240個mtDNA拷貝，與清除程序啟動前的總量完全一致；精子尾部殘留的DNA亮點在顯微鏡下宛如夜空中的螢火蟲。體外生化與ONT定序進一步證實，Hotaru具備獨特的結構選擇性：它不依賴特定序列，而是專門辨識由反向重複序列在負超螺旋張力下擠出的「十字形DNA」，並在莖部對稱切斷雙鏈，隨後引發廣泛降解。以結構而非DNA序列作為靶標，賦予了該清除機制抵抗高突變率的強大容錯能力。值得深思的是，hotaru敲除雄蠅的即時受精率並未下降，表明父系mtDNA消除的演化動機可能深植於長期的族群遺傳穩定性，而非短期的繁殖生存障礙。",
+      "en": "**Summary:** The uniparental, maternal inheritance of mitochondrial DNA (mtDNA) is a foundational doctrine of eukaryotic biology, yet the biochemical engine driving paternal mtDNA destruction has eluded researchers for decades. In a landmark study published in *Science*, researchers identified Hotaru—a previously uncharacterized, testis-specific GIY-YIG endonuclease in *Drosophila* that acts as the primary executioner of paternal mitochondrial genomes. Hotaru translocates directly into the mitochondrial matrix, where it selectively seeks out and cleaves three-dimensional cruciform DNA structures extruded in the mtDNA control region. This discovery finally unmasks the elusive molecular scythe responsible for purging paternal mtDNA and reveals that higher-order genome topology can serve as an intrinsic barcode for programmed genetic destruction.\n\n**Problem:** Mitochondria arose from ancient bacterial endosymbionts and retain a small, circular genome. While biparental inheritance governs nuclear chromosomes, mixing divergent mitochondrial lineages within an organism triggers cellular discord and evolutionary friction. Consequently, animal spermatogenesis actively dismantles paternal mtDNA. However, because mtDNA resides as a covalently closed ring deep within the mitochondrial matrix, initiating its degradation strictly demands an endogenous matrix-localized endonuclease. Prior prime suspects proved unconvincing: EndoG is sequestered in the mitochondrial intermembrane space and merely delays removal, whereas POLDIP2 acts as a proteasomal adaptor rather than a bone fide nuclease. The identity of the matrix enzyme that delivers the fatal initial cut has long remained an open mystery.\n\n**Approach:** To unmask this cellular executioner, the authors engineered a high-content split-GFP complementation screen in *Drosophila* cells, tethering one GFP fragment to the matrix-resident protein TFAM and the complementary peptide to 27 candidate endonucleases. This pipeline singled out the uncharacterized protein CG42391 (dubbed Hotaru). The team then generated CRISPR-Cas9 knockout models and tracked mtDNA retention using high-resolution DAPI imaging and absolute droplet digital PCR (ddPCR). To dissect enzymatic mechanics, recombinant Hotaru and catalytic-dead mutants (Y88F and E186Q) were purified from insect cells and tested across branched DNA substrates. Finally, Oxford Nanopore Technologies (ONT) long-read sequencing was applied to both native mitochondrial genomes and model plasmids to identify cleavage break sites with single-base precision.\n\n**Results:** In *hotaru* knockout flies, paternal mtDNA elimination failed completely: mature sperm retained roughly 240 mtDNA copies each—virtually 100% of the pre-destruction inventory—visible as striking fluorescent puncta resembling fireflies along the sperm axoneme. Catalytic inactivation confirmed that enzymatic activity is indispensable for genome elimination. Furthermore, ONT sequencing revealed that Hotaru introduces symmetric double-strand breaks across cruciform stems formed by inverted repeats in the mtDNA control region. By recognizing architectural DNA deformation rather than a fragile nucleotide sequence motif, Hotaru operates with high evolutionary robustness against the notoriously elevated mutation rates of organellar genomes. Interestingly, mutant males remained fully fertile, suggesting that the universal imperative for maternal inheritance confers long-term population fitness rather than immediate reproductive viability."
+    },
+    "keyArticle": {
+      "title": "A structure-selective endonuclease drives uniparental mitochondrial DNA inheritance",
+      "authors": [
+        "Mayu Shimomura",
+        "Hwa Young Yun",
+        "Philip C. Zuzarte",
+        "Jared T. Simpson",
+        "Haley D.M. Wyatt",
+        "Thomas R. Hurd"
+      ],
+      "doi": "10.1126/science.aei0263",
+      "pages": "1140-1145"
+    },
+    "images": [
+      {
+        "url": "data/images/science/science-2026-12-03-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1126/science.aei0263",
+      "doi": "https://doi.org/10.1126/science.aei0263"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-05T01:31:52.191416+00:00",
+    "source": "openalex"
+  }
+}

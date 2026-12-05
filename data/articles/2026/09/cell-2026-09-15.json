@@ -1,0 +1,72 @@
+{
+  "id": "cell-2026-09-15",
+  "journal": "Cell",
+  "volume": "189",
+  "issue": "24",
+  "date": "2026-09-15",
+  "coverImage": {
+    "url": "data/images/cell/cell-2026-09-15-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "核糖體「急煞車」的陰謀：病毒如何藉由程式化移碼劫持宿主翻譯工廠？",
+      "en": "Hijacking the Protein Factory: How Viral Ribosomal Frameshifting Sparks Cellular Stress to Fuel Replication"
+    },
+    "summary": {
+      "zh": "【總結】長期以來，「程式化核糖體移碼」（Programmed Ribosomal Frameshifting, PRF）被視為RNA病毒精簡基因組的結構性伎倆——透過讓核糖體在特定RNA假結前「打滑」，病毒得以用有限的遺傳密碼翻譯出多種蛋白質。然而，由歌德大學 Ivan Đikić 團隊發表於《Cell》的重磅研究徹底顛覆了這一傳統認知。研究團隊發現，PRF 不僅是機械性的結構調整，更是一個主動發動的「生化警報開關」。在新冠病毒（SARS-CoV-2）感染早期，核糖體遭遇假結發生停頓與碰撞，意外繞過了傳統的碰撞感測器 ZAKα，而是經由 RNA 結合蛋白 IGF2BP3 與 GTP 酶 DRG1，直接啟動 GCN2 激酶並觸發綜合應激反應（ISR）。這項機制在感染初期便迅速關閉宿主細胞自身的蛋白質合成，為病毒鋪平複製道路。這項發現揭示了病毒重塑宿主轉譯景觀的全新維度，且在 HIV-1 和西尼羅病毒中高度保守，為廣譜抗病毒藥物開發開闢了極具前景的全新靶點。\n\n【研究問題】當RNA病毒侵入宿主細胞後，首要任務是奪取細胞內寶貴的蛋白質合成機器——核糖體，並盡速壓制宿主的抗病毒免疫反應。過去科學界普遍認為，冠狀病毒主要仰賴結構蛋白（如 Nsp1 物理性堵塞核糖體入口通道）或是感染中後期雙鏈RNA積累觸發的 PKR、內質網壓力引發的 PERK 激酶來關閉宿主轉譯。然而，這些被動反應往往發生在病毒大量複製之後，無法合理解釋感染極早期宿主轉譯是如何精準煞車的。另一方面，PRF 作為冠狀病毒、愛滋病毒等演化高度保守的轉譯機制，過去僅被當作調節蛋白質計量比的「被動結構」，其是否能直接作為主動傳訊分子、調節宿主生理病理狀態，一直是分子病毒學未解的盲區。\n\n【研究方法】研究團隊設計了一套極為精密的分子遺傳學與生物化學工具組。首先，他們利用雙螢光素酶與螢光報告系統構建了 SARS-CoV-2 PRF 最小功能片段及其假結突變體（ΔL1、滑動位點突變 SSM 等），並透過高通量 RNA 測序（RNA-seq）與藥物誘導轉錄組分析（DRUG-seqr），比對移碼結構對宿主基因表現的獨立影響。接著，團隊利用 MS2 標籤 RNA 親和純化結合質譜技術（MS2CP pulldown），精確捕獲了與停頓核糖體複合體結合的關鍵宿主因子；並進一步結合多聚核糖體分析（Polysome profiling）、核糖體印跡定序（Ribo-seq）及嘌呤黴素摻入實驗（Puromycin incorporation assay），在高解析度下量化轉譯通量。最後，研究團隊在臨床分離的新冠變異株（Delta、Omicron、JN.1）、人類原代支氣管上皮氣液介面（ALI）類器官以及 HIV-1 和西尼羅病毒感染模型中，驗證了抑制劑 A92 與基因敲降對病毒複製的阻斷效果。\n\n【結果】研究結果令人震撼：僅需 SARS-CoV-2 的最小 PRF 假結結構，就足以在不依賴任何其他病毒蛋白的情況下，強烈誘發 GCN2 依賴性的 eIF2α 磷酸化與 ATF4 活化。在真實病毒感染中，GCN2 早在感染後 2 小時（2 hpi）即被活化，與 ORF1b 病毒聚合酶的轉譯嚴格同步，遠早於 PKR（10 hpi）與 PERK（24 hpi）的活化時間。質譜與功能篩選證實，RNA 結合蛋白 IGF2BP3 與 DRG1 是促成 GCN2 招募至停頓核糖體的關鍵分子媒介；此過程特異性地引發宿主轉譯停擺，將資源轉向病毒複製。當使用小分子抑制劑 A92 阻斷 GCN2，或使用美拉沙星（merafloxacin）破壞移碼假結時，宿主轉譯得以顯著復原，並強烈抑制新冠病毒在細胞與人體呼吸道類器官中的複製（達到微摩爾級別的 IC50）。更關鍵的是，HIV-1 與西尼羅病毒同樣依賴此「PRF-GCN2 軸」促進複製，證實這是跨多種致命 RNA 病毒的普適防禦劫持策略，為未來研發廣譜抗病毒藥物提供了革命性藍圖。",
+      "en": "**Summary:** Programmed ribosomal frameshifting (PRF) has long been regarded as a clever mechanical solution for compact RNA viruses to express multiple proteins from overlapping reading frames. However, a landmark study published in *Cell* by Audrey Xavier, Ivan Đikić, and colleagues overturns this classical paradigm, showing that PRF functions as an active regulatory beacon rather than a mere structural curiosity. The authors demonstrate that ribosomal stalling at the SARS-CoV-2 frameshift-inducing pseudoknot triggers the GCN2 kinase branch of the integrated stress response (ISR) independent of the canonical ribotoxic stress sensor ZAKα. By recruiting IGF2BP3 and DRG1 to stalled ribosomes, viral PRF orchestrates host translational shutoff as early as two hours post-infection, preemptively reallocating translational machinery toward viral progeny. This newly identified PRF-GCN2 stress signaling axis is conserved across distinct viral families, including HIV-1 and West Nile virus, revealing an evolutionarily conserved mechanism of viral pathogenesis and opening a compelling avenue for broad-spectrum antiviral intervention.\n\n**Problem:** Positive-sense RNA viruses must rapidly seize the host cell's protein synthesis apparatus while dampening antiviral defense cascades. For coronaviruses, host shutoff has largely been attributed to Nsp1 physically obstructing the ribosomal mRNA entrance tunnel, as well as late-stage stress responses driven by double-stranded RNA sensor PKR or ER stress sensor PERK. However, these mechanisms do not account for translational attenuation in the earliest hours of infection before massive viral loads accumulate. Furthermore, while the biophysics of PRF—where ribosomes stall and slip backward by one nucleotide on a slippery heptanucleotide sequence upstream of a stable RNA pseudoknot—is well characterized, whether these intentional ribosomal traffic jams act as deliberate signaling modules to manipulate host cell physiology had remained an unresolved question.\n\n**Approach:** The authors addressed this question by developing dual-reporter systems (luciferase and fluorescent) alongside non-frameshifting mutant controls (such as the pseudoknot loop 1 deletion, ΔL1, and slippery site mutants). Using RNA sequencing and DRUG-seqr analysis, they profiled host transcriptional alterations driven solely by the minimal PRF element. To dissect the underlying protein machinery, the team coupled MS2-tagged RNA affinity purification with quantitative mass spectrometry, pinpointing host interactors that dock at collision sites. They tracked translation dynamics using polysome profiling, ribosome profiling (Ribo-seq), and puromycin incorporation assays during live viral infections. Finally, using genetic knockdowns and the specific GCN2 small-molecule inhibitor A92, they assessed viral replication kinetics across multiple SARS-CoV-2 variants (Delta, Omicron BA.1, and JN.1) in Calu3 lung cells and primary human bronchial epithelial (HBE) air-liquid interface organoids, subsequently extending their findings to HIV-1 and West Nile virus.\n\n**Results:** The study revealed that transfection of the minimal SARS-CoV-2 PRF element alone is sufficient to robustly trigger eIF2α phosphorylation and ATF4 expression specifically via GCN2. Strikingly, GCN2 activation occurred independently of the standard collision sensor ZAKα but strictly required IGF2BP3 and DRG1. In authentic SARS-CoV-2 infection, GCN2 phosphorylation peaked as early as 2 hours post-infection—coinciding precisely with ORF1b translation—hours before the delayed activation of PKR (10 hpi) and PERK (24 hpi). Polysome profiling and Ribo-seq confirmed that PRF-induced GCN2 activation drives host translational shutdown, an effect that works synergistically with Nsp1. Crucially, pharmacological inhibition of GCN2 with A92 restored host translation and potently suppressed SARS-CoV-2 replication in cell lines and human airway organoids. Identical phenotypes were confirmed for HIV-1 and West Nile virus PRF elements, demonstrating that viruses strategically leverage ribosomal traffic jams to initiate translational stress, establishing the PRF-GCN2 interface as a high-value vulnerability for broad-spectrum antiviral therapies."
+    },
+    "keyArticle": {
+      "title": "Programmed ribosomal frameshifting triggers translational stress to promote viral replication",
+      "authors": [
+        "Audrey Xavier",
+        "Melinda Kolling",
+        "Ashley M. Bourke",
+        "Thorsten Mosler",
+        "Cristian Prieto‐Garcia",
+        "Emil Karaulanov",
+        "Michaela Reissland",
+        "Michel Tassetto",
+        "Damian Kim",
+        "Katleen Klaassen",
+        "Katharina Grikscheit",
+        "Emma Torbica",
+        "Verena Dederer",
+        "Jonas Busam",
+        "Rubina S. Kazi",
+        "Ruth Olmer",
+        "Srinivas Reddy Pallerla",
+        "Sebastian Mathea",
+        "Markus E. Diefenbacher",
+        "Kathi Zarnack",
+        "Denisa Bojková",
+        "Marek Widera",
+        "Ranen Aviner",
+        "Raul Andino",
+        "Sandra Ciesek",
+        "Ivan Đikić"
+      ],
+      "doi": "10.1016/j.cell.2026.08.031",
+      "pages": "7890-7907.e10"
+    },
+    "images": [
+      {
+        "url": "data/images/cell/cell-2026-09-15-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.cell.2026.08.031",
+      "doi": "https://doi.org/10.1016/j.cell.2026.08.031"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-05T01:34:03.260726+00:00",
+    "source": "openalex"
+  }
+}

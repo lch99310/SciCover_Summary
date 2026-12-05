@@ -1,0 +1,72 @@
+{
+  "id": "nature-2026-12-02",
+  "journal": "Nature",
+  "volume": "660",
+  "issue": "8143",
+  "date": "2026-12-02",
+  "coverImage": {
+    "url": "data/images/nature/nature-2026-12-02-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "光量子晶片的「大一統」革命：氮化矽晶圓成功融合三五族半導體超能力",
+      "en": "Light Unified on Chip: Wafer-Scale Platform Solves Quantum Photonics' Greatest Materials Dilemma"
+    },
+    "summary": {
+      "zh": "【總結】在光學量子計算與量子通訊的藍圖中，尋找一種能「包辦一切」的材料始終是難以逾越的天塹。加州大學聖塔芭芭拉分校（UCSB）與Nexus Photonics的研究團隊在《自然》（Nature）發表里程碑成果，首次在晶圓級別將超高非線性與光學增益的三五族（III–V）半導體，無縫鍵合到成熟且超低損耗的氮化矽（SiN）晶片上。這項突破一舉攻克了晶圓級製造、層間光學超低損耗耦合以及高性能主動元件整合三大長期瓶頸，在單一晶片架構上完整實現了超亮糾纏光源、赫茲級超窄線寬雷射與近乎100%量子效率的片上探測器，標誌著全功能單晶片量子收發器走向實用化。\n\n【研究問題】氮化矽（SiN）向來被視為光學積體電路的「黃金高速公路」，其每公尺光損耗低於1分貝，且完全相容於大型半導體晶圓代工廠；然而它在量子領域卻有致命缺陷——缺乏光學增益（無法自己發光）且缺乏固有二階非線性（χ²）。過去量子系統必須仰賴外部笨重雷射輸入，再透過繁複的光纖對準與耦合，這不僅引入巨大的光子損耗，更帶來不可承受的相位雜訊。而具備極高非線性與直接能隙的三五族半導體（如InGaP、InP）雖然性能強悍，過去卻多以微轉印或微小切片形式黏貼，面臨嚴重的介面反射損耗、良率低下且無法大規模量產的困境。\n\n【研究方法】研究團隊打破常規，採用200毫米標準代工廠製造的二氧化矽披覆氮化矽晶圓，透過精密的平坦化技術與無膠直接鍵合（direct bonding），將磷化銦鎵（InGaP）與磷化銦（InP）等高品質三五族磊晶薄膜整合至晶圓表面。為消除光在異質材料間「跳層」時的損耗，團隊設計了極其平緩的絕熱倒錐形耦合器（adiabatic inverse tapers），使光波宛如在平順的高速匝道上切換傳輸介質。此外，針對難以捕獲的單光子與微弱光信號，研究團隊受傳統「積分球」啟發，首創了圓形多重反射光電二極體架構，讓光子在微型吸收腔內部進行無數次全反射與吸收，並與客製化的90奈米SiGe超低雜訊跨阻放大器完成共封裝。\n\n【結果】實驗數據展現出前所未有的頂級性能：三五族與氮化矽之間的層間過渡損耗低於25毫分貝（0.025 dB，傳輸效率高達99.5%）；InGaP微環共振腔品質因子突破百萬，實現高達25,000% W⁻¹的創紀錄倍頻效率。在量子光源方面，自發參量下轉換產生的糾纏光子對亮度達到每秒每吉赫近200萬對，糾纏保真度高達99.7%，亮度比純氮化矽元件高出5至10倍。更令人矚目的是，圓形多重反射探測器的片上量子效率達到驚人的99%（+1%/-12%），暗電流小於1奈安，且平衡零差探測器在超過1 GHz頻寬下展現逾30分貝的散粒雜訊餘裕。這項成果成功拼上了量子光子積體電路最關鍵的一塊拼圖，為大規模量子計算、分散式量子網絡與超高精度量子傳感奠定了可量產的技術底座。",
+      "en": "**Summary:** Quantum photonics has long suffered from a fundamental materials paradox: no single substance possesses all the linear, nonlinear, and optoelectronic properties needed for a complete quantum machine. In a milestone study published in *Nature*, a team led by researchers at UC Santa Barbara and Nexus Photonics has demonstrated a wafer-scale, heterogeneous III–V-on-silicon nitride (SiN) quantum photonic platform. By seamlessly bonding III–V semiconductors—such as indium gallium phosphide (InGaP) and indium phosphide (InP)—directly onto foundry-fabricated SiN photonic circuits, the researchers unified ultra-low loss optical routing, extreme second- and third-order optical nonlinearities, active laser gain, and near-unity photodetection into a scalable, high-yield architecture.\n\n**Problem:** Silicon nitride has rightfully emerged as the bedrock of passive integrated photonics, boasting exquisite sub-decibel-per-meter optical propagation losses and compatibility with commercial CMOS fabrication lines. Yet SiN is optically inert: it possesses no direct-bandgap light emission and lacks intrinsic second-order optical nonlinearity (χ²). Historically, integrating active lasers or highly nonlinear quantum sources meant relying on external bulky components, fragile fiber interfaces, or artisanal chiplet-transfer printing. These workarounds inevitably introduce crippling insertion losses, phase instability, and design rigidity—fatal drawbacks for delicate quantum states that degrade with every lost photon.\n\n**Approach:** The authors overcame these scalability and loss bottlenecks by executing direct, wafer-scale hydrophilic bonding of III–V epitaxial stacks onto 200 mm foundry-patterned SiN wafers planarized down to a ~50 nm oxide spacer. To eliminate the treacherous interface penalty between disparate optical modes, they engineered adiabatic inverse tapers that smoothly transition light between the SiN waveguides and III–V layers. For detection, the team re-imagined on-chip photodiodes by developing a \"circular multi-bounce\" geometry—an integrated analogue of an optical integrating sphere. Instead of relying on a single absorbing pass, incoming quasi-free-space light ricochets repeatedly within shaped III–V boundaries until completely absorbed, all co-packaged with custom 90 nm SiGe low-noise transimpedance amplifiers.\n\n**Results:** The resulting integrated metrics set unprecedented benchmarks across classical and quantum domains. The adiabatic couplers achieved an astonishing interlayer coupling loss below 25 millidecibels (<0.025 dB, or 99.5% transmission) in the telecom C-band. High-Q InGaP resonators produced a record second-harmonic generation efficiency of 25,000% W⁻¹ and delivered entangled-photon-pair brightness approaching 2 × 10⁶ pairs s⁻¹ GHz⁻¹ with 99.7% entanglement fidelity—five to ten times brighter than native SiN emitters. Simultaneously, the platform yielded integrated tunable lasers with hertz-level linewidths and multi-bounce balanced homodyne photodetectors achieving up to 99% (+1%/-12%) quantum efficiency with >30 dB of shot-noise clearance. This platform provides an unambiguous, industrial-grade blueprint for monolithic quantum transceivers and scalable optical quantum processors."
+    },
+    "keyArticle": {
+      "title": "Wafer-scale III–V-on-silicon nitride quantum photonic platform",
+      "authors": [
+        "Lillian Thiel",
+        "Boqiang Shen",
+        "Jasper R. Venneberg",
+        "Melissa A. Guidry",
+        "Nic Arnaud",
+        "Adam Slater",
+        "L. C. Wang",
+        "Xuefeng Li",
+        "Josh Castro",
+        "Yiming Pang",
+        "Max Meunier",
+        "Sahil Patel",
+        "Yang Shen",
+        "Theodore Morin",
+        "Igor S. Kudelin",
+        "Bowen Song",
+        "Kaustubh Asawa",
+        "John Edward Bowers",
+        "Kerry J. Vahala",
+        "Nergis Mavalvala",
+        "Xinghui Yin",
+        "Steven M. Bowers",
+        "Minh A. Tran",
+        "Tin Komljenović",
+        "Galan Moody"
+      ],
+      "doi": "10.1038/s41586-026-11355-0",
+      "pages": "78-84"
+    },
+    "images": [
+      {
+        "url": "data/images/nature/nature-2026-12-02-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1038/s41586-026-11355-0",
+      "doi": "https://doi.org/10.1038/s41586-026-11355-0",
+      "preprint": "https://arxiv.org/abs/2605.17738"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-05T01:32:57.098476+00:00",
+    "source": "openalex"
+  }
+}

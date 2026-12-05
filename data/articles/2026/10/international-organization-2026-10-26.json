@@ -1,0 +1,50 @@
+{
+  "id": "international-organization-2026-10-26",
+  "journal": "International Organization",
+  "volume": "80",
+  "issue": "4",
+  "date": "2026-10-26",
+  "coverImage": {
+    "url": "data/images/international-organization/international-organization-2026-10-26-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "戰場之外的日常微暴力：平民衝突如何淬鍊出強硬的政治激進立場？",
+      "en": "Beyond the Battlefield: How Everyday Civilian Clashes Harden Political Militancy"
+    },
+    "summary": {
+      "zh": "【總結】在曠日持久的領土與族群衝突中，主流政治學研究多將目光投向飛彈空襲、正規軍事掃蕩或自殺炸彈等致命性暴力，卻往往忽視了潛伏於平民日常生活中的「微型敵對行動」（microhostilities）。本研究打破了傳統以正規軍事交鋒為中心的框架，深入探討約旦河西岸的巴勒斯坦人如何受到以色列定居者日常騷擾、財產破壞及前哨站圈地的政治心理衝擊。研究發現，來自敵對平民的非致命低度敵對行動，在推高當地巴勒斯坦人政治激進度（militancy）上的影響，遠比頻繁、制式化的正規軍事執法更顯著且強大。這揭示了「加害者身分」與「日常低度侵略」在重塑大眾政治態度時扮演著決定性角色。\n\n【研究問題】傳統衝突研究聚焦於正規國家武裝或游擊隊的致命暴力，對於暴力的影響也常陷入「打擊反抗意識（戰爭疲勞）」與「激化復仇決心」的爭論。然而，在北愛爾蘭、喀什米爾或以巴等深層宗派衝突中，平民每天面對的往往不是正規戰，而是來自隔壁社區敵對平民的言語恐嚇、毀損農地、砸石襲擊等低度侵擾。這些行動常因未達致命標準而被大型衝突數據庫忽略。更關鍵的研究缺口在於：面對同樣程度的威脅，由「平民」所發起的敵對行為，是否會傳遞出不同於「國家軍隊」的政治訊號？釐清這點對於理解底層民眾政治意識的形成至關重要。\n\n【研究方法】研究團隊結合了微觀衝突事件與縱向民調，建立了兩套極具說服力的實證架構。首先，作者運用涵蓋2010至2020年間逾18萬起事件的PA'ILIM微型衝突數據庫（記錄了8,474起定居者事件及16萬餘起軍事行動，其中超過95%未造成人員受傷），並配對巴勒斯坦政策與調查研究中心（PCPSR）的46期季度民調（樣本數達35,745人），採用動態自迴歸面板模型與省份及季度雙向固定效應進行分析。第二種策略則聚焦於「土地剝奪」，利用「現在就和平」（Peace Now）的地理數據，追蹤2017至2021年間47處新建定居者前哨站，以交錯雙重差分法（staggered DiD）檢驗鄰近鄉鎮巴勒斯坦人在前哨站建立前後的態度位移。\n\n【結果】實證分析顯示，區域內以色列定居者的敵對事件每增加一倍，巴勒斯坦受訪者支持「武裝行動是建國最佳手段」的比例便上升2.1個百分點，且在綜合激進指數與重啟「武裝起義」的意願上均呈顯著正相關，其效應規模約等於「難民身分」此一傳統最強預測因子的一半。令人意外的是，數量高出數十倍的以色列軍事行動，在統計上並未顯著影響短期激進態度。此外，新建前哨站即便未伴隨肢體衝突，也能獨立引發周邊居民激進意識的溫和上升。這證明定居者行動因其不可預測性、傳遞了對立方整體社會的惡意，以及被視為國家默許的領土侵佔，在心理層面釋放了截然不同的威脅信號，為全球族群領土爭端提供了深刻的啟示。",
+      "en": "**Summary:** In protracted ethnic and territorial conflicts, scholarship has overwhelmingly focused on lethal, spectacular acts of violence—such as airstrikes, insurgent bombings, and military raids—while overlooking the everyday \"slow violence\" that takes place between neighboring civilian populations. Drawing on an unprecedented, highly localized dataset from the West Bank, this study demonstrates that low-level, non-lethal hostile actions perpetrated by Israeli settlers systematically harden political militancy among nearby Palestinians. Crucially, the militarizing effect of civilian-initiated hostility and informal land expropriation is more consistent and substantively larger than the impact of routine state military operations, offering groundbreaking insight into bottom-up political radicalization in sectarian disputes worldwide.\n\n**Problem:** While political scientists frequently examine how war exposure affects public opinion, existing literature yields contradictory results: violence sometimes breeds war-weariness and conciliation, yet other times entrenches retaliatory militancy. A critical limitation of this scholarship is its near-exclusive focus on state armies and organized insurgencies engaging in lethal force. In protracted conflicts—such as those in Northern Ireland, Kashmir, or the Palestinian territories—the vast majority of civilian encounters are non-lethal microhostilities carried out by adversary civilians, including harassment, vandalism, trespassing, and unauthorized land seizures. How does exposure to hostile civilian neighbors shape political attitudes compared to formal military repression? Addressing this question is vital for understanding how prolonged, everyday subjugation calcifies public support for armed resistance.\n\n**Approach:** The authors tackled this empirical challenge through two rigorous research designs. First, they drew upon the novel PA'ILIM dataset, which catalogues over 180,000 geo-coded events between 2010 and 2020 (over 95% of which caused no physical injuries), including 8,474 Israeli settler actions and over 160,000 military actions. They merged these event data with 46 waves of nationally representative quarterly surveys from the Palestinian Center for Policy and Survey Research (n = 35,745 respondents) across West Bank governorates, estimating dynamic autoregressive panel models with governorate and time fixed effects. Second, to isolate the specific impact of civilian land expropriation, they leveraged fine-grained establishment dates for 47 unauthorized settler outposts erected between 2017 and 2021, employing a staggered difference-in-differences design at the town level to trace shifts in Palestinian attitudes before and after proximate outpost construction.\n\n**Results:** The findings reveal that a doubling of district-level settler hostilities is associated with a 2.1-percentage-point increase in Palestinian support for armed action as the most effective path to statehood, alongside statistically significant increases in support for a return to armed intifada and an overall political militancy index—an effect roughly half the size of holding official refugee status. In contrast, the far more frequent Israeli military actions exhibited no statistically significant relationship with subsequent militancy, likely because formal occupation policing has become routinized and habituated. Moreover, the establishment of nearby settler outposts independently heightened local political militancy even in the absence of physical clashes. These results illustrate that civilian-led hostilities carry unique informational weight: they signal pervasive societal animus, arbitrary and ungoverned personal vulnerability, and aggressive territorial conquest backed by state impunity, fundamentally reshaping the viability of diplomatic resolution."
+    },
+    "keyArticle": {
+      "title": "Beyond the Battlefield: Localized Civilian Clashes and Political Attitudes in Violent Conflict",
+      "authors": [
+        "Carly Nicole Wayne",
+        "Sivan Hirsch‐Hoefler",
+        "Masanori Kikuchi",
+        "Daphna Canetti"
+      ],
+      "doi": "10.1017/s0020818326101520",
+      "pages": "759-800"
+    },
+    "images": [
+      {
+        "url": "data/images/international-organization/international-organization-2026-10-26-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1017/s0020818326101520",
+      "doi": "https://doi.org/10.1017/s0020818326101520"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-05T01:35:21.591030+00:00",
+    "source": "openalex"
+  }
+}
