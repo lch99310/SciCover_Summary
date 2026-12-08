@@ -1,0 +1,70 @@
+{
+  "id": "cell-2026-11-01-06",
+  "journal": "Cell",
+  "volume": "189",
+  "issue": "23",
+  "date": "2026-11-01",
+  "coverImage": {
+    "url": "data/images/cell/cell-2026-11-01-06-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "星形膠質細胞也會「看電路說話」：人類基底核裡藏著一張訂製化的膠細胞地圖",
+      "en": "The Chameleon Glia: How Human Basal Ganglia Astrocytes Dress for the Circuit They Live In"
+    },
+    "summary": {
+      "zh": "【總結】長久以來，星形膠質細胞（astrocyte）被當成大腦裡的「填充物」與後勤部隊，但這篇發表於《Cell》的研究徹底改寫了這個印象。由艾倫腦科學研究所領軍的跨國團隊，分析了 10 位人類捐贈者、共 136,684 顆高品質細胞核，替基底核（basal ganglia）裡的星形膠質細胞畫出了一張前所未有的精細地圖：牠們並非鐵板一塊，而是依所在位置分成三大亞群——紋狀體灰質（GM STR）、紋狀體外灰質（GM exSTR）與白質（WM），各自帶著截然不同的基因程式與突觸互動策略。更關鍵的是，這些差異並非隨機，而是精準對應到當地神經元送進來的訊號類型： excitatory 麩胺酸輸入多的地方，膠細胞就忙著回收麩胺酸；抑制性 GABA 輸入密集之處，則換成另一套轉運蛋白上場。這項研究同時示範了如何用深度學習模型解碼「增強子語法」，替未來的病毒載體標靶設計鋪路，是把細胞多樣性、電路邏輯與基因調控三條線索縫合在一起的里程碑之作。\n\n【研究問題】過去學界習慣用「灰質 vs. 白質」這種二分法來分類星形膠質細胞，靠的是 GFAP、TNC 等經典標記。但這套框架在皮質好用，一進到皮質下構造就失靈了——因為這些標記在非端腦區域幾乎普遍表現，界線整個糊掉。另一方面，老鼠實驗早就證實紋狀體膠細胞會調控局部電路與行為彈性，暗示牠們可能「為電路量身打造」；然而人類基底核裡的膠細胞多樣性，始終缺乏系統性的分子定義。更麻煩的是，基底核同時接收皮質的麩胺酸興奮輸入、紋狀體的 GABA 抑制輸入，還有來自黑質的多巴胺調控，這種複雜的輸入輸出架構，正是檢驗「膠細胞是否會配合電路調整自己」的絕佳實驗場。這個問題若不解決，我們就無法理解膠細胞失能如何參與巴金森氏症、成癮與強迫症等基底核相關疾病。\n\n【研究方法】團隊採用「多體學三管齊下」的策略。第一管是 10X Multiome，同時抓取單一細胞核的 RNA 表現與染色質開放程度（ATAC），等於一邊看「說明書被翻到哪頁」，一邊看「哪些頁面真的攤開可用」。第二管是 MERSCOPE 空間轉錄體學，用一組 299 個基因的探針面板，把分子身分釘回真實的組織座標上，確認亞群不是試管裡的假象。第三管是 snm3C-seq，同時讀取 DNA 甲基化與三維染色質摺疊（Hi-C），用來檢查基因體層級的長期「鎖與解鎖」。接著，團隊訓練了一套名為 CREsted 的深度學習模型（最終版叫 DeepHumanAstroBG），先學會整個基底核的染色質圖譜，再逐步微調到各亞群，讓模型能從 DNA 序列直接預測某段區域在特定亞群中會不會打開，並找出背後負責的轉錄因子 motif。最後，他們拿已發表的增強子-AAV 病毒工具做「盲測」，驗證模型預測能不能對上活體老鼠的實際螢光標定結果。\n\n【結果】三大亞群在空間上壁壘分明，且分子簽名極具說服力。最反直覺的一幕是：紋狀體裡超過 90% 的神經元是 GABA 能的棘狀投射神經元，但 GM STR 的膠細胞卻大量表現麩胺酸轉運蛋白 SLC1A2（GLT1），而非 GABA 轉運蛋白 SLC6A11（GAT3）——原來牠們服務的是從皮質湧入的興奮性輸入；反觀 GPe、GPi、STH、SN 一帶的 GM exSTR，才大量啟用 SLC6A11 來應付密集的 GABA 訊號。多巴胺受體與轉運蛋白則幾乎付之闕如，顯示膠細胞的客製化主要綁定在麩胺酸與 GABA 迴路上。轉錄因子 LHX2 被鑑定為「端腦膠細胞身分證」，在人類、猕猴與老鼠胚胎中都保守。跨物種比對更找到 145 個在人類與小鼠紋狀體膠細胞中共同上調的基因，高度富集於突觸黏附與興奮性突觸組織（如 GRID2）。在紋狀體內部，背側的 h-31 帶有 CHI3L1、CD44、SERPINA3 等「反應性」基因，由 STAT3 與 AP-1 motif 驅動；腹側的 h-7 則標記伏隔核內側背區殼（NACsmd），與 CRYM、NTN1 共定位，且在猕猴中同樣存在，CellChat 分析還顯示它是 Netrin 訊號的發送者。模型預測也通過實戰考驗：它正確預測 AiE2120m 標定 GM STR、AiE2121m 標定 GP，並從 AiE2118m 的三段候選中挑出 C2 為核心——活體實驗完全吻合。",
+      "en": "**Summary:** Astrocytes have long been typecast as the brain's passive support crew. This Cell paper recasts them as circuit-conscious specialists. A multi-institution team led by the Allen Institute profiled 136,684 high-quality nuclei from 10 human donors across the basal ganglia and found that these glia are not one population but three anatomically distinct subgroups—striatal gray matter (GM STR), extra-striatal gray matter (GM exSTR), and white matter (WM)—each running its own transcriptional program and its own strategy for talking to synapses. Critically, the differences are not random: they track the dominant neurotransmitter arriving at each site. Where excitatory cortical glutamate floods in, astrocytes stock up on glutamate transporters; where inhibitory GABA dominates, they switch to the GABA machinery. The team then built a deep-learning sequence model that decodes the enhancer \"grammar\" behind these identities and validated its predictions against real virally labeled mouse brains—turning a descriptive atlas into a design tool.\n\n**Problem:** The standard taxonomy splits astrocytes into gray-matter and white-matter types, using cortical markers like GFAP and TNC. That framework works in cortex but collapses in subcortical structures, where these same markers are expressed almost everywhere. Rodent work had hinted that striatal astrocytes actively shape local circuits and behavioral flexibility, implying circuit-tailored states—yet human basal ganglia astrocytes had never been systematically defined at molecular resolution. The basal ganglia are an ideal test case precisely because their wiring is so heterogeneous: cortical glutamatergic afferents, striatal GABAergic projections, and dopaminergic modulation all converge on the same nuclei. Without resolving this diversity, we cannot ask how glial dysfunction contributes to Parkinson's disease, addiction, or obsessive-compulsive disorder—conditions rooted in these circuits.\n\n**Approach:** The team layered three single-nucleus technologies. 10X Multiome captured RNA expression and chromatin accessibility simultaneously from the same nucleus—reading both which genes are switched on and which regulatory pages are physically open. MERSCOPE spatial transcriptomics, using a 299-gene panel, pinned each molecular identity back onto real tissue coordinates to rule out dissociation artifacts. snm3C-seq added DNA methylation and three-dimensional chromatin conformation (Hi-C), revealing the long-term locking and unlocking of the genome. On top of this, they trained a CREsted deep-learning model—first on the whole basal ganglia chromatin landscape, then fine-tuned to each subgroup—so it could predict, from raw DNA sequence alone, whether a region would open in a given astrocyte type, and which transcription-factor motifs were responsible. Finally, they stress-tested the model against published enhancer-AAV tools, asking whether its predictions matched actual viral labeling in living mouse brains.\n\n**Results:** The three subgroups were spatially crisp and molecularly convincing. The most striking twist: although over 90% of striatal neurons are GABAergic spiny projection neurons, GM STR astrocytes preferentially express the glutamate transporter SLC1A2 (GLT1) rather than the GABA transporter SLC6A11 (GAT3)—because the dominant input they actually service is excitatory, arriving from cortex. Conversely, GM exSTR astrocytes, sampled largely from globus pallidus and substantia nigra, lean on SLC6A11 to handle dense GABAergic drive. Dopamine receptors and transporters were nearly absent, indicating specialization is tied to glutamate and GABA circuits, not dopamine. The transcription factor LHX2 emerged as a telencephalic astrocyte identity card, conserved from mouse to macaque to human embryo. Cross-species comparison identified 145 genes upregulated in both human and mouse striatal astrocytes, enriched for synaptic adhesion and excitatory synapse organization, with GRID2 among the top markers. Within the striatum, dorsal cluster h-31 carries reactive-like genes (CHI3L1, CD44, SERPINA3) driven by STAT3 and AP-1 motifs, while ventral cluster h-7 maps to the nucleus accumbens mediodorsal shell alongside CRYM and NTN1, is conserved in marmosets, and acts as a Netrin signaling sender. The model passed its viral test: it correctly predicted AiE2120m would label GM STR and AiE2121m the globus pallidus, and it picked the C2 fragment of AiE2118m as the functional core—confirmed in vivo."
+    },
+    "keyArticle": {
+      "title": "Circuit-aligned specialization of human basal ganglia astrocytes",
+      "authors": [
+        "Yuanyuan Fu",
+        "Niklas Kempynck",
+        "Wubin Ding",
+        "Meghan A. Turner",
+        "Aaron D. Garcia",
+        "Matthew T. Schmitz",
+        "Jennie Close",
+        "Inkar Kapen",
+        "Madeleine N. Hewitt",
+        "Stephanie C. Seeman",
+        "Brian Long",
+        "Ding Song-lin",
+        "Windy Ho",
+        "Windy Ho",
+        "John K. Mich",
+        "Boaz P. Levi",
+        "Amit Klein",
+        "M. Margarita Behrens",
+        "Joseph R. Ecker",
+        "Stein Aerts",
+        "Nelson Johansen",
+        "Rebecca D. Hodge",
+        "Ed S. Lein",
+        "Trygve E. Bakken"
+      ],
+      "doi": "10.1016/j.cell.2026.09.041",
+      "pages": "7512-7527.e6"
+    },
+    "images": [
+      {
+        "url": "data/images/cell/cell-2026-11-01-06-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.cell.2026.09.041",
+      "doi": "https://doi.org/10.1016/j.cell.2026.09.041"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-08T06:38:03.969663+00:00",
+    "source": "openalex"
+  }
+}

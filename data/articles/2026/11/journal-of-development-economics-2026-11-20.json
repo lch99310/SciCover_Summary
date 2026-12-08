@@ -1,0 +1,52 @@
+{
+  "id": "journal-of-development-economics-2026-11-20",
+  "journal": "Journal of Development Economics",
+  "volume": "186",
+  "issue": "",
+  "date": "2026-11-20",
+  "coverImage": {
+    "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-11-20-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "客廳就是教室：肯亞 4,373 名學童的電視實驗，揭開教育電視的希望與陷阱",
+      "en": "Prime-Time Schooling: A Kenyan Experiment Tests Whether Television Can Actually Teach"
+    },
+    "summary": {
+      "zh": "【總結】肯亞一項針對 4,373 名小一至小三學童的大規模隨機實驗發現：只要傳簡訊「提醒」家長讓孩子收看免費教育節目《Nuzo & Namia》，就足以讓孩子的「好奇心」提升 11.7% 個標準差，閱讀理解也隱約上升 9%。這是輕到不能再輕的一股推力：沒有老師、沒有教材、沒有新校舍，卻真的觸動了學習成果。但同一批數據也照出陰影——效果幾乎全集中在英語家庭身上，恐讓原本的差距更寬；節目甚至可能讓孩子的性別態度變得更傳統。一句話總結：教育電視不是萬靈丹，但它便宜得驚人，也脆弱得明顯。\n\n【研究問題】撒哈拉以南非洲雖已普及小學教育，2019 年仍有 86% 的孩子到十歲還讀不懂一段簡單文字。常見解方都很貴：改課綱、培訓教師、發放教材。教育電視看似是便宜替代品，但既有證據有兩個缺口：一是多數研究在學校、有大人監督的情境下進行；二是幾乎都聚焦學前兒童。真正「在客廳、無大人、大規模」的實驗證據極少。肯亞的「早退語言政策」更添變數：小四起教學語言突然由母語切換為英語，若節目本來就用英語播出，它會幫孩子跨過門檻，還是懲罰母語家庭？這正是本研究要回答的核心問題。\n\n【研究方法】團隊在 346 所公立小學招募 4,373 名家中（或鄰里）有電視的 6–9 歲學童，以「四胞胎配對」隨機分成鼓勵組與對照組。鼓勵組家長受邀參加一次說明會，之後每週收到兩則簡訊，告知播出時間與頻道；對照組完全不知情，且播出期間電視台刻意不打廣告，避免「汙染」。由於無法禁止任何人收看，研究採用「鼓勵設計」，比較被鼓勵與沒被鼓勵者的差異（ITT），再用工具變數推估實際收看者的效果（LATE）。為防家長與孩子「揣摩上意」虛報收視，團隊另設計回憶題：能不能叫出主角名字、記得劇情。性別態度則以全新三面向量表（刻板印象、性別角色行為、性別偏見）測量。\n\n【結果】鼓勵組自陳「看過」的比例比對照組高 45.9 個百分點，能正確說出主角名字的高 35.4 個百分點。效果精準落在節目設定的目標上：好奇心 +11.7% SD（通過多重檢定校正，q=0.041）、理解力 +9% SD、閱讀流暢度幾乎為零（+0.6%）。分組一看，英語家庭的孩子理解力躍升 23% SD，非英語家庭僅 5.1%；好奇心是 27.8% 對 7.1%，差距顯著且非收視率差異所致。性別態度方面，性別角色分數下降 11% SD，也就是「更傳統」，且集中在覺得女主角 Namia「不像自己」的孩子身上，研究暗示她的自閉症設定可能帶來標籤效應。成本呢？每位兒童 1.71 美元，每提升一個標準差 34.92 美元。",
+      "en": "**Summary:** A nationwide field experiment in Kenya puts a startlingly small nudge to the test: one information session plus two weekly text messages, urging parents to tune in to *Nuzo & Namia*, a free-to-air literacy cartoon. Across 4,373 children in 346 schools, that nudge raised self-reported curiosity by 11.7% of a standard deviation — one of the few results to survive correction for multiple testing — and lifted reading comprehension by a suggestive 9%. Reading fluency did not budge. Yet the same data cast a shadow: gains clustered almost entirely among children from English-speaking homes, and the show appears to have nudged gender attitudes toward tradition. Educational television, the authors conclude, is neither panacea nor mirage — it is cheap, scalable, and sharply bounded.\n\n**Problem:** Sub-Saharan Africa has achieved near-universal primary enrolment, yet 86% of ten-year-olds could not read a simple passage with comprehension in 2019. The standard remedies — curriculum overhauls, teacher coaching, new materials — are expensive and slow. Educational TV looks like a bargain, but the evidence base has two blind spots. Most studies observe children in schools under adult supervision, and most focus on preschoolers. Almost nothing tests free, over-the-air viewing at home, at scale, among primary-school children. Kenya sharpens the question: its early-exit language policy switches instruction from mother tongue to English in Grade 4, so an English-language broadcast may either bridge that transition or widen the gap it was meant to close.\n\n**Approach:** Researchers recruited 6- to 9-year-olds with television access in randomly sampled schools at least four kilometres apart, then randomised them within matched quadruplets into encouragement and control arms. Treated families attended a briefing and received twice-weekly SMS reminders of the broadcast time and channel; the network ran no advertising, keeping the control group uncontaminated. Because nobody can be barred from watching free TV, the design estimates intention-to-treat effects, supplemented by instrumental-variable estimates of the effect on actual viewers. To counter demand effects in self-reports, the team added recall-based items — naming characters, identifying plot points. A new instrument measured three dimensions of gender attitudes, and causal forests scanned pre-registered characteristics for heterogeneity.\n\n**Results:** Encouragement worked: ever-watching rose 45.9 percentage points, and correct character identification 35.4 points. Effects landed exactly where the show aimed. Curiosity climbed 11.7% of a standard deviation (q = 0.041); comprehension rose 9% (p = 0.096); fluency stayed flat at 0.6%. The heterogeneity is the story. Children in English-speaking households gained 23% of a standard deviation in comprehension versus 5.1% for others; curiosity rose 27.8% versus 7.1%. Meanwhile gender-role scores fell 11% of a standard deviation, meaning more traditional attitudes, concentrated among children who found the female lead, Namia, hard to identify with. At $1.71 per child, the literacy gain costs $34.92 per standard deviation — cheap, if you can live with the caveats."
+    },
+    "keyArticle": {
+      "title": "Learning through living room screens: Experimental evidence from Kenya",
+      "authors": [
+        "Jasmin Baier",
+        "Laura Nelima Barasa",
+        "Nicolas Luis Bottan",
+        "Anushka Ghosh",
+        "Mark Millrine"
+      ],
+      "doi": "10.1016/j.jdeveco.2026.103967",
+      "pages": "103967"
+    },
+    "images": [
+      {
+        "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-11-20-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.jdeveco.2026.103967",
+      "doi": "https://doi.org/10.1016/j.jdeveco.2026.103967",
+      "preprint": "https://doi.org/10.2139/ssrn.6720325"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-08T06:48:19.074743+00:00",
+    "source": "openalex"
+  }
+}

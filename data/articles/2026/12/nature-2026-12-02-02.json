@@ -1,0 +1,57 @@
+{
+  "id": "nature-2026-12-02-02",
+  "journal": "Nature",
+  "volume": "660",
+  "issue": "8143",
+  "date": "2026-12-02",
+  "coverImage": {
+    "url": "data/images/nature/nature-2026-12-02-02-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "小行星上的第一道生命鍵結：貝努樣本驚見非生物合成的磷酸酯",
+      "en": "On Asteroid Bennu, Life's Favourite Chemical Bond Built Itself"
+    },
+    "summary": {
+      "zh": "【總結】NASA 的 OSIRIS-REx 探測器從貝努（Bennu）小行星帶回原始樣本，科學家在其中首次找到非生物合成的「磷酸酯」——帶有 C–O–P 鍵的甲基磷酸酯與乙基磷酸酯，濃度約 30–200 pmol/g。這個鍵結是 ATP、DNA/RNA 與細胞膜磷脂的共通骨架，堪稱生命化學的「萬用接頭」。過去在地球與隕石中只找到 C–P 鍵的膦酸，從未見過自然形成的磷酸酯；這項發現把磷酸化從「實驗室裡科學家努力拼湊的模型」，變成「一顆小行星上真實發生過的地質過程」，也為早期地球生命如何取得可用的磷提供了具體劇本。\n\n【研究問題】生命為什麼偏愛磷酸酯？因為它穩定、帶電、能串起長鏈；但這也帶來難題：磷酸鹽在自然水中極易與鈣結合沉澱成磷灰石，生物可利用的磷少得可憐，而磷酸酯本身又會水解，常溫下半衰期僅約一年。核心疑問於是變成：在沒有酶、沒有燒杯的天然環境裡，磷酸酯能否自行形成並保留下來？先前文獻只報告過隕石中的烷基膦酸，磷酸酯從未被證實，這正是關鍵缺口。\n\n【研究方法】團隊分析兩類貝努樣本：均質化的聚合樣，以及富含蒸發岩礦物的「斑駁」顆粒，各約 20 mg。先以室溫超純水萃取三次，再以 80°C 熱水萃取，取得水溶性有機物。分析使用自行優化的離子層析—高解析質譜（IC-HRMS，解析度約 14 萬），可偵測 1–10 fmol 的含磷分子；再以液相層析質譜交叉驗證，並用人工合成的羥基膦酸酯異構物排除「同質量、不同分子」的誤判。為確認訊號不是萃取過程「煮」出來的，他們做了烘烤 SiO2 空白、超純水空白，以及把氘標記甲醇與磷酸鹽摻入 Orgueil 隕石的對照實驗。最後以甲醇、磷酸鹽與尿素在 80°C 加熱 24 小時，模擬蒸發濃縮。\n\n【結果】斑駁樣本含約 200 pmol/g 甲基磷酸酯與 100 pmol/g 乙基磷酸酯，是聚合樣（約 100 與 30）的兩倍以上；對照的默奇森隕石恰好相反，磷酸酯僅約 10 pmol/g，膦酸卻超過 1,000 pmol/g；Orgueil 則兩者皆未檢出。關鍵在於水解時鐘：pH 7、100°C 下磷酸酯半衰期約一週，25°C 約一年；磷鐵礦在水中一萬年內就氧化。因此星際冰光化學與磷鐵礦反應都「來不及留下」，唯一合理的是水體晚期蒸發：磷酸鹽與甲醇被濃縮、脫水，一邊生成磷酸酯、一邊把水抽走。實驗也證實尿素能大幅提高產率，而貝努樣本含約 171 nmol/g 尿素與多磷酸鹽。這意味早期地球的富碳酸鹽蒸發池，很可能就是生命磷酸化的搖籃；Orgueil 測不到，則可能因地球風化洗掉了易溶的磷酸鹽。",
+      "en": "**Summary:** NASA's OSIRIS-REx mission returned pristine material from asteroid Bennu, and inside it a team has now found something never before seen in nature outside biology: phosphoesters. Methyl and ethyl phosphate — molecules built on the C–O–P linkage that anchors ATP, DNA and phospholipids — turn up at 30–200 pmol per gram. Previously only alkyl phosphonates (C–P bonds) had been reported in meteorites. The finding converts abiotic phosphorylation from a laboratory curiosity into a geological process that actually ran on a small carbonaceous asteroid, and hands origin-of-life researchers a concrete, testable recipe for how early Earth might have obtained usable phosphorus.\n\n**Problem:** Every living cell runs on phosphate esters, yet no one had ever found one that formed without life. The obstacle is chemistry: phosphate binds calcium avidly and precipitates as apatite, leaving little dissolved phosphate available, and phosphoesters hydrolyse readily, with half-lives of roughly a year at room temperature. The question, then, is whether natural, enzyme-free settings can both make and preserve these bonds. Laboratory successes had relied on highly engineered conditions — concentrated urea, borate, dried films — leaving open whether such chemistry ever happened in the real world. That gap is exactly what a pristine asteroid sample can fill.\n\n**Approach:** The team analysed two Bennu samples (about 20 mg each): a homogenized aggregate and a 'mottled' particle rich in evaporite minerals. They extracted with room-temperature ultrapure water, then hot water at 80 °C, and ran the extracts on ion chromatography coupled to high-resolution mass spectrometry, a custom setup sensitive to 1–10 fmol. Liquid chromatography–mass spectrometry provided an independent check, and synthetic isomer standards ruled out look-alike molecules. To exclude artefacts, they processed baked SiO2 blanks and water blanks, and extracted the Orgueil meteorite spiked with deuterated methanol and phosphates — no labelled product appeared. Finally, they heated methanol, phosphate and urea at 80 °C for 24 hours to mimic evaporative concentration.\n\n**Results:** The mottled sample carried roughly 200 pmol/g methyl phosphate and 100 pmol/g ethyl phosphate, more than twice the aggregate's ~100 and ~30. The Murchison meteorite showed the opposite pattern — only ~10 pmol/g phosphoester but >1,000 pmol/g phosphonate — and Orgueil yielded neither. Because phosphoesters survive only about a week at 100 °C and roughly a year at 25 °C, and schreibersite oxidizes within about 10⁴ years, pre-accretionary or early aqueous routes could not have left a signature. Only late-stage brine evaporation works: as water leaves, phosphate and methanol concentrate and dehydrate into esters faster than they can hydrolyse. The experiments confirmed this, with urea sharply boosting yield — and Bennu contains ~171 nmol/g urea plus polyphosphates. Carbonate-rich evaporitic pools on early Earth, the authors argue, may well have done the same."
+    },
+    "keyArticle": {
+      "title": "Evidence of abiotic phosphorylation in samples from asteroid Bennu",
+      "authors": [
+        "Yuta Hirakawa",
+        "Yoshinori Takano",
+        "Toshiki Koga",
+        "Yoshihiro Furukawa",
+        "Yasuhiro Oba",
+        "Hiroshi Naraoka",
+        "Daniel P. GLAVIN",
+        "Jason P. Dworkin",
+        "Naohiko Ohkouchi",
+        "Harold C. Connolly Jr.",
+        "Dante S. LAURETTA"
+      ],
+      "doi": "10.1038/s41586-026-11329-2",
+      "pages": "59-64"
+    },
+    "images": [
+      {
+        "url": "data/images/nature/nature-2026-12-02-02-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1038/s41586-026-11329-2",
+      "doi": "https://doi.org/10.1038/s41586-026-11329-2"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-08T06:36:55.550272+00:00",
+    "source": "openalex"
+  }
+}
