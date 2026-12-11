@@ -1,0 +1,49 @@
+{
+  "id": "nature-2026-12-02-03",
+  "journal": "Nature",
+  "volume": "660",
+  "issue": "8144",
+  "date": "2026-12-02",
+  "coverImage": {
+    "url": "data/images/nature/nature-2026-12-02-03-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "顛覆教科書的物理奇景：科學家歷時八十年，首度捕獲「反向」超音速稀疏震波",
+      "en": "The Shock Wave That Defies Intuition: Physicists Catch the First Rarefaction Shock in Dense Vapor"
+    },
+    "summary": {
+      "zh": "【總結】在古典氣體動力學的教科書中，震波向來意味著氣體受到劇烈壓縮、壓力陡然飆升；而膨脹或「稀疏」過程則永遠只能溫和、漸進地平滑展開。然而，由荷蘭台夫特理工大學團隊主導的一項跨時代實驗，徹底打破了這項維持八十年的物理鐵律。研究團隊利用特製的高溫高壓震波管與分子結構極度複雜的矽氧烷稠密蒸氣，首次在實驗室中觀測並量測到了「稀疏震波」（Rarefaction Shock Waves, RSWs）。在這處極度特殊的非古典氣體動力學體系中，壓力不是暴增，而是經歷了跳躍式的斷崖驟降，且這道減壓震波以超越未擾動介質音速的超音速姿態狂飆前行。這項發現不僅證實了由物理學大師貝特（Hans Bethe）與澤爾多維奇（Yakov Zel'dovich）等人奠定的非古典理論，更為未來無震波微型有機朗肯循環透平機、超臨界奈米微粒製造以及緻密天體物理模擬開闢了嶄新航道。\n\n【研究問題】傳統流體力學建立於理想氣體或常見簡單分子（如空氣、水蒸氣）的假設之上。在這些介質中，氣體動力學的基本導數 $\\Gamma$ 恆為正值，熱力學第二定律與聲速特性決定了稀疏波在傳播時必定相互分離、散開形成平緩的「稀疏扇」（rarefaction fan），絕不可能匯聚成劇烈的不連續震波面。早在 1940 年代，貝特與澤爾多維奇各自獨立推導出廣義震波理論，並預測若流體由巨大複雜分子構成、且處於鄰近氣液臨界點的高溫稠密蒸氣狀態時，分子的極高熱容與強烈非理想作用力可能讓 $\\Gamma$ 轉為負值，進而誘發「稀疏震波」；隨後在 1970 年代，湯普森（Philip Thompson）將其定名為 BZT 流體理論。然而，要在臨界點極限邊緣精確維持極高的溫度與壓力，同時克服流體高溫熱分解與毫秒級超高速量測的雙重挑戰，使這項預言懸置了整整八十年，實驗室中始終無人能親眼得見。\n\n【研究方法】研究團隊為此量身打造了名為 ASTER 的非對稱路德維格管（Ludwieg tube）。他們選用無毒、具備極佳熱穩定性的環狀六聚矽氧烷油 D6（分子量達 444.92 g/mol）作為實驗工質。研究人員將這根長 3 公尺、內徑 3 公分的特製不鏽鋼管加熱至接近氣液臨界溫度（約 372 °C），並精細注液加壓至約 9.3 bar，使 D6 處於 $\\Gamma < 0$ 的非理想稠密乾蒸氣狀態。實驗發動瞬間，機械裝置精準擊碎隔離高壓管與真空槽的強化玻璃盤，高壓蒸氣隨即通過收縮擴張噴管產生音速阻塞流，誘發向管內深處逆流傳播的極致膨脹波。管壁上相隔特定距離配置了三組響應頻率高達 100 kHz 的高頻微型壓力傳感器，並結合精密的飛行時間法（time-of-flight），以毫秒級精度即時追蹤壓力階躍突變及波陣面傳播速度。實驗後更搭配氣相層析質譜儀（GC-MS），嚴格確認 D6 在極限測試下未發生化學裂解。\n\n【結果】實驗結果無可辯駁地證實了稀疏震波的存在。在 $\\Gamma = 0.88$ 的古典對照試驗中，壓力如常呈現平緩滑落；但在接近臨界點的非古典條件下（如試驗 2，預測 $\\Gamma = -0.02$），感測器記錄到了極其陡峭的壓力斷崖，壓降達 0.13 bar，震波傳播速度達到約 50 m/s，顯著高於靜止蒸氣原本的聲速（45.7 m/s），換算馬赫數達 1.08，滿足了超音速傳播的嚴苛理論判定。當團隊進一步調整熱力學初始條件，使負 $\\Gamma$ 絕對值擴大至 $-0.12$ 與 $-0.21$（試驗 3 與 4）時，壓力突降進一步放大至 0.22 bar 與 0.25 bar，波陣面馬赫數更攀升至 1.11 與 1.20，且波跨越過程微量增熵，完美契合非古典氣動力學的強度增長模型。更關鍵的是，重複實驗的波速標準差小於 1 m/s，展現了極高的再現性。這項突破終結了長達近一個世紀的物理猜想，不僅奠定了非古典氣動力學的實驗基石，也為開發零震波阻力的超高效有機廢熱發電渦輪機與理解中子星碰撞中的非凸流體動力學提供了實質支撐。",
+      "en": "**Summary:** For more than eighty years, an ironclad rule has dominated the foundations of compressible fluid mechanics: compression can sharpen into a violent, discontinuous shock wave, but expansion must always unfold gradually as a smooth rarefaction fan. Now, an international team led by researchers at Delft University of Technology has overturned this textbook orthodoxy. Publishing in *Nature*, the scientists report the first definitive laboratory observation of a \"rarefaction shock wave\"—an inverted, supersonic shock across which fluid pressure drops abruptly and discontinuously. Achieved using the dense, heavy vapor of a specialized silicone oil near its vapor-liquid critical point, this discovery confirms the existence of nonclassical gas dynamics, resolving an enigma that dates back to the Second World War and unlocking transformative possibilities for industrial energy conversion and astrophysics.\n\n**Problem:** Classical gas dynamics rests on the ideal gas assumption, where sound waves travel faster in compressed fluid than in expanded fluid, forcing rarefaction waves to disperse. However, in the 1940s, theoretical giants Hans Bethe and Yakov Zel'dovich independently realized that thermodynamics permits an exception: in dense vapors of molecules possessing exceptionally large heat capacities near their vapor-liquid critical point, the fundamental derivative of gas dynamics, $\\Gamma$, can drop below zero. In the 1970s, Philip Thompson formalized the theory of these \"BZT fluids,\" predicting that expansion waves would coalesce rather than spread, steepening into a supersonic rarefaction shock. Yet, because producing these conditions requires bringing complex organic compounds perilously close to critical points without triggering thermal decomposition, nonclassical gas dynamics remained an unverified mathematical curiosity for eight decades.\n\n**Approach:** To capture this elusive phenomenon, the researchers constructed ASTER, a custom 3-meter stainless-steel Ludwieg shock tube facility. They selected siloxane D6 (dodecamethylcyclohexasiloxane), an organic fluid composed of large, multi-atomic ring structures featuring high thermal stability and an exceptionally high specific heat capacity. Heating the tube to roughly 372 °C and pressurizing it up to 9.3 bar, they steered the dense vapor into the exotic thermodynamic regime where $\\Gamma < 0$. The expansion was triggered by fracturing a brittle glass disc separating the high-pressure tube from an evacuated tank, choked by a downstream convergent-divergent nozzle. Arrayed along the tube, three ultra-fast pressure transducers recorded real-time pressure profiles at 100 kHz, while a time-of-flight method mapped the wave speed. Rigorous post-test gas chromatography–mass spectrometry (GC-MS) confirmed the chemical purity and structural integrity of the fluid throughout the heating and expansion cycles.\n\n**Results:** The measurements delivered unambiguous proof of nonclassical wave dynamics. While control tests under positive $\\Gamma$ conditions produced textbook expansion fans with gradual pressure drops over 10 milliseconds, experiments in the negative $\\Gamma$ regime revealed an abrupt pressure plunge of 0.13 bar. Traveling at approximately 50 m/s, this rarefaction wave outran the ambient speed of sound (45.7 m/s), registering a supersonic Mach number of $M = 1.08$. Further tests systematically pushing $\\Gamma$ to $-0.12$ and $-0.21$ intensified the shock, driving the pressure drop to 0.25 bar and the shock Mach number to 1.20, perfectly tracking theoretical scaling. Repeated trials confirmed pristine experimental reproducibility with wave-speed variations below 1 m/s. Beyond rewriting fluid mechanics curricula, confirming that rarefaction shocks exist validates non-ideal hydrodynamic models governing neutron star mergers and provides a foundation for shock-free organic Rankine cycle turbines capable of extracting waste heat at unprecedented efficiencies."
+    },
+    "keyArticle": {
+      "title": "Generation and measurement of rarefaction shock waves in dense vapours",
+      "authors": [
+        "Piero Colonna",
+        "Chandrasekhar Medipati",
+        "Bertrand Mercier"
+      ],
+      "doi": "10.1038/s41586-026-11310-z",
+      "pages": "368-372"
+    },
+    "images": [
+      {
+        "url": "data/images/nature/nature-2026-12-02-03-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1038/s41586-026-11310-z",
+      "doi": "https://doi.org/10.1038/s41586-026-11310-z"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-11T09:39:53.827129+00:00",
+    "source": "openalex"
+  }
+}

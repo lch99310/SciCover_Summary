@@ -1,0 +1,45 @@
+{
+  "id": "science-2026-12-03-03",
+  "journal": "Science",
+  "volume": "394",
+  "issue": "6828",
+  "date": "2026-12-03",
+  "coverImage": {
+    "url": "data/images/science/science-2026-12-03-03-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "從太空常溫細胞保存到每秒十億影格高速攝影：解析尖端科研工具的新突破",
+      "en": "From Microgravity Cell Shields to Billion-Frame Cameras: The Frontiers of Laboratory Tooling"
+    },
+    "summary": {
+      "zh": "【總結】本期《科學》（Science）新產品專欄聚焦於一系列推動現代實驗室極限的前沿技術裝備與生物樣品方案。從解決傳統組織病理學中遺傳物質易碎降解的「高RNA品質石蠟包埋（FFPE）組織樣本庫」，到支援微量殘留病灶（MRD）與液態活檢的多重精準腫瘤學檢測工具，再到打破冷鏈限制、以海藻酸鈉水凝膠實現太空微重力細胞常溫運輸的革命性技術，以及專為慣性局限融合研究打造、拍攝速度高達每秒10億影格的超高速相機。這些創新工具共同展示了實驗科學如何朝向極端條件、極高解析度與極致分子完整性邁進。\n\n【研究問題】在前沿生物醫藥與高能物理探索中，傳統實驗方法正面臨嚴峻瓶頸。生物學界長期受限於兩大痛點：一是常規FFPE組織製備過程中甲醛與高溫對RNA的不可逆破壞，導致生物標記探索頻頻出現假象；二是太空微重力生物實驗依賴繁重且脆弱的超低溫冷凍鏈，耗費巨額有效載荷與物流成本。同時，在精準腫瘤學中，微量血液中的腫瘤DNA往往因檢測通量不足而被遺漏；而在核融合能源開發中，電漿射流的微秒級極速動態更難以被常規成像捕捉。\n\n【研究方法】針對這些技術斷層，跨領域產業與科研團隊提出了對應的工程創新。Amsbio透過低溫保存流程與嚴格篩選機制，建立了涵蓋30多種腫瘤的人類FFPE組織庫，徹底克服固定過程中的RNA水解問題；Atelerix與Frontier Space則利用專利的海藻酸鈉水凝膠微膠囊包埋技術，讓懸浮哺乳動物細胞得以在常溫下穩定承受往返近地軌道的極端環境；Bio-Rad透過微滴數位PCR（ddPCR）平台的進階探針與光學多工通道設計，在單一反應孔中同時分離並解析多達數個突變位點；Specialised Imaging則採用多通道分幅技術，設計出具備極短曝光與超精準時序控制的SIMD32相機系統。\n\n【結果】這些研發成果帶來了顯著的技術躍進：高品質FFPE組織庫使空間轉錄組學與多體學研究能直接採用具備完整臨床數據的樣本，大幅降低生物標記研發的偽陽性率；常溫細胞包埋技術消除了太空飛行中乾冰冷凍對載荷重量的消耗，使在軌生物製藥與蛋白質結晶實驗大幅降本增效；液態活檢系統成功將單孔分析的多重檢測能力擴展至4種突變靶標，降低了罕見癌症追蹤對患者樣本體積的苛求；而SIMD32超高速相機實現了無陰影、無視差且達每秒10億影格（1 billion fps）的連續32幀捕捉，為英國帝國理工學院解析高密度電漿交互作用提供了前所未見的觀測窗口。",
+      "en": "**Summary:** This technology showcase in *Science* highlights a transformative array of commercial instruments and biological platforms pushing the boundaries of modern experimental research. Across four distinct domains, newly developed technologies address long-standing physical and biochemical constraints: cold-preserved formalin-fixed paraffin-embedded (FFPE) tissue banks with preserved RNA integrity, next-generation multiplex droplet digital assays for precision oncology, ambient-temperature alginate hydrogel encapsulation for orbital cell biology, and a multi-channel framing camera capable of capturing high-energy plasma dynamics at one billion frames per second.\n\n**Problem:** Empirical investigation in molecular biology, translational medicine, and high-energy-density physics often collides with severe technological bottlenecks. In spatial multi-omics and cancer biomarker discovery, routine FFPE fixation typically degrades RNA, rendering historical tissue archives molecularly unreliable. In space biotechnology, reliance on cryogenic cold chains consumes exorbitant payload mass and risks catastrophic sample loss. Concurrently, precision oncology requires multiplexed liquid biopsy detection from minuscule sample volumes, while inertial fusion research lacks diagnostic cameras fast enough to freeze nanosecond-scale plasma instabilities without optical artifacts.\n\n**Approach:** The featured innovations dismantle these barriers through materials science, fluidics, and high-speed optics. Amsbio introduced ethically sourced FFPE tissue archives from over 30 tumor types preserved under cold conditions to arrest enzymatic and chemical degradation of nucleic acids. Bio-Rad expanded droplet digital PCR (ddPCR) workflows with advanced probe architectures that decouple target recognition from signal generation, quadrupling plexing capacity per reaction well. Addressing microgravity logistics, Atelerix partnered with Frontier Space to implement a patented alginate hydrogel encapsulation matrix that immobilizes suspended mammalian cells at room temperature. For extreme physics, Specialised Imaging developed the SIMD32 camera, using double-shot multichannel intensified sensors with microsecond-to-nanosecond timing control.\n\n**Results:** The practical yields of these commercialized platforms represent major operational leaps. Researchers can now conduct spatial transcriptomics on robust, clinically annotated FFPE cohorts without the high failure rates of degraded RNA. The alginate hydrogel platform eliminates the logistical overhead of cryogenic freezers on space missions, substantially lowering payload costs for orbital biomanufacturing. In cancer tracking, four-target multiplexing per reaction well minimizes precious clinical fluid requirements for minimal residual disease (MRD) monitoring. Finally, with acquisition speeds reaching 1 billion frames per second across 32 individual frames without parallax, the SIMD32 framing camera equips institutions like Imperial College London with the temporal fidelity needed to decipher plasma jet interactions for inertial confinement fusion energy."
+    },
+    "keyArticle": {
+      "title": "New Products",
+      "authors": [],
+      "doi": "10.1126/science.aeo6344",
+      "pages": "1152"
+    },
+    "images": [
+      {
+        "url": "data/images/science/science-2026-12-03-03-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1126/science.aeo6344",
+      "doi": "https://doi.org/10.1126/science.aeo6344"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-11T09:38:21.848924+00:00",
+    "source": "openalex"
+  }
+}

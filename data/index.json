@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T06:48:19.125748+00:00",
+  "lastUpdated": "2026-12-11T09:46:04.016107+00:00",
   "articles": [
     {
       "id": "science-2026-12-03-02",
@@ -9,6 +9,15 @@
       "title_zh": "讓量子糾錯碼「動」起來：百比特超導晶片上實現首套容錯邏輯門操作",
       "title_en": "Beyond Frozen Memory: A 107-Qubit Superconducting Processor Learns to Choreograph Logical Gates",
       "cover_url": ""
+    },
+    {
+      "id": "science-2026-12-03-03",
+      "journal": "Science",
+      "date": "2026-12-03",
+      "path": "articles/2026/12/science-2026-12-03-03.json",
+      "title_zh": "從太空常溫細胞保存到每秒十億影格高速攝影：解析尖端科研工具的新突破",
+      "title_en": "From Microgravity Cell Shields to Billion-Frame Cameras: The Frontiers of Laboratory Tooling",
+      "cover_url": "data/images/science/science-2026-12-03-03-cover.jpg"
     },
     {
       "id": "science-2026-12-03",
@@ -27,6 +36,15 @@
       "title_zh": "小行星上的第一道生命鍵結：貝努樣本驚見非生物合成的磷酸酯",
       "title_en": "On Asteroid Bennu, Life's Favourite Chemical Bond Built Itself",
       "cover_url": "data/images/nature/nature-2026-12-02-02-cover.jpg"
+    },
+    {
+      "id": "nature-2026-12-02-03",
+      "journal": "Nature",
+      "date": "2026-12-02",
+      "path": "articles/2026/12/nature-2026-12-02-03.json",
+      "title_zh": "顛覆教科書的物理奇景：科學家歷時八十年，首度捕獲「反向」超音速稀疏震波",
+      "title_en": "The Shock Wave That Defies Intuition: Physicists Catch the First Rarefaction Shock in Dense Vapor",
+      "cover_url": "data/images/nature/nature-2026-12-02-03-cover.jpg"
     },
     {
       "id": "nature-2026-12-02",
@@ -263,6 +281,15 @@
       "cover_url": "data/images/cell/cell-2026-11-01-06-cover.jpg"
     },
     {
+      "id": "cell-2026-11-01-07",
+      "journal": "Cell",
+      "date": "2026-11-01",
+      "path": "articles/2026/11/cell-2026-11-01-07.json",
+      "title_zh": "解鎖人類大腦基底核的發育密碼：單細胞 3D 表觀基因體圖譜揭示神經同步分化與疾病風險",
+      "title_en": "Wiring the Basal Ganglia: A 3D Multi-Omic Atlas Maps Synchronized Maturation and Disease Vulnerabilities in the Developing Brain",
+      "cover_url": "data/images/cell/cell-2026-11-01-07-cover.jpg"
+    },
+    {
       "id": "cell-2026-11-01",
       "journal": "Cell",
       "date": "2026-11-01",
@@ -270,6 +297,15 @@
       "title_zh": "大腦如何優雅或殘酷地老去？530萬個細胞揭開靈長類大腦的衰老時鐘",
       "title_en": "The Cellular Clockwork of the Primate Brain: A 5-Million-Cell Atlas of Aging",
       "cover_url": "data/images/cell/cell-2026-11-01-cover.jpg"
+    },
+    {
+      "id": "journal-of-development-economics-2026-10-31",
+      "journal": "Journal of Development Economics",
+      "date": "2026-10-31",
+      "path": "articles/2026/10/journal-of-development-economics-2026-10-31.json",
+      "title_zh": "開進街頭的流動診所，為何醫得好初訪卻救不了沉痾？巴西無家者的公衛啟示",
+      "title_en": "Bringing Medicine to the Pavement: Why Mobile Clinics Expand Healthcare Access but Stumble on Cure",
+      "cover_url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-10-31-cover.jpg"
     },
     {
       "id": "science-2026-10-29-02",
@@ -297,6 +333,15 @@
       "title_zh": "零磁場下的自旋「左右手」：物理學家在交錯磁體中捕獲手性磁振子",
       "title_en": "The Handedness of Zero: Physicists Uncover Chiral Magnons in an Altermagnetic Frontier",
       "cover_url": "data/images/science/science-2026-10-29-cover.jpg"
+    },
+    {
+      "id": "american-sociological-review-2026-10-26",
+      "journal": "American Sociological Review",
+      "date": "2026-10-26",
+      "path": "articles/2026/10/american-sociological-review-2026-10-26.json",
+      "title_zh": "家庭政策真的能拯救「母職懲罰」嗎？來自27國面板數據的逆轉解答",
+      "title_en": "Can Family Policies Truly Dismantle the Motherhood Penalty? Evidence from 27 Countries",
+      "cover_url": "data/images/american-sociological-review/american-sociological-review-2026-10-26-cover.jpg"
     },
     {
       "id": "international-organization-2026-10-26",
@@ -450,6 +495,15 @@
       "title_zh": "當愛因斯坦改寫元素週期表：科學家首次在106號超重元素中證實「相對論化學鍵弱化」",
       "title_en": "Relativity at the Edge of the Periodic Table: The Surprising Fragility of Seaborgium Hexacarbonyl",
       "cover_url": "data/images/nature/nature-2026-10-07-cover.jpg"
+    },
+    {
+      "id": "international-organization-2026-10-02-02",
+      "journal": "International Organization",
+      "date": "2026-10-02",
+      "path": "articles/2026/10/international-organization-2026-10-02-02.json",
+      "title_zh": "趁虛而入還是引火自焚？當鄰國陷入內亂，「臨終窺伺戰爭」為何並非必然爆發",
+      "title_en": "Striking at the Deathbed: Why Internal Turmoil Rarely Guarantees Foreign Invasion",
+      "cover_url": ""
     },
     {
       "id": "international-organization-2026-10-02",

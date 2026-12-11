@@ -1,0 +1,47 @@
+{
+  "id": "journal-of-development-economics-2026-10-31",
+  "journal": "Journal of Development Economics",
+  "volume": "185",
+  "issue": "",
+  "date": "2026-10-31",
+  "coverImage": {
+    "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-10-31-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "開進街頭的流動診所，為何醫得好初訪卻救不了沉痾？巴西無家者的公衛啟示",
+      "en": "Bringing Medicine to the Pavement: Why Mobile Clinics Expand Healthcare Access but Stumble on Cure"
+    },
+    "summary": {
+      "zh": "【總結】這項發表於《發展經濟學期刊》的開創性研究，評估了巴西全國性政策「街頭流動診所」（Mobile Street Clinics）對無家者醫療利用的真實成效。研究發現，流動診所顯著且持久地提升了街頭基層醫療服務量，並成功引導街頭弱勢群體進入社區心理與成癮照護體系；然而，它卻未能改善需要長期追蹤的嚴重疾病——肺結核的治療完成率。這項大規模因果研究揭示了公共衛生的關鍵瓶頸：單純降低就醫門檻足以「打開醫療之門」，但若缺乏持續性的社會支持與生活穩定機制，僅靠流動照護仍難以維繫長達數月的連續性治療。\n\n【研究問題】全球約有1.5億無家者，其死亡風險遠高於一般人口，常伴隨心理疾患、成癮及傳染病。然而，即使在提供全民免費醫療的國家（如巴西的SUS系統），無家者也因身分污名、缺乏信任與居無定所，難以利用基層診所，往往等到病情惡化才使用高成本的急診。過去關於無家者健康介入的研究大多侷限於高收入國家的小型隨機對照試驗，缺乏發展中國家大規模醫療政策的因果證據。究竟將診所直接「開到街頭」，能否有效化解體制障礙，並帶來真正的健康改善？這成為全球極端貧困與公衛政策急需解答的難題。\n\n【研究方法】作者利用巴西於2015至2023年間在全國逐步推行「街頭流動診所」的時空差異，構建交錯雙重差分模型（Staggered Difference-in-Differences），比較不同時期導入政策的81個市鎮與5,399個未導入市鎮。研究串聯了多個珍貴的全國性行政資料庫，包括記錄街頭與診所服務位置的基層醫療系統（SISAB）、明確標記無家者身分的精神心理照護系統（SIA-PS）、追蹤肺結核完整療程與中斷紀錄的通報系統（SINAN），以及社會福利名冊（CadÚnico）。透過嚴謹的事前平行趨勢檢驗與多重穩健性估計，排除了無家者人口自然增長或其他同期政策的干擾。\n\n【結果】研究呈現出令人深思的雙重面向。在「擴大接觸」方面，流動診所成效斐然：市鎮引入診所後，每十萬人中的街頭基層醫療服務量暴增約600次（相較於基線均值25次），涵蓋藥癮戒治、慢性病與生殖健康；同時，無家者使用社區心理與成癮照護（CAPS）的次數增加了2.2倍（每十萬人增加多達22次服務）。然而在「治療連續性」方面，結果卻令人沮喪：雖然每十萬人中新篩檢出的無家者肺結核病例增加0.62起，但增加的案例幾乎全數在完成治療前中途失聯放棄，最終成功治癒率毫無改善。這項發現警示各國決策者：流動診所是極佳的篩檢與初級接觸網絡，但要對抗結核病等頑疾，必須搭配住居保障或經濟誘因，否則診斷反而可能淪為無疾而終的徒勞。",
+      "en": "**Summary:** This pioneering study examines the impact of Brazil's nationwide \"Mobile Street Clinics\" (Consultório na Rua) on healthcare utilization among people experiencing homelessness. Exploiting the staggered rollout of the program across Brazilian municipalities, the paper reveals that mobile medical teams dramatically and persistently increased on-the-street primary care visits and downstream community-based psycho-social care. However, they failed to improve treatment continuity or cure rates for tuberculosis, a condition requiring a sustained multi-month regimen. The findings demonstrate that while lowering access barriers succeeds in bringing marginalized populations into the health system, outreach alone cannot overcome the structural obstacles to continuous, long-term clinical care.\n\n**Problem:** Homelessness represents an acute public health emergency, characterized by severe excess mortality, rampant substance abuse, and untreated infectious diseases. Even in nations with universal, free-of-charge healthcare like Brazil's Unified Health System (SUS), unhoused individuals face formidable institutional barriers—including social stigma, administrative hurdles, and deep distrust—leading to severe under-use of preventive care and costly over-reliance on emergency departments. Prior empirical literature has relied primarily on small-scale randomized trials in affluent Western nations, leaving a glaring evidentiary void regarding large-scale, state-sponsored healthcare interventions in the developing world, where the vast majority of the global homeless population resides.\n\n**Approach:** The author leveraged high-resolution administrative microdata spanning 2015 to 2023 across Brazilian municipalities within a staggered difference-in-differences econometric framework. The identification strategy compares 81 municipalities adopting mobile clinics at different points in time against 5,399 non-adopting municipalities. The analysis synthesizes multiple national registries: primary care records categorized by service delivery location (SISAB), outpatient psychiatric and addiction consultations explicitly identifying unhoused patients (SIA-PS), and longitudinal disease registries tracking tuberculosis diagnostic procedures and patient retention through treatment completion (SINAN). Rigorous event-study checks confirm parallel pre-trends, and extensive robustness checks rule out demographic shifts or concurrent local welfare expansions.\n\n**Results:** The empirical findings paint a nuanced picture of targeted outreach. On the intensive margin of primary care access, introducing a mobile clinic expanded street-level primary consultations by approximately 600 visits per 100,000 residents, relative to a baseline of just 25, addressing diverse conditions from harm reduction to prenatal health. It also catalyzed an increase of up to 22 psycho-social clinic consultations per 100,000 residents among homeless individuals (a more than twofold jump from the baseline mean of 10). Conversely, mobile clinics hit a hard wall regarding treatment continuity: although homeless tuberculosis case detection rose by 0.62 per 100,000, this surge was driven almost entirely by patients who abandoned their medication before completion. Successfully cured cases remained statistically unchanged, showing that doorstep medicine must be coupled with material stability, housing, or targeted financial incentives to achieve durable curative health outcomes."
+    },
+    "keyArticle": {
+      "title": "Increasing healthcare usage among the homeless: Evidence from Mobile Street Clinics in Brazil",
+      "authors": [
+        "Malte Becker"
+      ],
+      "doi": "10.1016/j.jdeveco.2026.103956",
+      "pages": "103956"
+    },
+    "images": [
+      {
+        "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-10-31-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.jdeveco.2026.103956",
+      "doi": "https://doi.org/10.1016/j.jdeveco.2026.103956"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-11T09:46:03.979406+00:00",
+    "source": "openalex"
+  }
+}

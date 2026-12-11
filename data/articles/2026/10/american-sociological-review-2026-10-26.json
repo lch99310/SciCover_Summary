@@ -1,0 +1,48 @@
+{
+  "id": "american-sociological-review-2026-10-26",
+  "journal": "American Sociological Review",
+  "volume": "91",
+  "issue": "6",
+  "date": "2026-10-26",
+  "coverImage": {
+    "url": "data/images/american-sociological-review/american-sociological-review-2026-10-26-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "家庭政策真的能拯救「母職懲罰」嗎？來自27國面板數據的逆轉解答",
+      "en": "Can Family Policies Truly Dismantle the Motherhood Penalty? Evidence from 27 Countries"
+    },
+    "summary": {
+      "zh": "【總結】在女性教育與職場成就全面崛起的今天，生育依然是一道難以跨越的性別分水嶺。近年學界有兩篇轟動的研究（如 Kleven 等人對奧地利的半世紀追蹤）甚至提出悲觀論調：育兒假與托育補貼對縮小性別不平等幾乎毫無作用。然而，本研究整合了27個高收入國家長達16年的縱向追蹤數據，將鏡頭轉向「伴侶內部互動」，強勢打破了政策無效論。研究發現，家庭政策不僅深刻重塑了新手父母的工時分配，更動搖了經濟學奉為圭臬的「相對資源理論」——合理的托育政策與適度的產假能有效保護女性勞動參與，但過度漫長的育兒假反而會將高收入女性也推向傳統主婦的陷阱。\n\n【研究問題】傳統社會學與經濟學普遍認為，家務與職場分工由伴侶雙方的「相對資源」（即誰賺得多、誰學歷高）以及福利國家的家庭政策共同決定。然而，近期的實證研究卻接連交出「政策無效」的震撼彈，指稱托育補助與產假擴張對撫平母職懲罰幾乎沒有長遠效益。本研究直面這場學術震盪：家庭政策真的淪為花架子了嗎？過去研究的盲點在於往往只看「個人」層面的橫截面比較或單一保守國家的特例，忽略了生育決策本質上是「伴侶內部」的動態協商，且忽視了個體在進入婚姻與生育時的未觀察選擇性偏差。\n\n【研究方法】作者團隊克服了跨國數據難以比對的屏障，深度整合了美國SIPP、德國GSOEP、英國BHPS/UKHLS以及涵蓋歐洲多國的EU-SILC等五大重量級家庭追蹤調查，鎖定2004至2020年間27個高所得國家、共7,511對在育前均為雙薪的異性伴侶（合計20,885個伴侶-年度觀察值）。方法上採用三層隨機截距與隨機斜率混合效應模型（伴侶年度嵌套於伴侶、再嵌套於國家），並以樣條函數（splines）精確刻劃政策的非線性影響（以26週產假為節點），同時結合配對傾向分數與伴侶固定效應檢驗，徹底排除國家文化觀念與個別家戶選擇特徵的干擾。\n\n【結果】研究揭示了清晰的「政策塑造分工」機制：第一，適度長度的帶薪母職產假（約6個月/26週內）與豐富的幼兒托育資源（特別是0至2歲托育入學率）能顯著降低女性因生育承受的工時損失；相反地，超過半年的過長育兒假（如部分東歐國家達160週以上）會加劇母職懲罰，促使女性在產後第二、三年加速脫離職場。第二，政策深刻扭轉了伴侶間的議價模式：在托育充足與適度產假的環境下，即使育前女方收入遠低於男方，伴侶依然傾向維持雙薪與平等工時；但當法定育兒假極度冗長時，即便原本「女高男低」的女性經濟支柱家庭，妻子產後退回家庭承擔無償照護的機率也大幅激增。這證明古典家務分工理論並非普世鐵律，政策設計若不謹慎，善意亦可能反噬性別平等。",
+      "en": "**Summary:** Despite decades of gains in female educational and economic attainment, parenthood remains the definitive fracture point for gender equality in the labor market. While recent high-profile econometric analyses argued that welfare policies have virtually no real-world impact on maternal employment, this comprehensive study of 27 high-income democracies delivers a powerful counterargument. By reframing the analysis around dynamic couple-level negotiations rather than isolated individual trajectories, the authors prove that work-family policies actively reshape post-birth divisions of paid work. Generous public childcare and moderate paid maternal leave significantly alleviate parenthood penalties, while prolonged leaves unintentionally cement traditional gender roles—even overriding economic bargaining power.\n\n**Problem:** A persistent sociological consensus long held that public childcare and paid leave mitigate the motherhood wage and employment penalty. However, groundbreaking recent studies—notably Kleven et al. (2024) analyzing Austrian administrative records and Brady et al. (2020) across 21 rich democracies—shocked the field by finding null effects, arguing that expensive policy expansions failed to spur gender convergence. This paper confronts this empirical stalemate: did previous scholarship rely on confounded cross-sectional comparisons, or were recent null results artifacts of single-country institutional idiosyncrasies and a neglect of within-couple dynamics? Resolving this is critical for welfare state design and feminist economic policy.\n\n**Approach:** The authors harmonized five premier longitudinal panel datasets from 2004 to 2020—including the U.S. SIPP, the German SOEP, the British BHPS/UKHLS, and the European EU-SILC. The final sample focuses on 7,511 dual-earning couples (yielding 20,885 couple-year observations) across 27 countries before and after welcoming their first child. Methodologically, the study employs three-level mixed-effects linear and fractional models, incorporating random slopes to capture cross-level interactions between macro-level national policies and micro-level couple wage distributions. Linear splines evaluate non-linear leave thresholds (identifying a critical inflection point at 26 weeks), and country/couple fixed effects rigorously control for unobserved cultural norms, female labor force baseline rates, and selection into parenthood.\n\n**Results:** The findings reconcile decades of conflicting literature with nuanced precision. Moderate paid maternal leave (up to 26 weeks) and high childcare coverage for children aged 0–2 significantly buffer mothers against drastic drops in their share of paid work time. Conversely, prolonged maternal leave policies (exceeding 26 weeks, seen in countries like Hungary and Slovakia) severely penalize maternal employment over the subsequent three years. Crucially, policies moderate the classical economic principle of relative resources: under robust childcare infrastructure and moderate leave, couples divide paid labor equitably even when husbands were the primary pre-birth earners. Yet, extended maternal leaves trigger traditional gender specialization even among female-breadwinner couples. Work-family policies do matter—not merely by offsetting childcare costs, but by institutionally scripting how households negotiate gender and economic survival."
+    },
+    "keyArticle": {
+      "title": "Incentivizing Equality? How Work-Family Policies Affect Parenthood Penalties in 27 Countries",
+      "authors": [
+        "Allison Dunatchik",
+        "Pilar Goñalons-Pons"
+      ],
+      "doi": "10.1177/00031224261489790",
+      "pages": "966-998"
+    },
+    "images": [
+      {
+        "url": "data/images/american-sociological-review/american-sociological-review-2026-10-26-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1177/00031224261489790",
+      "doi": "https://doi.org/10.1177/00031224261489790"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-11T09:45:13.785743+00:00",
+    "source": "openalex"
+  }
+}

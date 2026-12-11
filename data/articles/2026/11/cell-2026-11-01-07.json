@@ -1,0 +1,86 @@
+{
+  "id": "cell-2026-11-01-07",
+  "journal": "Cell",
+  "volume": "189",
+  "issue": "23",
+  "date": "2026-11-01",
+  "coverImage": {
+    "url": "data/images/cell/cell-2026-11-01-07-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "解鎖人類大腦基底核的發育密碼：單細胞 3D 表觀基因體圖譜揭示神經同步分化與疾病風險",
+      "en": "Wiring the Basal Ganglia: A 3D Multi-Omic Atlas Maps Synchronized Maturation and Disease Vulnerabilities in the Developing Brain"
+    },
+    "summary": {
+      "zh": "【總結】基底核是調控人體運動、情緒反饋與高階認知運作的核心大腦中樞，但科學界過去對其胚胎期發育過程與染色質三維折疊機制的了解甚少。本研究由美國加州大學研究團隊領導，利用單核甲基化與染色質構象捕獲定序（snm3C-seq）結合高解析度空間轉錄組學，繪製出人類發育中基底核與抑制性神經元的立體表觀基因體圖譜。研究意外發現，基底核的主要神經元——棘狀投射神經元（SPN）呈現高度「同步」的表觀基因體重塑與亞型分化，與大腦皮質神經元的漸進非同步成熟形成強烈對比。此外，研究不僅揭示寡稠密膠質細胞在發育短暫階段會出現特殊的短程染色質折疊形態，更證明 SPN 顯著富集精神分裂症等精神疾病的遺傳風險，為理解神經發育障礙的病理起源開闢了全新維度。\n\n【研究問題】人類大腦的抑制性中間神經元與基底核神經元，均源於胚胎期腹側大腦短暫存在的「神經節隆起」（ganglionic eminences, GEs，分為外側 LGE、內側 MGE 與尾側 CGE）。過去神經科學主要聚焦於大腦皮質的興奮性神經元發育，對 GEs 如何產生多元抑制性神經元亞型、各亞區的分化時鐘是否存在差異，以及三維染色質構象如何協同 DNA 甲基化調控細胞命運等關鍵問題，仍存在巨大認知空白。此外，雖然許多精神與神經發育疾病（如精神分裂症、注意力不足過動症 ADHD）被認為源於發育異常，但這些遺傳風險變異究竟在發育的哪一個時間點、作用於哪一種特定細胞類型，過去始終缺乏單細胞精度的全基因組解答。\n\n【研究方法】研究團隊收集了橫跨妊娠中期（22–23 週）、晚期（35–42 週）及嬰兒出生後 1 至 7 個月共 9 位捐贈者的過百個原代腦組織樣本，並整合公開數據，構建出涵蓋 287,162 個單細胞核的龐大資料庫。他們採用了前沿的多組學技術 snm3C-seq，在單一細胞核中同時捕捉全基因組 DNA 胞嘧啶甲基化（包括 mCG 與神經元特異的非 CG 甲基化 mCH）與染色質立體構象（3C 交互作用）。為了驗證空間結構與原位表達，研究人員輔以 6,175 種 RNA 靶標的 CosMx 空間轉錄組技術，以及奈米級解析度的單分子染色質示蹤與 RNA MERFISH+ 成像技術。最後，團隊開發結合全基因組關聯分析（GWAS）的單細胞甲基化疾病相關評分（met-scDRS），系統性剖析疾病風險位點與發育軌跡的精準關聯。\n\n【結果】研究揭示了多項重磅發現：首先，三個神經節隆起的發育步調極不均勻，在妊娠中期，98% 的 CGE 與 100% 的 MGE 神經元仍處於未成熟狀態，而 LGE 來源的棘狀投射神經元（SPN）中僅有 5.52% 為未成熟細胞，且 SPN 呈現出前所未見的「同步」跳躍式表觀基因體重塑。其次，寡稠密膠質細胞（ODC）分化過程中存在一個轉瞬即逝的短程染色質構象狀態，打破了過去認為短程與長程構象僅代表膠質與神經元終末命運的傳統教條；在皮質發育中，顳葉皮質亦展現出比額葉等其他區域更快速的表觀遺傳成熟趨勢。最關鍵的是，透過 met-scDRS 分析，SPN（尤其是紋狀體條紋質與基質亞型）在嬰兒出生前後高度顯著地富集精神分裂症（SCZ）與注意力不足過動症（ADHD）的遺傳風險信號。這項研究不僅填補了人類大腦發育圖譜的關鍵拼圖，也為精神疾病的早期神經病理學研究確立了精準的靶標細胞與關鍵時間窗。",
+      "en": "**Summary:** The basal ganglia (BG) form the evolutionary core of human movement, reward processing, and higher-order executive function, yet the developmental mechanics governing their specialized circuitry have long remained obscure. In this milestone study published in *Cell*, a multidisciplinary team constructed a multimodal 3D-epigenomic and spatial atlas of the developing human BG and inhibitory interneurons across prenatal development and early infancy. Combining single-nucleus methyl-3C sequencing (snm3C-seq) with in situ spatial transcriptomics and super-resolution chromatin tracing, the authors uncovered that spiny projection neurons (SPNs)—the striatum's primary computation units—mature through a uniquely synchronized wave of 3D-epigenomic remodeling, fundamentally divergent from the asynchronous differentiation of cortical neurons. Furthermore, the atlas captures transient conformational states in glial lineages and pinpointed perinatal SPNs as central hubs harboring genetic susceptibility for neuropsychiatric disorders, redefining our architectural understanding of brain development.\n\n**Problem:** Inhibitory interneurons and striatal projection neurons originate within transient embryonic ventral bulges termed the ganglionic eminences (GEs: lateral, medial, and caudal). While dorsal neurogenesis of cortical excitatory circuits is well mapped, the transcriptional and 3D architectural dynamics directing GE progenitor specification remain deeply under-characterized in humans. Crucial questions persisted regarding the regional developmental pacing across GE subdomains, how three-dimensional chromatin folding coordinates with DNA methylation to enforce cell fate, and when specific cellular lineages become susceptible to polygenic psychiatric liabilities. Addressing these gaps has been severely constrained by the scarcity of primary prenatal and infant human subcortical tissues and the inability of traditional assays to jointly evaluate chromatin spatial architecture and DNA methylation within the same single cell.\n\n**Approach:** The investigators analyzed over 100 postmortem brain specimens spanning mid-gestation (22–23 gestational weeks [GW]), late gestation (35–42 GW), and early infancy (1–7 months postnatal), assembling an integrated dataset of 287,162 single nuclei. They deployed snm3C-seq to jointly profile genome-wide DNA cytosine methylation (CG and non-CG methylation) and high-order 3D chromatin conformation per nucleus. These epigenetic profiles were integrated with CosMx spatial transcriptomics profiling 6,175 genes and sequential RNA MERFISH+ coupled to optical chromatin tracing at targeted loci. Computational modeling—including dynamic regulatory events miner (DREM), hidden Markov model (ChromHMM) annotations, and methylation single-cell disease relevance scores (met-scDRS)—was leveraged to resolve temporal developmental trajectories and link cell-type-specific epigenomic states directly to disease-associated genetic variants.\n\n**Results:** The study unveiled distinct developmental tempos across the neurogenic zones: at 22–23 GW, roughly 98% of CGE-derived and 100% of MGE-derived cells were immature, compared with only 5.52% of LGE-derived neurons, confirming an accelerated differentiation trajectory in the LGE. Unlike cortical neurons that differentiate continuously and asynchronously, SPNs exhibited a discrete, highly synchronized 3D-epigenomic maturation program that segregated into distinct striosome, matrix, and eccentric subtypes during mid-gestation. Unexpectedly, oligodendrocyte lineage maturation featured a transient short-range chromatin conformation during early infancy, challenging the paradigm that compact short-range contacts are exclusive hallmarks of terminal neuronal identity. Finally, met-scDRS partitioned heritability revealed that perinatal SPNs are significantly enriched for common genetic risk variants associated with schizophrenia (SCZ) and attention-deficit/hyperactivity disorder (ADHD), identifying the developing striatum as a pivotal, vulnerable developmental nexus for psychiatric pathogenesis."
+    },
+    "keyArticle": {
+      "title": "A single-cell and spatial 3D multi-omic atlas of developing human basal ganglia",
+      "authors": [
+        "Matthew G. Heffel",
+        "Heng Xu",
+        "Oier Pastor-Alonso",
+        "Xinzhe Li",
+        "Mohammad S. Baig",
+        "Rayyan Irfan Ghoor",
+        "Runjia Li",
+        "Colin Kern",
+        "Joonho Kum",
+        "Yi Zhang",
+        "Jon Paino",
+        "Gaurav Singh Rathore",
+        "Chu-Yi Tai",
+        "Chu‐Yi Tai",
+        "Grant Tucker",
+        "Zoey Zhao",
+        "Angie Hou",
+        "Zachary von Behren",
+        "Mohini Bhade",
+        "Siqian Li",
+        "Kadellyn Sandoval",
+        "Jessica Scholes",
+        "Felicia Codrea",
+        "Jeffrey Calimlim",
+        "Emma K Liao",
+        "Gwyneth Leung",
+        "JaeYeon Kim",
+        "Alexandra N. LeFevre",
+        "Robert M. Johnson",
+        "Thomas G. Blanchard",
+        "Eleazar Eskin",
+        "Jonathan Flint",
+        "Jennifer A. Cotter",
+        "Bogdan Pasaniuc",
+        "Bogdan Bintu",
+        "Quan Zhu",
+        "Eran A. Mukamel",
+        "Jason Ernst",
+        "Mercedes F. Paredes",
+        "Chongyuan Luo"
+      ],
+      "doi": "10.1016/j.cell.2026.10.008",
+      "pages": "7550-7570.e11"
+    },
+    "images": [
+      {
+        "url": "data/images/cell/cell-2026-11-01-07-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.cell.2026.10.008",
+      "doi": "https://doi.org/10.1016/j.cell.2026.10.008"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-11T09:41:25.320763+00:00",
+    "source": "openalex"
+  }
+}

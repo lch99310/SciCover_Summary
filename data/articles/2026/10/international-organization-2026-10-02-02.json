@@ -1,0 +1,40 @@
+{
+  "id": "international-organization-2026-10-02-02",
+  "journal": "International Organization",
+  "volume": "80",
+  "issue": "4",
+  "date": "2026-10-02",
+  "coverImage": {
+    "url": "",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "趁虛而入還是引火自焚？當鄰國陷入內亂，「臨終窺伺戰爭」為何並非必然爆發",
+      "en": "Striking at the Deathbed: Why Internal Turmoil Rarely Guarantees Foreign Invasion"
+    },
+    "summary": {
+      "zh": "【總結】傳統國際關係理論認為，當一個國家陷入內亂時，其國力將出現暫時性的真空，外部宿敵往往會趁火打劫，發動所謂的「臨終窺伺戰爭」（death-watch war）。然而，德州大學奧斯汀分校政治學家在《International Organization》發表的最新研究打破了這一單純基於「權力轉移」的直覺。研究指出，鄰國內亂引發的不僅是暫時的軍事實力弱化，更伴隨著「政治偏好的動態重組」。當外部強權評估是否動武時，它不僅權衡戰場上的勝算，更深切關注該國內部親善派系能否在動盪中掌權。若親外派系仍有相當勝算，外部國家寧願承擔等待的風險以換取和平談判；唯有當親外勢力瀕臨滅絕、敵對派系即將定於一尊時，預防性入侵才會真正被觸發。這項研究重新定義了「承諾困境」理論，解釋了強權何時會落井下石，何時又會冷眼旁觀。\n\n【研究問題】歷史上外敵趁內亂入侵的案例屢見不鮮，例如1918年日本干涉俄羅斯內戰、1980年伊拉克趁伊朗革命初期的混亂揮師進攻，以及2014年俄羅斯吞併克里米亞。但數據顯示出一個巨大的理論盲區：二戰之後，高達40%經歷過內戰的國家從未遭到外國攻擊，而在所有內戰年份中，有近70%的年份並未伴隨任何跨國軍事進攻。更引人深思的是，在那些安然度過內亂未遭外患的國家中，近80%身處既有的跨國宿怨或領土爭端之中。既然內亂造成了防禦力的暫時崩塌，甚至可能催生內部派系充當「帶路黨」，為什麼外部勢力常常選擇按兵不動？過去的理論多半將國家視為偏好固定的單一行為者，忽略了內亂本質上是不同外交取向派系之間的你死我活。\n\n【研究方法】作者構建了一個動態博弈理論模型，將傳統的「權力轉移」（暫時性弱勢）與「偏好轉移」（國內派系爭雄）有機融合。模型設定兩個國家，受內亂困擾的國家內部存在親外部強權的「溫和派」與持強烈敵意立場的「對抗派」。外部強權可選擇靜候內亂結束後與獲勝者進行利益談判，也可以發動預防性軍事打擊以直接鎖定政策主導權。關鍵機制在於，一旦外部強權進攻，親外派系面臨是否「倒戈結盟（bandwagon）」的抉擇：親外派若協助侵略者，雖能大幅提高外部強權的勝率並換取自身的掌權機會，但一旦進攻失敗，該派系將因「通敵」而徹底喪失國內政治生命，反倒保證了極端敵對派系的登頂。作者透過逆向歸納法求解子博弈精煉均衡，並結合跨國歷史衝突數據與2004年「橙色革命」對比2014年「邁丹革命」的烏克蘭案例，深入驗證該模型的推論效力。\n\n【結果】這項研究提出了數項顛覆傳統認知的核心結論：第一，暫時的實力衰退從不足以單獨誘發戰爭。唯有當親外派系在國內的基準生存機率（φ）極低時，外部強權才會動用武力；若親外勢力在國內勝算頗高，強權寧可節省戰爭成本等待談判。第二，國內派系極化對外敵進攻具有非線性的牽制作用。當親外派系願意充當內應時，兩派立場越是兩極化，外部強權反而可能對動武產生顧慮——因為戰敗的代價是極端反外派徹底掌權。第三，內應的投誠承諾有時反而會嚇阻外國干預，尤其是當其提供的軍事增益無法彌補戰敗後的災難性政治後果時。這一邏輯精準解釋了克里姆林宮的行為模式：在2004年烏克蘭橙色革命時，親俄派代表亞努科維奇仍具備強大的選舉競爭力，促使俄羅斯保持克制；然而到了2014年邁丹革命，亞努科維奇政權潰逃且國內反俄極化激增，親俄派系已無生存空間，俄羅斯才決心趁烏克蘭軍隊癱瘓之際，閃電奪取克里米亞。",
+      "en": "**Summary:** Geoffrey Blainey famously observed that the internal succession crises of states invite opportunistic foreign aggression—a phenomenon he labeled \"death-watch wars.\" In a study published in *International Organization*, political scientists Jesse C. Johnson and Scott Wolford dismantle the conventional wisdom that temporary military weakness mechanically triggers foreign attack. By decomposing domestic unrest into simultaneous processes of shifting power and shifting preferences, they show that foreign powers do not strike simply because an adversary is weak; they strike because they fear power will consolidate under an irreconcilably hostile domestic faction. When a favored faction possesses a viable path to power on its own, external adversaries prefer to avoid the ruinous costs of preventive conquest and wait to negotiate with an amicable partner. Furthermore, prospective local collaborators can paradoxically deter the very interventions they hope will save them.\n\n**Problem:** International relations scholarship has long linked domestic crises to interstate conflict through either diversionary war incentives or preventive wars driven by commitment problems. Yet empirical history presents a striking puzzle: since 1945, approximately 40 percent of countries experiencing civil war were never attacked by an external power, and roughly 70 percent of civil conflict years did not coincide with a foreign militarized dispute—even though nearly 80 percent of these unmolested regimes were entangled in active international rivalries or territorial disputes. Standard bargaining models of war assume that while military capabilities shift, state preferences remain fixed. Consequently, they fail to explain why predatory neighbors aggressively exploit certain windows of internal vulnerability while passively letting others pass by.\n\n**Approach:** The authors construct a formal game-theoretic model that incorporates both temporary power shifts and domestic factional competition. A foreign state faces a rival destabilized by internal unrest, where two polarized factions—one favored by the outsider and one disfavored—compete for political primacy. If the foreign power attacks, the favored domestic faction chooses whether to bandwagon with the invader or oppose the intervention. Collaborating with the invader increases the foreign power's likelihood of military victory and promises local dominance, but defeat permanently delegitimizes the collaborator, guaranteeing that the disfavored faction seizes total policy control. Johnson and Wolford solve for the Subgame Perfect Equilibrium to map how factional polarization and baseline survival odds govern foreign decisions to attack, complementing their mathematical proof with qualitative historical examinations, including Japan's interwar incursions into Russia and China, Iraq's 1980 invasion of Iran, and Russia's divergent strategies toward Ukraine.\n\n**Results:** The model generates several vital insights. First, temporary weakness alone does not cause war; an opportunistic invasion occurs only when the foreign power's favored faction is unlikely to survive domestic unrest on its own. Second, increasing factional polarization does not straightforwardly increase the probability of war. If the favored faction is poised to collaborate, rising polarization can actually discourage an external attack because military defeat would irrevocably elevate a radical, hostile adversary to power. Third, local bandwagoners can perversely deter intervention if their military utility fails to offset the steep political risks of their total domestic destruction. This theoretical framework elegantly resolves the puzzle of Russo-Ukrainian relations: in the 2004 Orange Revolution, Viktor Yanukovych's pro-Russian faction retained robust electoral prospects, convincing Moscow to let the unrest resolve peacefully; by the 2014 Maidan Revolution, Yanukovych's sudden collapse eliminated any peaceful pathway for pro-Russian alignment, leaving Moscow to conclude that preventive military annexation was its only viable move."
+    },
+    "keyArticle": {
+      "title": "Unrest, Shifting Power, and Death-Watch War",
+      "authors": [
+        "Jesse C. Johnson",
+        "Scott Wolford"
+      ],
+      "doi": "10.1017/s0020818326101490",
+      "pages": "801-836"
+    },
+    "images": [],
+    "links": {
+      "official": "https://doi.org/10.1017/s0020818326101490",
+      "doi": "https://doi.org/10.1017/s0020818326101490"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-11T09:44:28.108952+00:00",
+    "source": "openalex"
+  }
+}
