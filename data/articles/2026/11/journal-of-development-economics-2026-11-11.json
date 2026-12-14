@@ -1,0 +1,49 @@
+{
+  "id": "journal-of-development-economics-2026-11-11",
+  "journal": "Journal of Development Economics",
+  "volume": "185",
+  "issue": "",
+  "date": "2026-11-11",
+  "coverImage": {
+    "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-11-11-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "勞動即擔保：印度就業保證計畫如何意外撬動農村正規信貸？",
+      "en": "Collateral in Labor: How India’s Workfare Program Unlocked Rural Bank Credit"
+    },
+    "summary": {
+      "zh": "【總結】傳統經濟學多半認為社會福利與信貸市場存在「替代關係」——當政府提供托底保障時，貧困家庭便不再需要借債度日。然而發表於《發展經濟學雜誌》（Journal of Development Economics）的最新研究顛覆了這項直覺。學者深入分析印度推行的全球最大以工代賑政策——「國家農村就業保證計畫」（NREGS），發現這項為農民提供百日基本工資保障的制度，非但沒有擠出信貸，反而成為撬動農村正規金融深化的關鍵槓桿。在早期試點縣中，商業銀行個人貸款激增近 27%，銀行帳戶顯著普及，貧困農戶更紛紛告別高利貸轉向正規銀行。這項研究揭示了國家能力（State Capacity）的建設如何透過發薪與身分核驗機制，為原本被排斥在外的邊緣人口打通現代金融的「微循環」。\n\n【研究問題】在廣大的開發中國家農村，金融市場長期深陷「信貸配給」的死結：小農缺乏抵押資產與信用紀錄，商業銀行由於徵信成本與違約風險高昂，寧可對農村關上大門；貧困戶在遭遇緊急變故時，只能任由地下錢莊與私人放貸者索取剝削性的高額利息。過去的政策討論與學術文獻，往往將工作福利與金融信貸割裂看待，視社會救濟為平滑消費的終點，卻鮮少探討國家發放福利的行政體系能否反向賦能信貸市場。一項單純保障體力勞動的公共就業政策，究竟會如何改變農戶的借貸行為？商業銀行又為何願意借錢給這些長年被視為「不可貸」的群體？\n\n【研究方法】研究團隊利用 NREGS 於 2006 至 2008 年間在全印度 625 個縣分三階段推進的「交錯鋪開」（staggered rollout）設計，構建了嚴謹的準自然實驗。結合印度儲備銀行（RBI）2002 至 2008 年全印度商業銀行的縣級貸存明細數據，研究者運用多期雙重差分法（Staggered DiD），控制了縣固定效應、年份固定效應與隨時間變化的縣級特徵（如夜間燈光指數、貧困率與弱勢種姓比例）。為進一步窺探微觀決策機制，作者利用「印度人類發展調查」（IHDS）微觀家戶追蹤資料，透過傾向評分匹配（PSM）與家戶固定效應模型，精確對比了參與和未參與計畫家庭在借貸意願、管道選擇、銀行信任度以及實際貸款核准率上的差異。\n\n【結果】研究發現，率先實施 NREGS 的第一階段縣區，銀行信貸總額顯著增長了約 22%，而驅動這項增長的核心正是農戶個人貸款（Personal Loans），其增幅高達 26.8%，農村銀行開戶數亦同步增加 8.6%。在家戶層面上，參與 NREGS 使農戶持有貸款的機率提高 6.3 個百分點，對正規銀行的信任度顯著上升 2.3 個百分點，並顯著轉向銀行貸款以取代傳統高利貸；這項效應在領取最多工資的家戶中最為強烈。更關鍵的是供給端變革：銀行對參與農戶的貸款核准率顯著提升了 2.8 至 3.7 個百分點。這說明政策強制要求的「工作卡」身分識別與「銀行帳戶直發工資」機制，有效消除了銀行的徵信障礙，而兜底收入則降低了違約風險，證明強大的公共福利體系能成為活絡私營金融市場的催化劑。",
+      "en": "**Summary:** Conventional economic theory has long assumed that welfare states and credit markets act as substitutes: when the state provides an income floor, low-income households need to borrow less to smooth consumption. A compelling study published in the *Journal of Development Economics* upends this doctrine by evaluating India's Mahatma Gandhi National Rural Employment Guarantee Scheme (NREGS), the largest public workfare program in human history. Exploiting the phased geographic rollout of the policy, the authors show that guaranteeing rural employment did not suppress borrowing; instead, it served as a powerful springboard into the formal financial system. In early-adopting districts, commercial bank lending expanded rapidly, propelled by a surge in personal loans and new rural bank accounts, as marginalized households moved away from predatory moneylenders and into mainstream banking.\n\n**Problem:** Rural economies across the developing world are notoriously trapped in severe credit rationing. Commercial banks face prohibitive transaction and screening costs when dealing with asset-poor, undocumented laborers, creating massive information asymmetries that stifle formal lending. Consequently, vulnerable families are frequently pushed into the extortionate grip of local informal moneylenders to survive idiosyncratic shocks. Prevailing literature has primarily treated social assistance and private credit as zero-sum mechanisms, overlooking how social safety nets might actively remodel the architecture of financial markets. Does guaranteed public work simply suppress household debt, or can state-led welfare delivery generate institutional infrastructure that makes the unbankable bankable?\n\n**Approach:** The authors exploited the quasi-natural experiment created by the staggered rollout of NREGS across India’s 625 districts between 2006 and 2008 (Phase 1 in 2006, Phase 2 in 2007, and Phase 3 in 2008). Utilizing comprehensive district-level administrative credit data from the Reserve Bank of India alongside satellite night-lights and census measures, they estimated staggered Difference-in-Differences (DiD) specifications that rigorously controlled for district and year fixed effects. To unpack the microeconomic mechanisms on the ground, the researchers matched households from the India Human Development Survey (IHDS) panel using Propensity Score Matching (PSM) with household fixed effects, directly tracing individual credit demand, confidence in financial institutions, and bank loan approval rates.\n\n**Results:** The empirical analysis reveals a striking complementary relationship between public welfare and private financial deepening. In Phase 1 districts, total bank credit outstanding climbed by 22%, driven largely by a remarkable 26.8% expansion in personal loans and an 8.6% increase in rural bank accounts. At the household level, participating in NREGS raised the probability of holding debt by 6.3 percentage points and significantly bolstered trust in commercial banks, redirecting borrower demand away from predatory informal financiers. Crucially, the mechanism operated on the supply side as well: banks were 2.8 to 3.7 percentage points more likely to approve loan applications from participating households. By mandating formal biometric job cards and direct electronic wage transfers into bank accounts, the welfare state generated verifiable financial histories and a stable income floor, illustrating how investments in state capacity can fundamentally de-risk and unlock private financial markets."
+    },
+    "keyArticle": {
+      "title": "Banking on jobs: Impact of a workfare program on formal credit",
+      "authors": [
+        "Mayuri Chaturvedi",
+        "Asad Rauf"
+      ],
+      "doi": "10.1016/j.jdeveco.2026.103961",
+      "pages": "103961"
+    },
+    "images": [
+      {
+        "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-11-11-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.jdeveco.2026.103961",
+      "doi": "https://doi.org/10.1016/j.jdeveco.2026.103961",
+      "preprint": "https://doi.org/10.2139/ssrn.5223524"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-14T08:40:09.150687+00:00",
+    "source": "openalex"
+  }
+}

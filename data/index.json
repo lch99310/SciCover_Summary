@@ -1,6 +1,24 @@
 {
-  "lastUpdated": "2026-12-11T09:46:04.016107+00:00",
+  "lastUpdated": "2026-12-14T08:40:09.205089+00:00",
   "articles": [
+    {
+      "id": "science-2026-12-10",
+      "journal": "Science",
+      "date": "2026-12-10",
+      "path": "articles/2026/12/science-2026-12-10.json",
+      "title_zh": "邊施壓邊通電的晶體「降魔術」：科學家攻克壓電與透光不可兼得的世紀難題",
+      "title_en": "Squeezing Symmetry: How Mechanical Force Unlocks Transparent, Super-Piezoelectric Crystals",
+      "cover_url": "data/images/science/science-2026-12-10-cover.jpg"
+    },
+    {
+      "id": "nature-2026-12-09",
+      "journal": "Nature",
+      "date": "2026-12-09",
+      "path": "articles/2026/12/nature-2026-12-09.json",
+      "title_zh": "「後天」寒冬不會降臨：大西洋洋流崩潰，能擋得住歐洲的暖化狂潮嗎？",
+      "title_en": "No New Ice Age: Why a Slowing Atlantic Conveyor Won’t Freeze Europe",
+      "cover_url": "data/images/nature/nature-2026-12-09-cover.jpg"
+    },
     {
       "id": "science-2026-12-03-02",
       "journal": "Science",
@@ -110,6 +128,15 @@
       "cover_url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-11-24-cover.jpg"
     },
     {
+      "id": "american-sociological-review-2026-11-21",
+      "journal": "American Sociological Review",
+      "date": "2026-11-21",
+      "path": "articles/2026/11/american-sociological-review-2026-11-21.json",
+      "title_zh": "「坐好！」：當幼兒園裡的同儕成了小老師，階級與行為規範如何在童年悄悄複製？",
+      "title_en": "“Sit Nice!”: How Peer Culture and Class Divides Reshape Early Socialization in American Preschools",
+      "cover_url": "data/images/american-sociological-review/american-sociological-review-2026-11-21-cover.jpg"
+    },
+    {
       "id": "journal-of-development-economics-2026-11-21",
       "journal": "Journal of Development Economics",
       "date": "2026-11-21",
@@ -189,6 +216,15 @@
       "title_zh": "當電子化作黏稠液體：科學家如何用「同心圓盤」量測石墨烯中的量子黏滯係數，並顛覆經典費米液體理論？",
       "title_en": "Measuring the Viscosity of an Electron Sea: How a Concentric Disk Revealed Non-Fermi Fluid Flow in Graphene",
       "cover_url": "data/images/science/science-2026-11-12-cover.jpg"
+    },
+    {
+      "id": "journal-of-development-economics-2026-11-11",
+      "journal": "Journal of Development Economics",
+      "date": "2026-11-11",
+      "path": "articles/2026/11/journal-of-development-economics-2026-11-11.json",
+      "title_zh": "勞動即擔保：印度就業保證計畫如何意外撬動農村正規信貸？",
+      "title_en": "Collateral in Labor: How India’s Workfare Program Unlocked Rural Bank Credit",
+      "cover_url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-11-11-cover.jpg"
     },
     {
       "id": "nature-2026-11-11-02",
@@ -288,6 +324,15 @@
       "title_zh": "解鎖人類大腦基底核的發育密碼：單細胞 3D 表觀基因體圖譜揭示神經同步分化與疾病風險",
       "title_en": "Wiring the Basal Ganglia: A 3D Multi-Omic Atlas Maps Synchronized Maturation and Disease Vulnerabilities in the Developing Brain",
       "cover_url": "data/images/cell/cell-2026-11-01-07-cover.jpg"
+    },
+    {
+      "id": "cell-2026-11-01-08",
+      "journal": "Cell",
+      "date": "2026-11-01",
+      "path": "articles/2026/11/cell-2026-11-01-08.json",
+      "title_zh": "靈長類大腦的精密底層代碼：跨物種空間轉錄組揭開基底核的隱藏秩序",
+      "title_en": "Mapping the Mind's Motor Engine: Spatial Transcriptomics Reveals the Hidden Architecture of Primate Basal Ganglia",
+      "cover_url": "data/images/cell/cell-2026-11-01-08-cover.jpg"
     },
     {
       "id": "cell-2026-11-01",
@@ -711,6 +756,15 @@
       "title_zh": "火熱中的生命奇蹟：新發現的阿米巴蟲打破真核生物耐熱極限",
       "title_en": "Life in the Furnace: A New Amoeba Shatters the Eukaryotic Heat Limit",
       "cover_url": "data/images/cell/cell-2026-09-22-cover.jpg"
+    },
+    {
+      "id": "international-organization-2026-09-21",
+      "journal": "International Organization",
+      "date": "2026-09-21",
+      "path": "articles/2026/09/international-organization-2026-09-21.json",
+      "title_zh": "「外援」如何掏空受援國政府？來自烏干達官僚體系的微觀透視",
+      "title_en": "How Foreign Aid Hollows Out the State: Micro-Incentives and Bureaucratic Distortion in Uganda",
+      "cover_url": "data/images/international-organization/international-organization-2026-09-21-cover.jpg"
     },
     {
       "id": "american-sociological-review-2026-09-17",

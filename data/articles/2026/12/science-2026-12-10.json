@@ -1,0 +1,67 @@
+{
+  "id": "science-2026-12-10",
+  "journal": "Science",
+  "volume": "394",
+  "issue": "6829",
+  "date": "2026-12-10",
+  "coverImage": {
+    "url": "data/images/science/science-2026-12-10-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "邊施壓邊通電的晶體「降魔術」：科學家攻克壓電與透光不可兼得的世紀難題",
+      "en": "Squeezing Symmetry: How Mechanical Force Unlocks Transparent, Super-Piezoelectric Crystals"
+    },
+    "summary": {
+      "zh": "【總結】壓電材料能實現機械能與電能的相互轉換，是醫學超音波、精準感測與微機電系統的心臟。然而，材料科學界數十年來始終被一項物理矛盾所困：追求極致的壓電性能，往往需要讓晶體處於多晶相交界的混亂狀態；但相雜亂共存所帶來的疇壁與折射率失配，又會引發強烈的光散射，讓材料變得灰濛混濁，喪失光學透明度。由哈爾濱工業大學領銜的跨國研究團隊在《Science》期刊發表重大突破，提出「機械輔助極化」（MAP）技術，首創在施加電場的同時引入特定方向的機械壓縮力，精準重構晶體內部對稱性，成功打破這項魚與熊掌不可兼得的宿命。他們所製備出的弛豫鐵電單晶不僅在室溫下展現出超過 5,000 pC·N⁻¹ 的超高壓電係數（在 58°C 下更躍升至 11,700 pC·N⁻¹），還保有高達約 65% 的近理論極限透光率，為新一代穿戴健康監測與光機電一體化元件奠定了革命性基石。\n\n【研究問題】壓電性能的最巔峰通常出現在「準同型相界」（MPB）。在這一特殊組分下，晶體不同對稱相（例如菱方相 R 與正交相 O）之間的自由能差極小，晶格如同平坦冰面上立著的鉛筆，極易受外場驅動而發生極化旋轉，進而釋放出巨大的壓電效應。然而，這片極度平坦的自由能景觀也是一把雙刃劍：它會自發形成極為複雜的多相共存微結構。傳統直流電場極化（DCP）或交流電極化（ACP）雖然能排列部分電偶極，卻難以徹底清除性能較弱的非目標相（如正交相），而且不同晶疇的光學折射率主軸相互錯落，光線射入時會遭遇嚴重的內部散射，使晶體徹底失去透明度。如何在不破壞晶格的前提下，主動「挑選」出最具優勢的高性能單相並鎖定均勻的光學疇結構，成為跨越壓電極限的關鍵瓶頸。\n\n【研究方法】研究團隊打破以往單純依賴電場極化的傳統思維，將「力學場」引入作為主動打破對稱性的全新調控維度。基於朗道—金茲堡熱力學理論與相場模擬的精密計算，他們發現外加應力能顯著重塑晶體的自由能起伏。研究團隊以處於相界關鍵組分的鈮鎂酸鉛—鈦酸鉛（PMN-0.33PT）單晶為實驗對象，在沿著 [001] 晶向施加常規直流電場（14 kV·cm⁻¹）的同時，於對角線 [11̄0] 方向精確施加了 100 MPa 的單軸機械壓縮力。這股外加力學場如同一把無形的原子手術刀，選擇性地抬高了劣勢正交相的能壘，強制壓制其生成，並引導極化向量順暢地滑向高彈性、高壓電的菱方相，最終在撤去外場後成功鎖定了高度均質的「2R」雙疇排列架構。團隊進一步利用上海同步輻射光源的高解析三維倒易空間映射（3D-RSM）、非線性光學二次諧波顯微鏡（SHG）以及壓電力顯微術，全面證實了微觀疇結構與對稱性重構的完美實現。\n\n【結果】實驗結果顯示，經過 MAP 處理的晶體性能實現了驚人的跨越式提升：其室溫縱向壓電係數 d33 高達 5,100 pC·N⁻¹，較傳統直流極化提升了超過 200%；在接近一階相變點的 58°C 下，壓電係數更飆升至破紀錄的 11,700 pC·N⁻¹；同時，晶體在可見光波段的透光率達到了約 65%，幾乎達到了由菲涅爾表面反射率所決定的理論極限。更重要的是，該策略具備高度的普適性，在鈦酸鋇（BaTiO3）及多種三元弛豫鐵電體系中均獲驗證。為展現其實用價值，團隊利用這塊「既極度敏感又晶瑩剔透」的壓電晶體，研發出一款一體化雙模穿戴生理感測貼片：晶體超高的壓電響應使其作為透明超音波換能器，能以極高訊噪比連續無創追蹤橈動脈搏動以計算血壓；而其卓越的透光性則允許光電容積脈搏波（PPG）光束毫無阻礙地穿透組織測量血氧飽和度（SpO2），成功實現了運動後血壓驟降與血氧回升的同軸精準監測，展現出顛覆傳統笨重健康監測模組的巨大潛力。",
+      "en": "**Summary:** In ferroelectric materials, a long-standing physical dichotomy has vexed researchers: pushing electromechanical sensitivity to its highest extremes invariably destroys optical transparency. Now, in a groundbreaking study published in *Science*, an international team led by researchers at the Harbin Institute of Technology has resolved this trade-off by introducing mechanically assisted poling (MAP). By coupling electric poling with deliberate anisotropic uniaxial stress, the authors actively navigated the thermodynamic energy landscape of a classic relaxor ferroelectric crystal (PMN-0.33PT) to suppress inferior crystal phases and reconstruct domain symmetry. The resulting crystals set a new benchmark, exhibiting an unprecedented longitudinal piezoelectric coefficient ($d_{33} > 5,000\\text{ pC}\\cdot\\text{N}^{-1}$ at room temperature, peaking at $11,700\\text{ pC}\\cdot\\text{N}^{-1}$ at $58^\\circ\\text{C}$) while maintaining near-theoretical visible optical transmittance (~65%). The team leveraged this multifunctional material to construct a compact, dual-modal wearable patch that concurrently tracks blood pressure via ultrasound and blood oxygen saturation via optics.\n\n**Problem:** The zenith of piezoelectric performance typically resides near the morphotropic phase boundary (MPB), where the Landau free-energy landscape flattens and distinct crystallographic symmetries—principally the rhombohedral (R) and orthorhombic (O) phases—become nearly degenerate. While this shallow energy barrier facilitates effortless polarization rotation under external stimuli, it also breeds thermodynamic disorder: crystals naturally precipitate into a chaotic multi-phase, multi-variant domain maze. Because the refractive index ellipsoids of these mismatched domain variants misalign along light-propagation vectors, incident light undergoes intense scattering at domain walls, rendering the crystal opaque. Concurrently, lower-performance intermediate phases limit the ultimate piezoelectric response. Conventional electric-field poling strategies, including recent alternating current methods, fail to completely weed out these deleterious phases at the MPB, keeping the theoretical maximum performance out of reach.\n\n**Approach:** Guided by Landau-Devonshire phenomenology and time-dependent Ginzburg-Landau phase-field simulations, the researchers conceived mechanical stress as an active, symmetry-breaking thermodynamic lever rather than a passive boundary constraint. They targeted PMN-0.33PT crystals cut along specific pseudocubic orientations. While applying a standard DC poling field of 14 kV·cm⁻¹ along the [001] axis, they concurrently subjected the crystal to a uniaxial compressive stress of 100 MPa along the diagonal [11̄0] direction. Thermodynamic modeling revealed that this anisotropic compression destabilizes the inferior orthorhombic potential wells while guiding the polarization vectors into an energetically favorable path toward a pristine, highly ordered two-variant rhombohedral (2R) architecture. The team verified the elimination of competing phases across length scales using synchrotron 3D reciprocal space mapping (RSM) at the Shanghai Synchrotron Radiation Facility, polarized light microscopy, and optical second-harmonic generation (SHG) imaging, subsequently extending the method across diverse systems including BaTiO3 and PIN-PMN-PT.\n\n**Results:** The mechanically reconfigured crystals achieved an extraordinary leap in performance: room-temperature $d_{33}$ surged past $5,100\\text{ pC}\\cdot\\text{N}^{-1}$ (a >200% improvement over conventional DC-poled crystals) and climbed to $11,700\\text{ pC}\\cdot\\text{N}^{-1}$ at $58^\\circ\\text{C}$ near the first-order R–O transition. Crucially, visible-light optical transmittance rose from under 40% to ~65%, matching the upper theoretical threshold governed strictly by Fresnel surface reflection. Demonstrating real-world clinical utility, the researchers integrated the transparent crystal into a conformal, dual-modal wearable health patch. Its exceptional acoustic sensitivity produced a highly collimated ultrasound beam that continuously measured radial arterial diameter to derive blood pressure waveforms, while its optical clarity allowed photoplethysmography (PPG) light to pass unhindered through the transducer to monitor peripheral blood oxygen (SpO2). This proof-of-concept proves that active symmetry reconstruction can bridge previously irreconcilable material traits to pioneer monolithic, multi-parametric medical wearables."
+    },
+    "keyArticle": {
+      "title": "Mechanically assisted symmetry reconstruction for extraordinary piezoelectricity",
+      "authors": [
+        "Jinhui Fan",
+        "Xiaoyan Lu",
+        "Chonghe Wang",
+        "Yunpeng Ma",
+        "Zijian Hong",
+        "Yuzhao Qi",
+        "Yanzhe Dong",
+        "Xiaoyue Zhang",
+        "Chuchu Yang",
+        "Yongchun Zou",
+        "Xu Zheng",
+        "Jiemei Yang",
+        "Xiaolong Li",
+        "Qian Li",
+        "Xiang Xu",
+        "Si-Young Choi",
+        "Dai Jiyan",
+        "Wenwu Cao",
+        "Dragan Damjanović",
+        "Hui Li"
+      ],
+      "doi": "10.1126/science.aeg6262",
+      "pages": "1214-1219"
+    },
+    "images": [
+      {
+        "url": "data/images/science/science-2026-12-10-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1126/science.aeg6262",
+      "doi": "https://doi.org/10.1126/science.aeg6262",
+      "preprint": "http://arxiv.org/abs/2603.00740"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-14T08:30:11.307517+00:00",
+    "source": "openalex"
+  }
+}

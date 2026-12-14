@@ -1,0 +1,100 @@
+{
+  "id": "cell-2026-11-01-08",
+  "journal": "Cell",
+  "volume": "189",
+  "issue": "23",
+  "date": "2026-11-01",
+  "coverImage": {
+    "url": "data/images/cell/cell-2026-11-01-08-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "靈長類大腦的精密底層代碼：跨物種空間轉錄組揭開基底核的隱藏秩序",
+      "en": "Mapping the Mind's Motor Engine: Spatial Transcriptomics Reveals the Hidden Architecture of Primate Basal Ganglia"
+    },
+    "summary": {
+      "zh": "【總結】基底核（Basal Ganglia）掌控著人類的自主運動、決策與獎賞回饋，亦是帕金森氏症與亨丁頓舞蹈症等重大神經退化疾病的病理核心。然而，長久以來神經科學界難以在立體解剖空間中精確定位不同細胞的分子身份。發表於《Cell》的這項突破性研究，利用單細胞解析度的空間轉錄組技術，構建了首個橫跨人類、恆河猴與普通狨猴的基底核分子圖譜。研究團隊在三種靈長類大腦中分析了超過800萬顆細胞，不僅描繪出離散細胞類型的精細地理分佈，更揭示出連續性的基因表達梯度如何疊加在經典解剖分區之上，為理解靈長類大腦深層迴路與神經病理學提供了前所未有的三維坐標系。\n\n【研究問題】過去數十年，研究者主要仰賴有限的組織化學染色或神經示蹤技術描繪基底核邊界，但這些傳統方法無法捕捉細胞多樣性，也難以進行跨物種的精確同源對比。新興的單核RNA測序（snRNA-seq）雖能將細胞分型細化至極致，卻在解離組織的過程中完全抹去了細胞的原生空間位置。基底核包含紋狀體、蒼白球、丘腦底核與黑質等多個高度相互連接的核團，其微觀分子類型如何在複雜的巨觀解剖構造中排布？離散的解剖結構邊界與漸變式的神經迴路調控之間如何協調？這些關鍵盲點長期制約了靶向治療與疾病機制的深入探索。\n\n【研究方法】研究團隊開發了一套標準化且跨物種兼容的空間轉錄組學工作流程。他們針對人類、獼猴與狨猴大腦，精心設計了各自包含300個標記基因的探針面板，並利用MERSCOPE與Xenium高通量成像技術，採集了近100張跨越完整喙尾軸（rostral-caudal axis）的冠狀腦切片。隨後，研究人員藉由演算法將每個空間細胞精確投射至涵蓋五個層級（鄰域、大類、亞類、群組、聚類）的跨物種共識單核轉錄組分類學系統中，實現了亞微米級別的分子細胞定位，並透過非空間主成分分析（PCA）與空間遮罩模型量化細胞富集與基因梯度。\n\n【結果】研究揭示了多項顛覆傳統認知的組織原則：首先，在背側紋狀體中，一個連續的主成分基因表達梯度（PCg，涵蓋*CNR1*、*HTR2C*、*TESPA1*等受體與功能基因）沿著腹內側至背外側（VM-DL）軸向平滑過渡，直接橫跨了紋狀質（striosome）與基質（matrix）的經典解剖邊界；其次，人類紋狀質內部展現出精細的同心圓「核-環」（core-annulus）徑向分子分層，並特異性高表達*GPC4*與*COL5A3*。研究還在基質深處首次精確定位了罕見的「基質外紋狀質樣神經元」（約佔紋狀質神經元的1.0%–1.4%），並發現人類卡哈爾島（Islands of Calleja）顆粒細胞有高達39%游離於傳統島狀邊界之外（遠高於獼猴的8%與狨猴的17%）。此外，研究首次證實靈長類內側蒼白球（GPi）具有由*TAFA4*與*SLC17A6*嚴格界定的「核-殼」（core-shell）亞結構。這座跨物種圖譜徹底重構了我們對基底核空間拓撲結構的認知，為未來標靶基因療法與腦深層刺激術（DBS）開闢了全新路徑。",
+      "en": "**Summary:** Deep within the primate brain, the basal ganglia (BG) serve as the central processing engine for motor control, decision-making, and reward evaluation. Despite their clinical prominence as the epicenter of Parkinson's and Huntington's diseases, mapping their true cellular architecture in three-dimensional space has long challenged neuroscientists. In a landmark *Cell* study, researchers constructed the first cellular-resolution spatial transcriptomics atlas of the primate BG across humans, rhesus macaques, and common marmosets. Profiling more than eight million cells, the consortium revealed how discrete compartmental subdivisions harmoniously coexist with pervasive, stereotypic gene expression gradients, fundamentally redefining subcortical neuroanatomy.\n\n**Problem:** Classical descriptions of the BG have traditionally relied on low-multiplex histological stains and axonal tracing. While foundational, these tools lack the resolution to decipher transcriptomic diversity and frequently fail to identify conserved cell types across distinct primate lineages. Conversely, modern single-nucleus RNA sequencing (snRNA-seq) has successfully cataloged vast cellular taxonomies, yet tissue dissociation irrevocably severs cells from their spatial coordinates. The basal ganglia's functional topology—spanning the striatum, globus pallidus, and subthalamic nucleus—depends entirely on nuanced anatomical positioning. Without high-density spatial mapping, understanding how molecular identities match structural compartments and circuit vulnerabilities remained an elusive goal.\n\n**Approach:** The authors developed a standardized, cross-species spatial transcriptomics pipeline spanning tissue slabbing, sectioning, and high-throughput imaging via MERSCOPE and Xenium platforms. Using tailored 300-gene panels, they collected nearly 100 coronal sections covering the entire rostral-to-caudal axis in all three primate species (1.3 million cells in marmoset, 3.1 million in macaque, and 4.0 million in human). They mapped spatial cells onto an integrated, five-tier BG consensus taxonomy using MapMyCells. By combining anatomical polygon masking with non-spatial principal component analysis, the team interrogated discrete cellular compartments alongside continuous multidimensional spatial gene expression gradients.\n\n**Results:** The resulting atlas uncovered several landmark organizing principles. In the dorsal striatum, spiny projection neurons (SPNs) exhibit a continuous transcriptional gradient (PCg, enriched for genes like *CNR1*, *HTR2C*, and *TESPA1*) that flows along a ventromedial-to-dorsolateral axis, remarkably transcending classical striosome-matrix boundaries. Human striosomes displayed an internal, radial concentric architecture, featuring specialized core and annulus sub-clusters marked by differential *GPC4* and *COL5A3* expression. The authors also isolated a sparse subpopulation of striosome-like SPNs (~1.0% to 1.4%) living deep inside the matrix, and found that 39% of human Island of Calleja granule cells wander outside their canonical clusters—far exceeding the proportions in macaques (8%) or marmosets (17%). Furthermore, the atlas unveiled a distinct core-shell segregation in the internal globus pallidus (GPi), delimited by *TAFA4* and *SLC17A6*. These insights provide an indispensable reference for deciphering circuit-level vulnerability in neurodegenerative disease."
+    },
+    "keyArticle": {
+      "title": "Spatial transcriptomics reveals molecular organization of human and nonhuman primate basal ganglia",
+      "authors": [
+        "Madeleine N. Hewitt",
+        "Meghan A. Turner",
+        "Nelson Johansen",
+        "Delissa McMillen",
+        "Shu Dan",
+        "Mike DeBerardine",
+        "Augustin Ruiz",
+        "Mike Huang",
+        "Jacob S. Quon",
+        "Yuanyuan Fu",
+        "Inkar Kapen",
+        "Stuard Barta",
+        "Naomi X. Martin",
+        "Nasmil Valera Cuevas",
+        "Paul A. Olsen",
+        "Josh S. Nagra",
+        "Jazmin Campos",
+        "Marshall M. VanNess",
+        "Shea T. Ransford",
+        "Zoe Juneau",
+        "Sam Hastings",
+        "Lindsey G. Ching",
+        "Michael Kunst",
+        "Soumyadeep Basu",
+        "Thomas Höllt",
+        "Chang Li",
+        "Boudewijn P. F. Lelieveldt",
+        "Faraz YazdaniBanafsheDaragh",
+        "Qiangge Zhang",
+        "Kirsten M. Levandowski",
+        "Guoping Feng",
+        "Burke Q. Rosen",
+        "Matthew F. Glasser",
+        "Takuya Hayashi",
+        "Aaron D. Garcia",
+        "Omar Z. Kana",
+        "Zoe Maltzer",
+        "Luke Campagnola",
+        "Tim Jarsky",
+        "Lauren Kruse",
+        "Winrich A. Freiwald",
+        "Christopher Dirk Keene",
+        "David C. Van Essen",
+        "Jeanelle Ariza",
+        "Jack Waters",
+        "Fenna M. Krienen",
+        "Trygve E. Bakken",
+        "Rebecca D. Hodge",
+        "Lydia Ng",
+        "Hongkui Zeng",
+        "Ed S. Lein",
+        "Jennie Close",
+        "Brian Long",
+        "Stephanie C. Seeman"
+      ],
+      "doi": "10.1016/j.cell.2026.10.023",
+      "pages": "7330-7349.e9"
+    },
+    "images": [
+      {
+        "url": "data/images/cell/cell-2026-11-01-08-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.cell.2026.10.023",
+      "doi": "https://doi.org/10.1016/j.cell.2026.10.023"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-14T08:35:09.215132+00:00",
+    "source": "openalex"
+  }
+}

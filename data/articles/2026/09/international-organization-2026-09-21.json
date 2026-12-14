@@ -1,0 +1,47 @@
+{
+  "id": "international-organization-2026-09-21",
+  "journal": "International Organization",
+  "volume": "80",
+  "issue": "4",
+  "date": "2026-09-21",
+  "coverImage": {
+    "url": "data/images/international-organization/international-organization-2026-09-21-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "「外援」如何掏空受援國政府？來自烏干達官僚體系的微觀透視",
+      "en": "How Foreign Aid Hollows Out the State: Micro-Incentives and Bureaucratic Distortion in Uganda"
+    },
+    "summary": {
+      "zh": "【總結】長期以來，國際援助被視為低收入國家推動發展的重要動力，但其對受援國政府官僚體系的侵蝕卻鮮少被置於顯微鏡下檢視。史丹佛大學學者 Maria Nagawa 在頂級期刊《International Organization》發表的研究揭示了一個令人警惕的微觀悖論：雖然公務員內心更認同本國政府的自主政策，但在外援項目豐厚的津貼誘惑下，他們大幅將時間與精力從常規公務轉移至捐助機構的專案上。這種機制在無形中掏空了政府的常態施政能量，並在同儕間製造嚴重的貧富差距與組織摩擦，使立意良善的國際援助反而削弱了其初衷所欲扶植的國家治理能力。\n\n【研究問題】過去數十年關於外援效果的爭論，大多聚焦在宏觀指標（如經濟成長率、稅收能力或公共衛生指標），或是政府官員被挖角至國際 NGO 的人才流失問題。然而，全球約有六成官方援助實質上依賴受援國公務體系執行，文獻中卻普遍存在將官僚行為視為「黑盒子」的缺口。特別是自總預算支持（general budget support）式微、專案援助（project aid）主導以來，體制外運作的援助資金如何重塑前線基層官僚的財務誘因、自主意識以及同事間的協作凝聚力？這正是評估援助能否真正建立可持續國家能力的核心難題。\n\n【研究方法】本研究以數十年來身為非洲主要受援國的烏干達為田野，採用混合研究方法。作者首先於 2019 至 2023 年間，對中央政府各部會 64 位不同層級的公務員進行深度半結構式訪談，精準指認外援介入引發的關鍵組織張力。隨後，作者針對衛生、教育、財政、農業等六大核心經濟部會中 70 多個部門的 559 名中階公務員展開問卷調查，並創新嵌入兩組聯合實驗（Conjoint Experiments）：一組測試個體對專案出資者、津貼額度、自主裁量權與主導權的取捨，並測量工時配置；另一組則衡量公務員對部門捐助介入度、同儕薪酬平等性及跨部門協調難易度的結構性偏好。\n\n【結果】實驗與調查數據呈現出極具衝擊力的反差：高達 83% 的官僚渴望參與外援專案，但在聯合實驗中，若排除津貼差異，官僚在心理上其實壓倒性偏好本國政府出資的專案（中國資助專案的選擇率比政府資助低 11 個百分點，USAID 低 8 個百分點）。然而，現實中巨額津貼徹底扭曲了努力分配：每年 10,000 美元的津貼使官僚選擇該專案的機率暴增 28 個百分點，不僅促使其願意加班，更顯著削減了投入本國常規公務的時數。此外，47% 的受訪者坦言外援加劇了同事間的不平等——有些專案津貼可達本薪的數倍。即使官僚高度重視團隊協作（易於協調使部門偏好提高 43 個百分點），他們依然難以抗拒高外援曝光度的部門。這證明外援專案的物質誘因徹底擠壓了公共服務的使命感，以「體外循環」的亮眼專案為代價，瓦解了基層國家的自主行政凝聚力。",
+      "en": "**Summary:** While international development assistance aims to foster state capacity, it often inadvertently undermines the very bureaucratic institutions responsible for long-term governance. Drawing on extensive field research in Uganda, Maria Nagawa demonstrates a fundamental paradox in foreign aid delivery: although bureaucrats express deep intrinsic preferences for national autonomy and policy ownership, external project aid introduces lucrative allowances that divert their labor away from core public services. By operating through off-budget project structures, donor funding creates competing incentives that crowd out intrinsic motivation, exacerbate workplace inequality, and fragment administrative cohesion within recipient states.\n\n**Problem:** The debate over aid effectiveness has long remained fixated on macro-level indicators—such as tax mobilization, aggregate GDP growth, or brain drain from the public sector to international NGOs. Yet roughly 60 percent of official development assistance is channeled through recipient-state bureaucracies. Research has largely treated administrative machinery as a black box, overlooking how project-based aid alters the micro-foundations of bureaucratic behavior. As donors increasingly bypass standard national budgetary processes in favor of targeted \"off-budget\" projects, how do these parallel arrangements reshape civil servants' allocation of time, implementation discretion, and social dynamics within government ministries?\n\n**Approach:** To unpack these administrative mechanisms, Nagawa deployed a multi-method empirical design in Uganda, a major recipient of international aid. Between 2019 and 2023, she conducted 64 in-depth interviews with officials across various tiers of government to identify key organizational frictions. These insights informed a rigorous survey administered to 559 mid-level civil servants across more than 70 departments within six key development ministries. Embedded in the survey were two conjoint experiments designed to test trade-offs at both the project and departmental levels. By manipulating attributes such as funding source (e.g., World Bank, USAID, China, or national government), monetary allowances, discretion, ownership, and equity, the study causally isolated how these factors dictate bureaucratic preference and the marginal allocation of working hours.\n\n**Results:** The findings reveal sharp administrative dilemmas. When isolated experimentally, bureaucrats significantly prefer projects funded by their own government over foreign donors—funding from China and USAID reduced the probability of project selection by 11 and 8 percentage points, respectively. However, financial allowances overwhelmingly override intrinsic motivations: an annual allowance of $10,000 increased project selection by 28 percentage points, substantially boosted overtime for donor tasks, and induced a statistically significant reduction in hours dedicated to regular government duties. At the departmental level, while bureaucrats deeply prize coordination (a 43-percentage-point increase in selection for easily coordinated teams) and pay parity, 47 percent report that donor funding drives severe internal inequality, as select officers earn several times their base pay through allowances. The pursuit of discrete donor deliverables thus fragments the civil service, cannibalizing routine public administration in the very states donors intend to build."
+    },
+    "keyArticle": {
+      "title": "Foreign Aid and the Performance of Bureaucrats",
+      "authors": [
+        "Maria Josephine Nagawa"
+      ],
+      "doi": "10.1017/s0020818326101489",
+      "pages": "946-978"
+    },
+    "images": [
+      {
+        "url": "data/images/international-organization/international-organization-2026-09-21-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1017/s0020818326101489",
+      "doi": "https://doi.org/10.1017/s0020818326101489"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-14T08:36:24.208141+00:00",
+    "source": "openalex"
+  }
+}
