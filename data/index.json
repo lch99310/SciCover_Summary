@@ -1,6 +1,42 @@
 {
-  "lastUpdated": "2026-12-14T08:40:09.205089+00:00",
+  "lastUpdated": "2026-12-19T22:09:47.606239+00:00",
   "articles": [
+    {
+      "id": "science-2026-12-17",
+      "journal": "Science",
+      "date": "2026-12-17",
+      "path": "articles/2026/12/science-2026-12-17.json",
+      "title_zh": "免疫系統的「化學升級」：嗜中性球如何用鹵素改造防禦素，打造抗毒新武器？",
+      "title_en": "Chemical Alchemy in the Immune System: How Halogenation Supercharges Defensins",
+      "cover_url": "data/images/science/science-2026-12-17-cover.jpg"
+    },
+    {
+      "id": "nature-2026-12-16",
+      "journal": "Nature",
+      "date": "2026-12-16",
+      "path": "articles/2026/12/nature-2026-12-16.json",
+      "title_zh": "給木質素戴上「可逆安全帽」：硼酸水相蒸煮如何顛覆百年造紙工業",
+      "title_en": "A Molecular Shield in Water: How Reversible Borate Chemistry Rescues Wood's Wasted Carbon",
+      "cover_url": "data/images/nature/nature-2026-12-16-cover.jpg"
+    },
+    {
+      "id": "journal-of-development-economics-2026-12-15",
+      "journal": "Journal of Development Economics",
+      "date": "2026-12-15",
+      "path": "articles/2026/12/journal-of-development-economics-2026-12-15.json",
+      "title_zh": "穹頂消逝之後：中國清真寺「中國化」改建如何重塑周邊少數族群商業生態",
+      "title_en": "Falling Domes: How the Sinicization of Mosque Architecture Unraveled Halal Commerce in China",
+      "cover_url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-12-15-cover.jpg"
+    },
+    {
+      "id": "political-geography-2026-12-15",
+      "journal": "Political Geography",
+      "date": "2026-12-15",
+      "path": "articles/2026/12/political-geography-2026-12-15.json",
+      "title_zh": "當邊陲「背叛」首都：大哥本哈根如何繞過國家意志，在海峽兩岸劃出新版圖？",
+      "title_en": "Rebel Regions: How Greater Copenhagen Defied National Capitals to Redraw Europe's Map",
+      "cover_url": "data/images/political-geography/political-geography-2026-12-15-cover.jpg"
+    },
     {
       "id": "science-2026-12-10",
       "journal": "Science",
@@ -335,6 +371,15 @@
       "cover_url": "data/images/cell/cell-2026-11-01-08-cover.jpg"
     },
     {
+      "id": "cell-2026-11-01-09",
+      "journal": "Cell",
+      "date": "2026-11-01",
+      "path": "articles/2026/11/cell-2026-11-01-09.json",
+      "title_zh": "繪製大腦的「元素週期表」：跨物種單細胞圖譜如何破解靈長類基底核的細胞密碼",
+      "title_en": "A Periodic Table for the Mind: Building a Universal Cell Atlas of the Mammalian Basal Ganglia",
+      "cover_url": "data/images/cell/cell-2026-11-01-09-cover.jpg"
+    },
+    {
       "id": "cell-2026-11-01",
       "journal": "Cell",
       "date": "2026-11-01",
@@ -378,6 +423,15 @@
       "title_zh": "零磁場下的自旋「左右手」：物理學家在交錯磁體中捕獲手性磁振子",
       "title_en": "The Handedness of Zero: Physicists Uncover Chiral Magnons in an Altermagnetic Frontier",
       "cover_url": "data/images/science/science-2026-10-29-cover.jpg"
+    },
+    {
+      "id": "american-sociological-review-2026-10-26-02",
+      "journal": "American Sociological Review",
+      "date": "2026-10-26",
+      "path": "articles/2026/10/american-sociological-review-2026-10-26-02.json",
+      "title_zh": "市政廳前的松樹迷思：地方官員如何用「聖誕樹」巧妙粉飾宗教多元與多數霸權？",
+      "title_en": "The Bureaucrat’s Evergreen Compromise: How the Christmas Tree Became a Masterclass in Diversity Management",
+      "cover_url": "data/images/american-sociological-review/american-sociological-review-2026-10-26-02-cover.jpg"
     },
     {
       "id": "american-sociological-review-2026-10-26",
@@ -1008,6 +1062,15 @@
       "title_zh": "為什麼傷口癒合會「卡住」？破解發炎與纖維化的細胞決策邏輯",
       "title_en": "When Healing Goes Wrong: How Cells Get Stuck in the Fibrosis Loop",
       "cover_url": "data/images/cell/cell-2026-09-01-cover.jpg"
+    },
+    {
+      "id": "international-organization-2026-09-01",
+      "journal": "International Organization",
+      "date": "2026-09-01",
+      "path": "articles/2026/09/international-organization-2026-09-01.json",
+      "title_zh": "「下地獄還是去康諾特」：克倫威爾的土地抽籤，如何鑄就愛爾蘭兩個世紀的公共匱乏？",
+      "title_en": "To Hell or to Connacht: How Cromwellian Land Lotteries Cast a Two-Century Shadow Over Irish Public Goods",
+      "cover_url": "data/images/international-organization/international-organization-2026-09-01-cover.jpg"
     },
     {
       "id": "political-geography-2026-08-30",

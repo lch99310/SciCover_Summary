@@ -1,0 +1,47 @@
+{
+  "id": "journal-of-development-economics-2026-12-15",
+  "journal": "Journal of Development Economics",
+  "volume": "186",
+  "issue": "",
+  "date": "2026-12-15",
+  "coverImage": {
+    "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-12-15-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "穹頂消逝之後：中國清真寺「中國化」改建如何重塑周邊少數族群商業生態",
+      "en": "Falling Domes: How the Sinicization of Mosque Architecture Unraveled Halal Commerce in China"
+    },
+    "summary": {
+      "zh": "【總結】在2018至2022年間，中國政府推行宗教「中國化」政策，將全境逾千座清真寺標誌性的阿拉伯風格綠色圓頂與宣禮塔拆除，換上中式飛簷屋頂。這項研究首次揭示了實體建築符號的抹去對周邊少數族群經濟造成的重創：在被改造清真寺周圍兩公里內，清真餐館數量銳減約四分之一，其在整體餐飲中的佔比亦下滑兩成。這項突破性研究證明，顯眼的宗教地標絕非單純的審美裝飾，而是維繫特定文化商業生態、降低族群信任成本與凝聚在地消費網絡的核心市場基石。\n\n【研究問題】傳統經濟學多將宗教建築視為被動的文化象徵，鮮少將其視為實體經濟的「空間錨點」（spatial anchors）。過往關於威權國家同化政策的研究，多聚焦於政治宣傳、身分認同或人口流動，缺乏微觀經濟層面的嚴謹因果證據。當國家的意識形態強制抹去公共空間中顯眼的少數民族與宗教符號時，高度依賴這些符號運作的專屬在地商業會如何反應？這究竟是消費者因地標消失而產生的市場冷卻，還是政府同步行政施壓的直接干預？釐清這項因果機制對理解威權體制如何重塑少數族群生計至關重要。\n\n【研究方法】研究者結合了高解析度歷史衛星影像與微觀商業大數據，建立了一套精準的因果識別設計。作者普查了中國全境3,863座清真寺，利用衛星照片精確判定其中1,102座清真寺被拆除穹頂的確切時間點，並將這些地理座標與數百萬條大眾點評餐廳列表及工商企業註冊資料進行空間對齊。藉由交錯雙重差分法（staggered difference-in-differences），研究者將經歷改建的清真寺周邊商業，與未改建且遠離改造區域的穹頂清真寺周圍商圈進行對比，同時以藥局、五金行等無關宗教的非清真店鋪作為安慰劑檢驗，並嚴格控制了安保採購、官員更替及清真標誌整改等多種潛在混淆變數。\n\n【結果】研究發現，清真寺圓頂遭拆除後，周邊兩公里範圍內的清真餐館數量下降約25%，佔所有餐廳的比重下降約20%；相對地，非清真餐館、五金行與藥局則未見顯著衰退。這種收縮效應隨時間推移持續加劇，隨距離遞減，甚至產生外溢效應，殃及周遭尚未拆頂的清真寺社區。工商數據進一步證實，該衝擊源於新清真餐館進駐率暴跌、現有清真業者加速倒閉歇業，以及存活商家主動將店名去宗教化、轉向世俗商業名詞。這種現象在清真寺密度極高的集聚街區最為劇烈，顯示抹除公共文化符號會摧毀少數族群長期積累的群聚經濟效益與市場信任資本。",
+      "en": "**Summary:** Between 2018 and 2022, Chinese authorities systematically removed Arabic-style domes and minarets from over a thousand mosques, replacing them with traditional pagoda roofs as part of a nationwide \"Sinicization\" campaign. This study provides the first rigorous empirical evidence that altering visible religious architecture carries devastating economic consequences for minority enterprises. Within two kilometers of a renovated mosque, the number of halal restaurants collapsed by roughly 25 percent, and their local market share contracted by a fifth. The findings reveal that visible cultural landmarks do not merely convey identity—they serve as vital economic infrastructure that anchors specialized commercial clusters and coordinates minority consumer trust.\n\n**Problem:** While political scientists and sociologists have extensively documented the cultural erasure and identity politics associated with state-led assimilation, development economists have rarely quantified the direct economic costs imposed by visual homogenisation. Traditional economic models often view urban monuments as passive aesthetic markers rather than active market-making institutions. Does removing religious architecture disrupt local ethnic commerce by dismantling consumer coordination and signaling state hostility, or are business closures simply the byproduct of concurrent administrative crackdowns and police surveillance? Disentangling these mechanisms is crucial for understanding how authoritarian architectural interventions can quietly reshape ethnic economic life.\n\n**Approach:** The author assembled an unprecedented spatial dataset combining historical satellite imagery with fine-grained commercial records across China. By auditing 3,863 mosques and tracking the precise month of renovation for 1,102 sites via satellite, the study linked these landmarks to geotagged restaurant listings and administrative business registries. Employing advanced staggered difference-in-differences estimators, the empirical design compared commercial neighborhoods around renovated mosques against unrenovated domed mosques located far from any intervention. To rule out broad macroeconomic shocks, the analysis used non-halal eateries, pharmacies, and hardware stores as placebo sectors, while explicitly controlling for municipal leadership turnover, local security spending, and regulations targeting halal signage.\n\n**Results:** The estimates reveal that dome removal triggered a sharp, persistent 25 percent decline in the local stock of halal restaurants, with their proportion among all eateries falling by 20 percent, while secular businesses remained completely unaffected. This contraction decayed monotonically with spatial distance, amplified over time, and generated negative spillovers onto neighboring unrenovated mosques. Firm registries indicate that the downturn was driven by a dramatic collapse in new halal business entry, heightened relative exit among incumbents, and defensive name changes stripping Arabic or Islamic markers from registered trade names. The effect was most severe in dense mosque quarters, proving that the state-sponsored removal of cultural landmarks critically dismantles the agglomeration economies and informal institutions that sustain specialized ethnic markets."
+    },
+    "keyArticle": {
+      "title": "Falling Domes",
+      "authors": [
+        "Ge Zhu"
+      ],
+      "doi": "10.1016/j.jdeveco.2026.103987",
+      "pages": "103987"
+    },
+    "images": [
+      {
+        "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-12-15-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.jdeveco.2026.103987",
+      "doi": "https://doi.org/10.1016/j.jdeveco.2026.103987"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-19T22:09:47.560070+00:00",
+    "source": "openalex"
+  }
+}

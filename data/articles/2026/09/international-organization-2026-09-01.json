@@ -1,0 +1,49 @@
+{
+  "id": "international-organization-2026-09-01",
+  "journal": "International Organization",
+  "volume": "80",
+  "issue": "4",
+  "date": "2026-09-01",
+  "coverImage": {
+    "url": "data/images/international-organization/international-organization-2026-09-01-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "「下地獄還是去康諾特」：克倫威爾的土地抽籤，如何鑄就愛爾蘭兩個世紀的公共匱乏？",
+      "en": "To Hell or to Connacht: How Cromwellian Land Lotteries Cast a Two-Century Shadow Over Irish Public Goods"
+    },
+    "summary": {
+      "zh": "【總結】歷史上的征服與殖民往往伴隨著暴力的土地掠奪，但這種劇變究竟是如何透過改變統治菁英的族群身分，長遠削弱地方治理與社會福利的？本研究聚焦於17世紀愛爾蘭最殘酷的歷史轉折點——克倫威爾大徵購（Cromwellian Settlement）。研究團隊巧妙利用1654年將沒收的天主教土地隨機抽籤分配給英格蘭「士兵」與「商人投資者」的準自然實驗，首次在實證上乾淨剝離了「族群間不平等」與「個人財富集中度」的雙重效應。結果顯示，被隨機分給軍隊男丁的地區，英格蘭新教地主比例顯著更高；而在近兩百年後的愛爾蘭大饑荒前夕，這些新教菁英盤踞的地區，公共財（特別是學校與救貧設施）的普及率卻大幅落後。這項研究揭示了殖民統治的核心悲劇：當統治階級的族群身分與被統治多數徹底割裂時，菁英的排他性偏好將讓地方公共建設陷入長期的制度性萎縮。\n\n【研究問題】在政治經濟學與殖民主義的研究中，長期存在一個難以拆解的難題：殖民征服通常既加劇了「個人之間的貧富集中」（少數人占有巨額土地），又造成了「族群間的橫向不平等」（特權少數族群統治底層多數族群）。過去學者多半將殖民後果歸咎於產權制度或個人財富集中度，卻難以獨立驗證「統治菁英的族群認同」本身是否會單獨扭曲公共投資。在少數族裔壟斷權力的屯墾殖民地（settler colonies）中，外來菁英究竟會為了維穩而懷柔投資，還是因缺乏同理心與階級防範而刻意壓制底層多數？要解答這點，必須找到一個能打破「個人貧富」與「族群身分」共變關係的歷史切片。\n\n【研究方法】作者團隊將目光投向愛爾蘭歷史上著名的通牒——「下地獄或去康諾特（To Hell or to Connacht）」。1652年克倫威爾征服愛爾蘭後，驅逐大量天主教鄉紳至貧瘠的西部，並將其餘四分之一的精華土地抵押給贊助戰費的倫敦商人（Adventurers）與拿不到軍餉的議會軍士兵（Army）。關鍵在於，在10個被分割的郡內，當局因缺乏土地測繪數據，於1654年1月24日透過「抽籤（lottery）」將各男爵領（barony）隨機指派給士兵或商人。作者整合了1655至1657年的《唐氏調查》（Down Survey）與《勘測與分配冊》（Books of Survey and Distribution），建立覆蓋794個教區的地籍資料庫。由於士兵急於變現返鄉，往往將小額債憑低價折讓給高級軍官或新教屯墾者，形成根深蒂固的新教大地主；而商人則多在大宗土地上與被赦免的舊天主教地主進行買賣談判。這場歷史隨機抽籤，完美控制了土地集中度，僅產生了純粹的「菁英宗教族群身分」差異。\n\n【結果】實證分析表明，被隨機分配給軍隊的男爵領教區，在1670年新教土地持有率顯著高出5.4個百分點（最高達11個百分點），且家族產權更換率顯著增加；然而，代表個人財富集中度的赫芬達爾指數（HHI）、大地主占比與地主總數在兩類地區卻毫無統計差異。更具突破性的是其兩百年的長波效應：追蹤至1845年大饑荒前夕，原本軍隊進駐、新教菁英色彩更濃的區域，地方公共財總量顯著匱乏。這種縮減在由地方菁英自掏腰包資助、或主要受惠者為天主教多數的公共項目中最為劇烈（例如基礎小學、私立學校與基層醫療救濟所），而在由中央集權管控或攸關治安的設施（如監獄、郡立大型醫院）中則較不明顯。這項成果雄辯地證明，殖民遺留並非僅是抽象的制度形式，統治少數族裔面對異族多數時的排他性預算偏好與社會信任崩解，足以對人類發展造成跨越數個世紀的深刻創傷。",
+      "en": "**Summary:** In the wake of conquest, victorious regimes rarely just reshape formal institutions—they fundamentally reconstitute the ethnoreligious identity of economic elites. Focusing on the brutal Cromwellian Settlement of 1650s Ireland, this groundbreaking study exploits a remarkable natural experiment: a 1654 lottery that randomly assigned confiscated Catholic baronies between New Model Army soldiers and wealthy London financiers (\"Adventurers\"). The authors demonstrate that parishes assigned to soldiers acquired a significantly higher concentration of Protestant landlords, while maintaining identical levels of individual wealth concentration. Tracing this historical fracture across two centuries to the eve of the Great Famine (1845), the authors find that areas dominated by Protestant minority elites suffered severe long-run deficits in local public goods—especially in schools and welfare institutions whose benefits flowed disproportionately to the disenfranchised Catholic majority. The findings provide striking empirical proof that horizontal, between-group inequality exerts a toxic and enduring drag on human development.\n\n**Problem:** A foundational dilemma in political economy and colonial studies is untangling whether post-conquest underdevelopment stems from individual-level wealth inequality (a tiny oligarchy monopolizing resources) or group-level horizontal inequality (an alien ethnoreligious minority ruling an indigenous majority). Because conquest almost invariably concentrates wealth in fewer hands while simultaneously swapping the identity of the ruling class, isolating the distinct causal impact of elite group identity has proved notoriously elusive. In settler colonial contexts ranging from French Algeria to apartheid Zimbabwe, do minority elites invest in inclusive public infrastructure to legitimize rule, or do exclusionary preferences and intergroup mistrust strangle local state capacity? Answering this requires an exogenous shock that shifts elite identity without altering the underlying distribution of individual land concentration.\n\n**Approach:** The authors examine the aftermath of the Cromwellian conquest (1649–1653) and Oliver Cromwell’s infamous ultimatum driving Ireland’s Catholic gentry \"to Hell or to Connacht.\" To settle colossal state debts, Parliament expropriated Catholic estates across ten contiguous counties, dividing them between two claimant groups: English merchants who financed the war (Adventurers) and troops owed wage arrears (the Army). On January 24, 1654, baronies were partitioned between these two factions via an impartial lottery. Soldiers, eager for immediate cash, predominantly sold their small land debentures at steep discounts to Protestant officers and entrenched settlers. In contrast, corporate Adventurers held large contiguous tracts and frequently bargained with or resold land to pardoned Catholic gentry. Combining seventeenth-century cadastral records from the Down Survey and the Books of Survey and Distribution across 794 parishes, the researchers track landownership and public goods infrastructure down to the facility level on the eve of the Great Famine.\n\n**Results:** The empirical results reveal that assignment to Army claimants increased the parish-level share of land owned by Protestants in 1670 by roughly 5.4 percentage points (up to 11 percentage points for net change, p < 0.01), representing a 30 percent reduction in retained Catholic landholding relative to Adventurer-assigned zones. Crucially, measures of vertical land concentration—such as the landholding Herfindahl-Hirschman Index, the count of unique landowners, and the share controlled by the top 5 percent—showed zero statistical divergence across the lottery groups. Nearly two centuries later, on the eve of the 1845–1849 Famine, these Army-lottery localities exhibited a pronounced, durable deficit in public goods. The reductions were sharpest for locally funded facilities and services targeting the Catholic majority (such as elementary schools and workhouses), but attenuated for centralized, security-focused, or epidemiologically indiscriminate goods like prisons and county infirmaries. This study powerfully illustrates how settler colonialism’s horizontal cleavages institutionalize elite neglect across centuries."
+    },
+    "keyArticle": {
+      "title": "“To Hell or to Connacht”: Expropriation, Inequality, and Local Legacies of Settler Colonialism",
+      "authors": [
+        "Jeremy Bowles",
+        "Gabriel Koehler‐Derrick",
+        "Michael P. Olson"
+      ],
+      "doi": "10.1017/s0020818326101465",
+      "pages": "874-911"
+    },
+    "images": [
+      {
+        "url": "data/images/international-organization/international-organization-2026-09-01-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1017/s0020818326101465",
+      "doi": "https://doi.org/10.1017/s0020818326101465"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-19T22:07:03.160895+00:00",
+    "source": "openalex"
+  }
+}

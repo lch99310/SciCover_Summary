@@ -1,0 +1,79 @@
+{
+  "id": "science-2026-12-17",
+  "journal": "Science",
+  "volume": "394",
+  "issue": "6830",
+  "date": "2026-12-17",
+  "coverImage": {
+    "url": "data/images/science/science-2026-12-17-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "免疫系統的「化學升級」：嗜中性球如何用鹵素改造防禦素，打造抗毒新武器？",
+      "en": "Chemical Alchemy in the Immune System: How Halogenation Supercharges Defensins"
+    },
+    "summary": {
+      "zh": "【總結】人體血液中最前線的免疫戰士——嗜中性球，長年被認為依靠兩套各自獨立的武器庫禦敵：產生次氯酸等高活性活性氧（ROS）的「氧化機制」，以及釋放抗菌胜肽與蛋白酶的「非氧化機制」。然而，最新研究揭示了一種顛覆傳統認知的協同機制：嗜中性球活化時，髓過氧化物酶（MPO）製造的次鹵酸會精準地對自身釋放的α-防禦素（HNP1-3）進行化學修飾，將氯原子標記在第21位酪胺酸，將碘原子標記在第16位酪胺酸。這種罕見的轉譯後修飾並未強化殺菌能力，而是大幅提升了防禦素的疏水性，使其「進化」為能高效招募免疫細胞的趨化因子，並化身為瓦解炭疽毒素、金黃色葡萄球菌毒素的強效「分子拆彈手」。\n\n【研究問題】傳統免疫學教科書將嗜中性球的胞內殺傷路徑涇渭分明地劃分為氧化性與非氧化性兩大陣營。但先前的研究發現了一個詭異的現象：當嗜中性球吞噬細菌時，MPO產生的強氧化劑最先修飾的並非入侵的病原體，而是嗜中性球自身的蛋白質。這引發了一個核心謎題：在吞噬溶酶體這個極其狹窄的空間內，高濃度的活性氧與抗菌胜肽同時爆發，兩者究竟只是碰巧共存，還是存在某種未被發掘的精密化學交談？此外，過去科學界普遍認為組織中碘濃度極低，碘化反應在甲狀腺之外不可能具備生理意義，這是否也是一個長期的盲點？\n\n【研究方法】研究團隊結合了先端光學繞射斷層掃描（ODT）與共軛焦顯微鏡，直觀捕捉嗜中性球在吞噬金黃色葡萄球菌時次鹵酸在細胞內囊泡的富集過程。接著，團隊利用放射性同位素氯36（³⁶Cl）標定結合液相層析串聯質譜（LC-MS/MS）蛋白質體學，全面普查活化嗜中性球中的氯化修飾蛋白。為驗證演化保守性與活體關聯，研究者比對了小鼠、大鼠與人類嗜中性球，並深入分析囊性纖維化（CF）患者痰液、肺炎鏈球菌感染者的支氣管肺泡灌洗液（BAL）以及金黃色葡萄球菌皮下膿瘍臨床檢體。最後，團隊化學全合成帶有特定鹵素修飾的防禦素變體，利用波登腔室遷移實驗、微差掃描螢光法與細胞毒性試驗，精準解析其結構親疏水性、細胞趨化能力及抗外毒素中和效力。\n\n【結果】質譜與同位素分析顯示，活化嗜中性球中超過90%的蛋白質酪胺酸氯化修飾集中在α-防禦素上，主要發生於Tyr21位點，而意外發現的Tyr16碘化修飾甚至證實嗜中性球能主動富集極微量的碘離子；這一修飾在囊性纖維化與細菌感染病患體內均大量存在。在生理鹽水環境下，鹵化修飾雖未改變防禦素對大腸桿菌或念珠菌的直接殺傷力，卻顯著改變了疏水性口袋結構：碘化防禦素誘導嗜中性球與單核球趨化的能力分別激增6倍與2倍，並促進巨噬細胞分泌CCL2與CCL3。更驚人的是，氯化防禦素能像「抗分子伴侶」般緊咬細菌毒素的疏水界面並強制其去折疊，對炭疽致死因子（LF）的毒性中和能力暴增10倍，並有效阻斷李斯特菌溶血素O（LLO）與金黃色葡萄球菌PVL毒素的細胞毒性。這項發現不僅改寫了固有免疫的理論架構，也為對抗耐藥菌毒素與發炎疾病開闢了全新的仿生藥物設計思路。",
+      "en": "**Summary:** Neutrophils, the immune system's first responders, have long been categorized as deploying two distinct arsenals against invading pathogens: an oxidative burst driven by myeloperoxidase (MPO) generating reactive hypohalous acids, and a non-oxidative battery of antimicrobial peptides and proteases. A groundbreaking study reveals that these two pathways do not merely coexist, but operate in sophisticated synergy. Upon activation, MPO utilizes hypochlorous and hypoiodous acids to selectively halogenate human α-defensins (HNP1-3), attaching chlorine specifically to tyrosine-21 and iodine to tyrosine-16. Rather than altering direct microbicidal killing, this rare post-translational modification profoundly remodels the peptides' hydrophobic architecture, converting them into potent immunomodulators that guide leukocyte migration and act as molecular anti-chaperones to neutralize lethal bacterial toxins.\n\n**Problem:** Classical models of innate immunity maintain a conceptual wall between oxidative and non-oxidative cytotoxicity. However, paradoxes have accumulated: during bacterial phagocytosis, MPO-generated oxidants paradoxically modify host neutrophil proteins far more heavily than the engulfed bacteria. How these destructive chemicals interact with antimicrobial granules densely packed in the tight confines of the phagolysosome remained completely unresolved. Moreover, hypoiodous acid had historically been dismissed as physiologically irrelevant in human biology due to sub-micromolar iodide levels outside the thyroid gland. Whether neutrophils deliberately orchestrate biological halogenation to fine-tune inflammatory defense represented a fundamental, unaddressed gap in cell biology.\n\n**Approach:** To interrogate this spatial and chemical crosstalk, the investigators utilized correlative optical diffraction tomography (ODT) and confocal fluorescence microscopy to track hypohalous acid generation inside phagolysosomal vacuoles. They employed radioactive chlorine labeling (³⁶Cl) alongside liquid chromatography-tandem mass spectrometry (LC-MS/MS) and absolute quantification proteomics to identify halogenated host targets in human, rat, and mouse neutrophils. To establish pathophysiological relevance, the team screened clinical specimens from cystic fibrosis sputum, Streptococcus pneumoniae bronchoalveolar lavage fluid, and Staphylococcus aureus abscesses. Finally, by chemically synthesizing pure site-specifically chlorinated (ClY21) and iodinated (IY16) defensins, they systematically assayed their biophysical hydrophobicity, leukocyte chemotaxis in Transwell chambers, and anti-toxin chaperone efficacy against major bacterial virulence factors.\n\n**Results:** Mass spectrometry revealed that over 90% of total neutrophil protein chlorination is concentrated exclusively on α-defensins, primarily at Tyr21, while Tyr16 undergoes dramatic biological iodination—the first demonstration of functional non-thyroid protein iodination in humans under pathological conditions. Both modifications were verified in vivo within clinical samples of pulmonary and cuticular infections. Functionally, halogenation increased defensin surface hydrophobicity without altering direct antimicrobial killing in isotonic conditions. Instead, iodinated HNP1 exhibited a 6-fold and 2-fold increase in chemotactic potency for neutrophils and monocytes, respectively. Crucially, chlorinated HNP1 amplified anti-toxin activity by 10-fold against Bacillus anthracis Lethal Factor, actively denaturing the toxin and protecting macrophages from lysis, while effectively neutralizing Listeriolysin O, Pneumolysin, and S. aureus PVL. These findings redefine biological halogenation as a targeted host strategy that turns endogenous peptides into high-affinity countermeasures against inflammation and bacterial toxicity."
+    },
+    "keyArticle": {
+      "title": "Tyrosine halogenation converts α-defensins into potent immunomodulators",
+      "authors": [
+        "Alessandro Foti",
+        "Robert M. Hurwitz",
+        "Kathrin Textoris‐Taube",
+        "Miha Milek",
+        "Adam M. Pickrum",
+        "Ashley H. Castellaw",
+        "Hee Jin Kim",
+        "Ravishankar Chandrasekaran",
+        "Stefan Becker",
+        "Venus Singh Mithu",
+        "Renate Krueger",
+        "Horst von Bernuth",
+        "Michael Mülleder",
+        "Abin Biswas",
+        "Pauline Fahjen",
+        "Moritz Winkler",
+        "Ulrike Abu Abed",
+        "Daniel Humme",
+        "Stephanie A. Thee",
+        "Antje Prasse",
+        "Benjamin Seeliger",
+        "Thorben Pape",
+        "Vincent Casteleyn",
+        "Dario von Wedel",
+        "Krishnamoorthy Gopinath",
+        "Martin Witzenrath",
+        "Maike Willers",
+        "Dorothee Viemann",
+        "Dieter Beule",
+        "Christian Griesinger",
+        "Markus Ralser",
+        "Victor J. Torres",
+        "Arturo Zychlinsky"
+      ],
+      "doi": "10.1126/science.aee6948",
+      "pages": "eaee6948"
+    },
+    "images": [
+      {
+        "url": "data/images/science/science-2026-12-17-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1126/science.aee6948",
+      "doi": "https://doi.org/10.1126/science.aee6948"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-19T21:54:17.689407+00:00",
+    "source": "openalex"
+  }
+}

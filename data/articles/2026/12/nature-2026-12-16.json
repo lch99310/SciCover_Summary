@@ -1,0 +1,62 @@
+{
+  "id": "nature-2026-12-16",
+  "journal": "Nature",
+  "volume": "660",
+  "issue": "8145",
+  "date": "2026-12-16",
+  "coverImage": {
+    "url": "data/images/nature/nature-2026-12-16-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "給木質素戴上「可逆安全帽」：硼酸水相蒸煮如何顛覆百年造紙工業",
+      "en": "A Molecular Shield in Water: How Reversible Borate Chemistry Rescues Wood's Wasted Carbon"
+    },
+    "summary": {
+      "zh": "【總結】在傳統造紙與製漿工業中，木質素（Lignin）一直扮演著悲劇角色：高溫強鹼將纖維素抽離的同時，木質素分子也迅速發生不可逆的自相縮合，最終淪為只能送進鍋爐燃燒的黏稠黑液。洛桑聯邦理工學院（EPFL）團隊發表於《自然》的研究，打破了這個延續百年的化學困局。他們利用極其便宜的硼酸（Boric Acid），在傳統水相鹼性蒸煮環境下，讓硼酸與木質素側鏈的二醇羥基可逆結合形成環狀硼酸酯，如同為木質素戴上一頂「可逆安全帽」，防止其縮合並大幅提高其在水中的溶解度。蒸煮完成後，僅需簡單的水洗便能完全卸除保護，一舉實現造紙纖維（95% 葡聚醣回收）、高純度半纖維素（木聚醣）與高價值無縮合木質素的「三全其美」，為現代造紙廠轉型為全生物質煉製廠打通了最後一哩路。\n\n【研究問題】木質纖維素是地球上最龐大的可再生固碳資源，主要由纖維素、半纖維素與木質素交織而成。現行的硫酸鹽製漿法（Kraft pulping）以高溫（150–180 °C）及強鹼（pH 13–14）粗暴分離成分，木質素的關鍵醚鍵（β–O–4）在過程中被扯斷並隨機交聯，形成化學活性極低的惰性縮合聚合物。近年學界雖提出「木質素優先」（Lignin-first）策略，透過外加甲醛或催化加氫來保護木質素，但這些方法無一例外嚴重依賴大量有機溶劑（如二氧六環、醇類）。對於年產十萬噸的中型紙廠而言，每天需循環處理高達數千立方公尺的有機溶劑，不僅成本極其高昂、火災隱患巨大，更常造成纖維素纖維的水解損傷。如何在完全相容於傳統紙廠的「純水相鹼性體系」中保護木質素，同時完整保全高品質造紙漿與多醣，始終是化學界懸而未決的聖杯。\n\n【研究方法】研究團隊創新性地將無機硼化學引入傳統造紙條件。硼酸在鹼性水溶液中會形成四面體配位的四羥基硼酸根離子，精準鎖定木質素內部易受攻擊的 β–O–4 芳香醚側鏈，與其二醇羥基快速形成穩定的環狀硼酸酯。研究者透過原位核磁共振光譜（Operando 1H–13C HSQC 與 1H–11B HMBC）即時捕捉到硼原子與木質素骨架共價結合的直接證據，證實未酸化前即有高達 66% 的 β–O–4 結構被成功保護。在工藝設計上，團隊設計了多階分步蒸煮（跨流、混合流與逆流配置），有效將液固比降至工業級的 5:1 至 10:1。反應結束後，僅需調節 pH 值並用水反覆洗滌 3 至 5 次，水分子便會自發將硼酸酯水解脫除，釋放出近乎天然結構的高活性木質素。\n\n【結果】實驗數據展現了極佳的工業可行性：硼酸保護下的脫木質素效率超過 97%，其溶解度更是傳統蘇打木質素的 3 倍、工業硫酸鹽木質素的 2 倍，徹底擺脫了對惡臭且具腐蝕性的硫化鈉（Na2S）的依賴。水洗脫保護後的木質素，其催化加氫解產出的單酚類化學品產率高達未保護對照組的三倍（達到木質素優先 RCF 基準的 66–86%），更可直接作為性能匹敵甲醛膠的高性能無醛木材黏著劑。同時，紙漿保留了 95% 的葡聚醣，未漂白木漿的卡伯值（Kappa number）低至 6.6（白樺木）與 21.6（雲杉），抗張強度與工業特級硫酸鹽紙漿完全一致；80–90% 的木聚醣亦被完整保留回收（純度 > 96%）。全生物質利用率由傳統製漿的 46.5% 飆升至 67.8%，硼酸回收率更達 99.7% 以上，為全球綠色化工與生質經濟鋪平了現實可行的工業化大道。",
+      "en": "**Summary:** For more than a century, the global pulp and paper industry has treated lignin as an inevitable casualty of chemical fractionation: aggressive alkaline cooking isolates cellulose fibers but triggers uncontrolled, irreversible carbon–carbon condensation, consigning lignin to be incinerated as low-value black liquor. In a breakthrough published in *Nature*, chemical engineers at EPFL demonstrate that this long-standing trade-off can be resolved using simple, inexpensive boric acid in a fully aqueous, alkaline environment. By forming transient cyclic borate esters with the vulnerable diol motifs in lignin's backbone, the method shields it from destructive self-condensation while dramatically elevating its aqueous solubility. After cooking, a straightforward water wash completely removes the boron shield, yielding undamaged cellulose pulp, pristine polymeric xylan, and reactive, uncondensed lignin ready for advanced bioproducts without requiring costly organic solvents.\n\n**Problem:** Plant cell walls represent nature's largest terrestrial carbon reservoir, intricately weaving cellulose, hemicellulose, and lignin. Industrial Kraft pulping relies on harsh caustic sodas and sulfides at 150–180 °C to strip away lignin, but this thermal assault cleaves delicate β–O–4 ether bonds and creates stubborn aromatic linkages, turning extracted lignin into an intractable solid. Over the past decade, \"lignin-first\" biorefinery paradigms have emerged to stabilize these linkages using heterogeneous hydrogenation catalysts or protective aldehydes. Yet, these state-of-the-art processes systematically demand organic solvents. For a commercial mill processing 100,000 tonnes of wood annually, recycling the required solvents would mean circulating over 2,000 cubic meters of volatile organic liquids daily—a prohibitively expensive and hazardous prospect that often degrades paper-grade fiber quality.\n\n**Approach:** The researchers bypassed the organic solvent bottleneck by capitalizing on the coordination chemistry of tetrahedral borate ions in aqueous alkali. Adding boric acid to standard 1 M sodium hydroxide allows borate to spontaneously condense with the aliphatic α,β-diols of native lignin's β–O–4 units, creating negatively charged cyclic borate esters. Using operando heteronuclear multidimensional NMR spectroscopy (1H–13C HSQC and 1H–11B HMBC), the team tracked this molecular capping in real time, proving that over 66% of target linkages were actively protected during digestion. To emulate modern industrial facilities, the authors devised staged temperature ramps (130 °C to 180 °C) in mixed- and countercurrent configurations, slashing liquor-to-wood ratios to standard industrial ranges (5:1–10:1). Critically, because boric esters hydrolyze readily in neutral water, brief washing cycles deprotected the lignin without consuming exotic reagents.\n\n**Results:** Borate-assisted fractionation (BAF) extracted more than 97% of native lignin from hardwoods and softwoods alike, endowing the biopolymer with up to triple the aqueous solubility of soda lignin and eliminating the need for sodium sulfide. Upon deprotection, hydrogenolysis of the stabilized lignin yielded monophenolic aromatics at three times the quantity of unprotected controls, while direct formulation of the intact polymer achieved wood-adhesive lap-shear strengths (3.48 MPa) rivaling petroleum-derived resins. Crucially, the process preserved 95% of glucan as high-integrity cellulosic pulp with kappa numbers (6.6 for birch, 21.6 for spruce) and tensile indices meeting commercial printing-grade specifications. Furthermore, 80–90% of hemicellulosic xylan was recovered at >96% purity, driving overall biomass carbon utilization from 46.5% up to 67.8% alongside near-quantitative (>99.7%) boric acid recovery."
+    },
+    "keyArticle": {
+      "title": "Reversible lignin stabilization during aqueous alkaline pulping",
+      "authors": [
+        "Zezhong John Li",
+        "Ran Bi",
+        "Manon Rolland",
+        "Nakul Abhay Bapat",
+        "Songlan Sun",
+        "Claire Bourmaud",
+        "Shasha Zheng",
+        "Matteo Darra",
+        "Jie Wu",
+        "Carolina Carvajal",
+        "Orlando J. Rojas",
+        "Luana Amoroso",
+        "Tíffany Abitbol",
+        "Gustav Nyström",
+        "Orlando J. Rojas",
+        "Jeremy Scott Luterbacher"
+      ],
+      "doi": "10.1038/s41586-026-11372-z",
+      "pages": "739-744"
+    },
+    "images": [
+      {
+        "url": "data/images/nature/nature-2026-12-16-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1038/s41586-026-11372-z",
+      "doi": "https://doi.org/10.1038/s41586-026-11372-z"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-19T21:55:04.172422+00:00",
+    "source": "openalex"
+  }
+}
