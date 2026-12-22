@@ -1,0 +1,49 @@
+{
+  "id": "journal-of-development-economics-2026-12-13",
+  "journal": "Journal of Development Economics",
+  "volume": "186",
+  "issue": "",
+  "date": "2026-12-13",
+  "coverImage": {
+    "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-12-13-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "被困在農田裡的未來：氣候變遷如何逆轉非洲的「結構轉型」？",
+      "en": "Trapped on the Farm: How Global Warming Reverses Africa's Structural Transformation"
+    },
+    "summary": {
+      "zh": "【總結】在傳統經濟發展敘事中，「結構轉型」是擺脫貧困的必經之路——勞動力逐步從低產出的傳統農業，轉移至高生產力的城鎮製造業與服務業。然而，刊登於《發展經濟學雜誌》（Journal of Development Economics）的一項突破性研究卻揭示了一個殘酷的反常現實：在非洲，氣候變遷正將這部發展引擎強行打入「倒車檔」。過去四十年間，每當十年期均溫上升1°C，農業就業份額不減反增約6個百分點，原本由服務業引領的現代化轉型戛然而止。更為嚴峻的是，這種「氣候回流」並非均等發生，而是築起了一座無形的高溫牢籠，將婦女、青年與受教育程度較低的弱勢群體死死困在生產力低落的農田之中。\n\n【研究問題】傳統的「推拉理論」多半預期，氣候暖化與極端乾旱會摧毀農田收成，形成強大的「推力」迫使農民背井離鄉、湧入城市爭取非農就業機會。但這項假說在高度依賴雨水、非農產業基礎脆弱的非洲大陸是否成立？既有文獻的重大盲點在於，過往研究多偏重短期極端天氣衝擊，或僅著眼於宏觀經濟產出，極度缺乏探討中長期氣候變遷如何牽動不同人口群體勞動力配置的實證證據。這篇論文直擊核心：持續性的升溫究竟是在加速還是阻礙非洲的經濟結構轉型？為什麼面對氣候逆境，最脆弱的人群反而失去了逃離農業的生路？\n\n【研究方法】研究團隊匯集了覆蓋12個非洲國家、跨越四個年代（1974–2013年）共30次全國人口普查的微觀數據（IPUMS），涵蓋825個行政區與近兩千個觀測樣本，並將其與0.5° × 0.5°高解析度網格化歷史氣象資料進行精確匹配。為確立嚴謹的因果關係，作者建構了雙向固定效應模型（結合地區固定效應與國家×年份固定效應），利用各行政區內十年均溫與降水的準隨機外生波動消除混淆變數；同時利用Conley空間標準誤校正鄰近區域的空間自相關，並進一步運用十年期與二十年期的「長差分法」（Long Differences）剖析長期適應動態，確保研究結論不受短期波動或極端樣本的干擾。\n\n【結果】研究發現，十年平均氣溫每升高1°C，行政區內農業就業比例顯著上升約6.1個百分點，而以非貿易性服務業為主的非農就業則縮減3.5個百分點，同時伴隨整體勞動參與率下降4.8個百分點與就業率下降4.4個百分點。背後的經濟機制在於：高溫重挫農業產量與農村收入，導致農民對在地工商業製品與日常服務的購買力全面崩潰，城鄉非農職缺因此急遽萎縮，缺乏資本的勞工只能被迫退守自給自足的農業作為最後的生存防線。這種衝擊具有極度不平等的社會效應：女性進入農業的比例暴增8.6個百分點（男性僅增加4.0個百分點），退出服務業幅度高達6.6個百分點；青年與小學未畢業群體的農業回流幅度亦雙雙突破7個百分點。值得注意的是，唯有在道路密度高、市場連通良好的地區，這種被氣候鎖死的現象才顯著減弱，顯示基礎設施與市場整合是打破氣候貧困陷阱的關鍵生命線。",
+      "en": "**Summary:** The canonical playbook of economic development posits that modern growth unfolds as labor migrates from low-productivity subsistence agriculture into manufacturing and modern services. A landmark study published in the *Journal of Development Economics* turns this assumption on its head, demonstrating that in sub-Saharan Africa, climate change is throwing structural transformation into reverse. Exploiting four decades of census microdata, the authors reveal that a 1 °C rise in decadal temperature increases the agricultural employment share by approximately 6 percentage points, primarily cannibalizing non-tradable services. Far from accelerating modernization, rising heat creates an economic trap that disproportionately locks women, youth, and the uneducated into agrarian dependency, aggravating baseline societal inequalities.\n\n**Problem:** Classical dual-economy models predict that environmental degradation acts as a rural push factor, compelling farmers to abandon parched fields and seek non-agricultural livelihoods in urban agglomerations. Yet, empirical evidence on whether slow-onset warming genuinely catalyzes industrial reallocation or reinforces agrarian traps in low-income economies has remained deeply fragmented. Prior studies frequently focused on short-term weather anomalies or aggregate macro indicators, obscuring the distributional realities across demographic segments. Castet, Tabe-Ojong, and Abay confront this critical empirical vacuum: How does decadal climate change reallocate sectoral labor across heterogeneous demographic cohorts in Africa, and why are non-agricultural escape routes systematically severed for the most vulnerable?\n\n**Approach:** The authors assembled a uniquely comprehensive empirical architecture matching 30 nationally representative population censuses across 12 African countries from 1974 to 2013 (via IPUMS) with high-resolution 0.5° × 0.5° gridded climate records from Willmott and Matsuura. Exploiting plausibly exogenous decadal variations in temperature and precipitation across 825 districts, they deployed a two-way fixed-effects framework integrating district fixed effects with country-by-year fixed effects, adjusting standard errors for spatial auto-correlation using Conley distance cutoffs. They complemented this with medium- and long-difference models (spanning 10- and 20-year intervals) to trace persistent structural dynamics, rigorously investigating underlying channels including agricultural productivity shocks, labor force participation, and rural market isolation.\n\n**Results:** The econometric estimates demonstrate that a 1 °C decadal warming leads to a 6.1 percentage point increase in agricultural employment, offset by a 3.5 percentage point drop in the service sector, while reducing overall labor force participation by 4.8 percentage points and employment rates by 4.4 percentage points. Rather than a reallocation toward modern sectors, rising temperatures induce a general equilibrium collapse: heat-driven agricultural losses decimate farm incomes, drying up local consumer purchasing power for non-tradable services and destroying non-farm job opportunities, effectively forcing labor to retreat into subsistence farming as an employer of last resort. Crucially, this trap is profoundly unequal: female agricultural employment expands by 8.6 percentage points (more than double the 4.0 percentage point effect for men), accompanied by a 6.6 percentage point contraction in female services employment; young and less-educated workers face a similar lock-in exceeding 7 percentage points. These adverse distortions are substantially muted in districts with high road connectivity, highlighting that physical market integration is indispensable for breaking climate-induced economic paralysis."
+    },
+    "keyArticle": {
+      "title": "Climate change and heterogeneous impacts on sectoral labor allocation in Africa",
+      "authors": [
+        "Antoine Castet",
+        "Martin Paul Jr. Tabe‐Ojong",
+        "Kibrom A. Abay"
+      ],
+      "doi": "10.1016/j.jdeveco.2026.103982",
+      "pages": "103982"
+    },
+    "images": [
+      {
+        "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-12-13-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.jdeveco.2026.103982",
+      "doi": "https://doi.org/10.1016/j.jdeveco.2026.103982"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-22T23:52:13.822059+00:00",
+    "source": "openalex"
+  }
+}

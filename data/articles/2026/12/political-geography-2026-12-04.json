@@ -1,0 +1,47 @@
+{
+  "id": "political-geography-2026-12-04",
+  "journal": "Political Geography",
+  "volume": "133",
+  "issue": "",
+  "date": "2026-12-04",
+  "coverImage": {
+    "url": "data/images/political-geography/political-geography-2026-12-04-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "「縫合」核裂變之路：從一粒鈾礦到核燃料，地緣政治的權力究竟藏在哪裡？",
+      "en": "Stitching the Nuclear Chain: How Mundane Logistics, Not Chokepoints, Govern Global Uranium"
+    },
+    "summary": {
+      "zh": "【總結】烏克蘭戰爭爆發後，西方各國紛紛尋求擺脫對俄羅斯濃縮鈾的依賴，傳統地緣政治學往往將此簡化為爭奪關鍵資源與控制戰略「咽喉點」（chokepoints）的博弈。然而，法國上阿爾薩斯大學學者 Teva Meyer 在《政治地理學》（Political Geography）發表的這項研究顛覆了這一常識。作者指出，核燃料供應鏈絕非一條穩定、順暢運行的輸送管道，而是一個由異質法規、特殊容器、物流配額與物質特性構成的「脆弱裝配體」（unstable assemblage）。供應鏈中真正的權力，往往不屬於坐擁礦山的國家，而是掌握在那些能夠進行「縫合」（stitching）以維持貨物持續流動的中介者手中——權力在於「讓物質運轉」，而非僅僅在於「阻斷流通」。\n\n【研究問題】傳統能源地緣政治學長期被一種「血管式視角」所主導，過度聚焦於咽喉要道、管線閥門與資源壟斷，預設供應鏈天然存在且具有內在連續性。然而，這種框架無法解釋為何在缺乏單一主導企業或單一咽喉點的情況下，全球核燃料貿易依然充滿嚴苛的政治依附與脆弱性。全球核燃料如何跨越極端碎片化的國際監管？當供應鏈隨時面臨中斷威脅時，究竟是誰在決定物資的流向與命運？解開這個謎團，對於理解去俄羅斯化背景下的全球能源重組至關重要。\n\n【研究方法】作者採用了政治地理學與人類學的「追蹤物體」（follow-the-thing）研究法，重構了一條橫跨全球的典型核燃料鏈：從澳洲奧林匹克壩（Olympic Dam）銅鈾礦提取天然鈾，運往加拿大霍普港（Port Hope）轉化，在美國伊利諾州與新墨西哥州進行濃縮，再送往瑞典與西班牙加工成燃料棒，最終供給瑞士核電廠。研究團隊深入調研了該鏈條上的19位關鍵從業者（涵蓋貨運代理商、跨國核電採購經理、海關與監管官員），並編碼分析了130份產業與監管文件，從微觀物質與制度切片中提煉出促使核原料流動的關鍵「縫合點」（stitchpoints）。\n\n【結果】研究發現，核燃料鏈的權力體現在三種被忽視的維度：第一是「中介權力與拒運風險」，由於放射性「第七類危險品」常遭全球航運三大聯盟（掌控全球80%運力）及各地港口拒收，迫使澳洲鈾礦繞道太平洋並在加拿大境內進行5000公里的公路長途跋涉；第二是「計量權威與紙上置換」，轉化廠作為記帳節點，透過「帳面鈾」（paper uranium）體系置換各國繁複的核不擴散「義務限制」，讓瑞士買家無須搬運實物即可合法調配原料；第三是「容器壟斷與同步化延遲」，全球用於裝載富集鈾的30B特種鋼瓶幾乎被美中兩家廠商壟斷，更深陷軍民兩用管制爭議。研究證實，當某個節點具備不可替代性、條件制約能力並造成不對稱依賴時，這類日常的合規與物流「縫合」，便轉化為最深層的地緣政治支配力。",
+      "en": "**Summary:** Since Russia's 2022 invasion of Ukraine, Western efforts to decouple from Russian nuclear fuel have reinvigorated classical energy geopolitics, which typically imagines power as the imperial control of critical reserves and maritime chokepoints. Challenging this orthodoxy, geographer Teva Meyer conceptualizes the global nuclear fuel supply chain not as a smooth, vascular pipeline, but as an inherently fragile, \"unstable assemblage\" composed of discordant national rules, brittle material properties, and bureaucratic hurdles. Meyer argues that geopolitical power in energy supply chains does not primarily reside in the capacity to blockade or starve downstream consumers. Rather, it operates through the mundane practices of \"stitching\"—the meticulous, indispensable labor required to bridge fragmented regulatory regimes and keep materials in motion.\n\n**Problem:** Mainstream energy statecraft has long suffered from a deterministic, \"vascular\" bias that reduces geopolitical influence to pipeline politics, physical bottlenecks, and territorial monopolies. This approach obscures the micro-foundations of supply chain continuity, taking the sheer transportability of hazardous commodities for granted. How is global circulation maintained when materials are radioactive, facilities are politically sensitive, and sovereign regulations constantly threaten paralysis? Identifying who holds power across these opaque networks requires uncovering the institutional, material, and logistical friction that standard geopolitical analyses systematically ignore.\n\n**Approach:** The author deploys a neo-materialist \"follow-the-thing\" methodology, tracing an exemplary, multi-continental nuclear fuel cycle: natural uranium mined at Olympic Dam in South Australia, converted in Port Hope (Canada), enriched in Eunice, New Mexico (USA), fabricated into assemblies in Spain and Sweden, and ultimately loaded into Swiss nuclear reactors. Meyer triangulates this journey by coding 130 industry and regulatory documents alongside 19 in-depth semi-structured interviews with freight forwarders, utility procurement executives, customs officials, and nuclear safety regulators across North America and Europe, mapping the exact junctures where operational coordination congeals into political leverage.\n\n**Results:** The study delineates five critical friction nodes that crystallize into \"stitchpoints\"—sites where the capacity to enable movement produces asymmetric dependence. First, commercial container alliances (controlling 80% of global capacity) and regional ports frequently issue \"denials of shipment\" for Class 7 radioactive cargo, forcing circuitous detours, such as a 5,000 km trans-Canadian road haul. Second, conversion plants function as powerful geopolitical bookkeepers; through accounting swaps of \"paper uranium,\" utilities untangle overlapping national non-proliferation obligations without physically moving ore. Third, enriched gas depends on specialized \"30B\" shipping cylinders produced by only two manufacturers worldwide (in China and the US), introducing severe techno-political vulnerabilities. Meyer demonstrates that energy power increasingly belongs to institutional stitchers who master intermediation, metrological arbitrage, and logistical synchronization across fragmented global architectures."
+    },
+    "keyArticle": {
+      "title": "Unstable assemblages of uranium: locating power in nuclear fuel supply chains",
+      "authors": [
+        "Teva Meyer"
+      ],
+      "doi": "10.1016/j.polgeo.2026.103704",
+      "pages": "103704"
+    },
+    "images": [
+      {
+        "url": "data/images/political-geography/political-geography-2026-12-04-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.polgeo.2026.103704",
+      "doi": "https://doi.org/10.1016/j.polgeo.2026.103704"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-22T23:47:38.060998+00:00",
+    "source": "openalex"
+  }
+}

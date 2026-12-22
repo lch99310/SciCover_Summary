@@ -1,0 +1,51 @@
+{
+  "id": "american-sociological-review-2026-10-24",
+  "journal": "American Sociological Review",
+  "volume": "91",
+  "issue": "6",
+  "date": "2026-10-24",
+  "coverImage": {
+    "url": "data/images/american-sociological-review/american-sociological-review-2026-10-24-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "誰能代表「多數人」？當我們揣摩大眾想法時，腦海中浮現的究竟是誰",
+      "en": "Who Are “Most People”? Unmasking the Default Citizen in the American Mind"
+    },
+    "summary": {
+      "zh": "【總結】在現代社會中，人們的信念與行動往往不只取決於個人偏好，更取決於我們如何揣摩「大多數人」的看法——社會學家喬治·賀伯特·米德（George Herbert Mead）將這種社會投射稱為「概括化他人」（generalized other）。長久以來，基於葛蘭西的文化霸權理論與美國社會權力結構，學者普遍預期佔據政經主導地位的「白人男性」會被默認為大眾常模。然而這項發表於《美國社會學評論》（ASR）的突破性全美代表性實驗顛覆了該直覺：白人男性並非大眾思想的代表，反而被視為偏離主流的極端保守群體；真正被全民視為「多數人」代言者的，竟是長期在權力核心邊緣的「白人女性」。這項研究揭示了文化常態與政經權力之間的深刻脫節，重塑了我們對社會規範、群體刻板印象與政治動員機制的認知。\n\n【研究問題】社會心理學早已證實，第三階信念（即「我認為多數人相信什麼」）具有強大的行為規範力——選民是否投票給某位候選人、企業是否聘用弱勢族群，往往取決於他們預期「社會大眾」是否接受。然而，過去研究始終存在一個關鍵盲點：當人們在腦海中召喚這個抽象的「多數人」時，究竟將其等同於哪一個具體的社會群體？如果文化霸權成立，處於財富與政治頂峰的白人男性應當是大眾思維的默認原型。釐清這個問題至關重要，因為它關係到社會變革的可能性：若弱勢族群始終認為大眾想法由權力精英壟斷，維持現狀的慣性將難以打破；反之，若大眾原型與權力核心分道揚鑣，社會變革便擁有意想不到的協同空間。\n\n【研究方法】研究團隊透過芝加哥大學 NORC 的 AmeriSpeak 全美代表性樣本庫（N = 2,069，並刻意加抽非裔樣本），設計了一項嚴謹的隨機問卷實驗。研究者改編了美國綜合社會調查（GSS）歷年來最核心的 64 道態度題，涵蓋種族、性別平等、墮胎權、政府福利、環境保護及公民自由等爭議領域。受訪者被隨機分派至五個實驗情境之一，分別站在「多數人」、「多數白人男性」、「多數白人女性」、「多數非裔男性」或「多數非裔女性」的角度回答所有題目。研究團隊接著利用隨機效應統合分析（meta-analysis）計算各群體投射與「多數人」之間的絕對差距與政治偏向度，並結合質性開放式問答編碼，細緻剖析受訪者在建構「大眾原型」時的心智模型。\n\n【結果】數據分析帶來了極具張力的發現：白人男性與「多數人」之間存在高達 10.9 個百分點的總體偏差，且在政治光譜上顯著偏向保守達 9.6 個百分點，在 64 個議題中有 40 項被視為顯著比大眾更保守。相反地，白人女性的預測信念與「多數人」的平均差距僅有 4.4 個百分點，在政治光譜上的差距更是幾近於零（僅差 0.03 個百分點），在 50 個議題上與「多數人」統計上完全無法區分。質性分析顯示，這並非因為白人女性被賦予了強大的社會影響力，而是因為她們被普遍感知為溫和、折衷且不走極端。此外，研究也發現顯著的自我中心效應：各族群受訪者傾向將自身所屬群體置於「多數人」的中心，但白人女性始終是跨越所有群體的第二順位共識代理人。這表明文化常規並不等於權力掌控，為理解當前極化政治中的民意共識提供了全新的觀察視角。",
+      "en": "**Summary:** When individuals navigate civic and social life, their choices are guided not merely by private convictions, but by what they imagine “most people” believe—a psychological lodestar George Herbert Mead termed the “generalized other.” Relying on theories of cultural hegemony, scholars have long presumed that in a society stratified by race and gender, the perspectives of dominant groups—specifically White men—serve as the default proxy for the American public. However, a landmark survey experiment published in the *American Sociological Review* upends this conventional wisdom. Rather than embodying the societal standard, White men are perceived as an ideological outlier on the conservative fringe. Instead, the collective imagination crowns White women as the quintessential stand-ins for “most people,” a perceptual alignment born not of their systemic power, but of their perceived moderation.\n\n**Problem:** While decades of scholarship demonstrate that “third-order beliefs” (what an individual thinks the public thinks) regulate everything from hiring practices to candidate electability, sociology has suffered from an empirical blind spot: whose minds are we actually simulating when we invoke the generalized other? Gramscian theories suggest that hegemony renders the worldview of the powerful synonymous with common sense. Testing this is vital for understanding political inertia and democratic change. If Americans instinctively equate public consensus with the interests of ruling demographic elites, progressive reform stalls under the presumption that society is inherently hostile to change. Conversely, if the benchmark of public consensus diverges from political elites, the ideological baseline of collective coordination is far more malleable than previously assumed.\n\n**Approach:** The authors executed a nationally representative between-subjects survey experiment (N = 2,069 U.S. adults, featuring an oversample of Black respondents) via NORC's AmeriSpeak panel. The study adapted 64 long-standing benchmark questions from the General Social Survey (GSS), spanning civil liberties, racial and gender inequality, environmental policy, abortion, and social welfare spending. Respondents were randomly assigned to answer these items not from their personal viewpoint, but from the perspective of one of five designated groups: “most people,” “most White men,” “most White women,” “most Black men,” or “most Black women.” Utilizing random-effects meta-analyses across all 64 items alongside political ideology coding, the researchers quantified the attitudinal distances between specific demographics and the abstract public, complemented by qualitative coding of open-ended narratives describing who respondents visualized during the task.\n\n**Results:** The empirical findings directly refute the cultural hegemony hypothesis. Aggregated across all 64 items, White men's imagined beliefs deviate from “most people” by 10.9 percentage points, skewed heavily toward the right by 9.6 percentage points and rating significantly more conservative than the public on 40 of 64 issues. By contrast, White women emerge as nearly indistinguishable from the generalized other: their views deviate by just 4.4 percentage points overall, and their political discrepancy from “most people” is a virtually nonexistent 0.03 percentage points (statistically indistinguishable across 50 separate items). Qualitative evidence reveals that White women achieve this default status not because they are viewed as authoritative power-brokers, but because they are perceived as moderate and unpolarized. Furthermore, while respondents across ethnoracial groups exhibit an egocentric baseline—projecting their own ingroups onto the public—White women consistently serve as the universal second-place proxy, demonstrating a profound decoupling between cultural centrality and structural power."
+    },
+    "keyArticle": {
+      "title": "What Do “Most People” Believe? Race, Gender, and the Generalized Other",
+      "authors": [
+        "Natasha Yurk Quadlin",
+        "Trenton D. Mize",
+        "Long Doan",
+        "Bianca N. Manago"
+      ],
+      "doi": "10.1177/00031224261495117",
+      "pages": "999-1036"
+    },
+    "images": [
+      {
+        "url": "data/images/american-sociological-review/american-sociological-review-2026-10-24-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1177/00031224261495117",
+      "doi": "https://doi.org/10.1177/00031224261495117",
+      "preprint": "https://osf.io/rn37s"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-22T23:50:22.766812+00:00",
+    "source": "openalex"
+  }
+}

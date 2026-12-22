@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-19T22:09:47.606239+00:00",
+  "lastUpdated": "2026-12-22T23:52:13.903140+00:00",
   "articles": [
+    {
+      "id": "science-2026-12-17-02",
+      "journal": "Science",
+      "date": "2026-12-17",
+      "path": "articles/2026/12/science-2026-12-17-02.json",
+      "title_zh": "「群居」反而讓突變踩了煞車？演化生物學家在群居蜘蛛身上顛覆經典假說",
+      "title_en": "When Spiders Go Social, Their Molecular Clocks Slow Down",
+      "cover_url": "data/images/science/science-2026-12-17-02-cover.jpg"
+    },
     {
       "id": "science-2026-12-17",
       "journal": "Science",
@@ -9,6 +18,15 @@
       "title_zh": "免疫系統的「化學升級」：嗜中性球如何用鹵素改造防禦素，打造抗毒新武器？",
       "title_en": "Chemical Alchemy in the Immune System: How Halogenation Supercharges Defensins",
       "cover_url": "data/images/science/science-2026-12-17-cover.jpg"
+    },
+    {
+      "id": "nature-2026-12-16-02",
+      "journal": "Nature",
+      "date": "2026-12-16",
+      "path": "articles/2026/12/nature-2026-12-16-02.json",
+      "title_zh": "突破光互連算力瓶頸：首個可量產的 448 Gbps 矽光鍺探測器問世",
+      "title_en": "Shattering the Photonic Speed Limit: The First Mass-Manufacturable 448-Gbps Germanium Detector",
+      "cover_url": "data/images/nature/nature-2026-12-16-02-cover.jpg"
     },
     {
       "id": "nature-2026-12-16",
@@ -38,6 +56,15 @@
       "cover_url": "data/images/political-geography/political-geography-2026-12-15-cover.jpg"
     },
     {
+      "id": "journal-of-development-economics-2026-12-13",
+      "journal": "Journal of Development Economics",
+      "date": "2026-12-13",
+      "path": "articles/2026/12/journal-of-development-economics-2026-12-13.json",
+      "title_zh": "被困在農田裡的未來：氣候變遷如何逆轉非洲的「結構轉型」？",
+      "title_en": "Trapped on the Farm: How Global Warming Reverses Africa's Structural Transformation",
+      "cover_url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-12-13-cover.jpg"
+    },
+    {
       "id": "science-2026-12-10",
       "journal": "Science",
       "date": "2026-12-10",
@@ -54,6 +81,15 @@
       "title_zh": "「後天」寒冬不會降臨：大西洋洋流崩潰，能擋得住歐洲的暖化狂潮嗎？",
       "title_en": "No New Ice Age: Why a Slowing Atlantic Conveyor Won’t Freeze Europe",
       "cover_url": "data/images/nature/nature-2026-12-09-cover.jpg"
+    },
+    {
+      "id": "political-geography-2026-12-04",
+      "journal": "Political Geography",
+      "date": "2026-12-04",
+      "path": "articles/2026/12/political-geography-2026-12-04.json",
+      "title_zh": "「縫合」核裂變之路：從一粒鈾礦到核燃料，地緣政治的權力究竟藏在哪裡？",
+      "title_en": "Stitching the Nuclear Chain: How Mundane Logistics, Not Chokepoints, Govern Global Uranium",
+      "cover_url": "data/images/political-geography/political-geography-2026-12-04-cover.jpg"
     },
     {
       "id": "science-2026-12-03-02",
@@ -380,6 +416,15 @@
       "cover_url": "data/images/cell/cell-2026-11-01-09-cover.jpg"
     },
     {
+      "id": "cell-2026-11-01-10",
+      "journal": "Cell",
+      "date": "2026-11-01",
+      "path": "articles/2026/11/cell-2026-11-01-10.json",
+      "title_zh": "解鎖深腦黑盒子的調控密碼：人類基底核首幅單細胞表觀遺傳與空間多組學全景圖",
+      "title_en": "Cracking the Deep Brain's Epigenetic Code: A Single-Cell Multi-Omic Blueprint of the Human Basal Ganglia",
+      "cover_url": "data/images/cell/cell-2026-11-01-10-cover.jpg"
+    },
+    {
       "id": "cell-2026-11-01",
       "journal": "Cell",
       "date": "2026-11-01",
@@ -450,6 +495,15 @@
       "title_zh": "戰場之外的日常微暴力：平民衝突如何淬鍊出強硬的政治激進立場？",
       "title_en": "Beyond the Battlefield: How Everyday Civilian Clashes Harden Political Militancy",
       "cover_url": "data/images/international-organization/international-organization-2026-10-26-cover.jpg"
+    },
+    {
+      "id": "american-sociological-review-2026-10-24",
+      "journal": "American Sociological Review",
+      "date": "2026-10-24",
+      "path": "articles/2026/10/american-sociological-review-2026-10-24.json",
+      "title_zh": "誰能代表「多數人」？當我們揣摩大眾想法時，腦海中浮現的究竟是誰",
+      "title_en": "Who Are “Most People”? Unmasking the Default Citizen in the American Mind",
+      "cover_url": "data/images/american-sociological-review/american-sociological-review-2026-10-24-cover.jpg"
     },
     {
       "id": "science-2026-10-22-02",

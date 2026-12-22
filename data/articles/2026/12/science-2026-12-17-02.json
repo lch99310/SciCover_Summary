@@ -1,0 +1,59 @@
+{
+  "id": "science-2026-12-17-02",
+  "journal": "Science",
+  "volume": "394",
+  "issue": "6830",
+  "date": "2026-12-17",
+  "coverImage": {
+    "url": "data/images/science/science-2026-12-17-02-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "「群居」反而讓突變踩了煞車？演化生物學家在群居蜘蛛身上顛覆經典假說",
+      "en": "When Spiders Go Social, Their Molecular Clocks Slow Down"
+    },
+    "summary": {
+      "zh": "【總結】在演化生物學的傳統認知中，個體走向群居並高度近親繁殖時，有效族群量會急劇縮小，導致基因漂變加劇，修復突變的天擇壓力減弱，突變率理應飆升。然而，一項針對「絲粉蛛屬」（Stegodyphus）的突破性全基因組研究顛覆了這項常規。研究團隊發現，在過去百萬年間獨立演化出群居習性的三支蜘蛛譜系中，生殖細胞的突變率不僅沒有升高，反而整整暴跌了約 50%（降低 1.8 倍）。這項發現不僅有力挑戰了群體遺傳學著名的「漂變障礙假說」，更揭示了生活史策略轉變——例如發育減速與生殖細胞分裂次數減少——如何直接重塑生命深層的突變節奏。\n\n【研究問題】長久以來，演化生物學由麥可·林奇（Michael Lynch）提出的「漂變障礙假說」（Drift-barrier hypothesis）主導：當物種有效族群規模（Ne）龐大時，天擇能有效汰除微弱有害的突變，維持精密的 DNA 修復系統；反之，在小族群中，遺傳漂變佔上風，突變率應會升高。絲粉蛛屬提供了檢驗此假說的天然實驗室：部分物種從孤僻、遠交的「亞群居」狀態，先後三次獨立演化成高度近交、雌性偏向、合作育幼的「永久群居」狀態。群居蜘蛛的有效族群量大幅崩塌，甚至累積了大量有害突變，被視為演化死胡同。究竟群居轉型會讓牠們的突變率因天擇失靈而激增，抑或是誘發了意想不到的分子剎車機制？這成為長久未解的演化謎題。\n\n【研究方法】研究團隊採取了大規模的跨物種「親代—子代三人組」（parent-offspring trios）全基因組定序策略。他們針對 7 種絲粉蛛（包含 3 對獨立演化的「群居—亞群居」姐妹種及 1 個外群）的 34 個家族、共 202 組三人組進行高深度定序（平均深度達 27×），最終篩選出 165 組高質量三人組。團隊利用嚴苛的生物資訊學管線與人工檢驗，精準識別子代體內新發生的自發突變（de novo mutations, DNMs），共捕獲 712 個體染色體與 41 個 X 染色體新生突變；同時結合親本基因分型資訊追溯突變的親代來源（父本或母本偏向），並比對系統發育樹上的同義替換率（dS），以驗證突變率降低是否在百萬年演化時間尺度上留下痕跡。\n\n【結果】定序結果顯示，群居蜘蛛的生殖細胞突變率呈現極具一致性的顯著下降，平均突變率僅為亞群居姐妹種的 55%（約下降 1.8 倍），最低者如薩氏絲粉蛛（S. sarasinorum）僅有 1.34×10⁻⁹/位點/代，遠低於亞群居近親的 3.81×10⁻⁹。系統發生模型證實，群居分化枝的同義替換分支長度（dS）同步縮短，證明突變率驟降在演化歷史中長期維持。有趣的是，手足間共有的早期發育突變僅出現在亞群居物種（比例達 1% 至 15%），群居物種中完全為零。研究者推論，群居蜘蛛為了適應集體生活，演化出體型變小、卵產量減少但體積增大等生活史特徵，使生殖細胞分裂次數大幅縮減、發育時間延展，從而減少了 DNA 複製出錯的機會。這項研究證明：生活史的根本重組足以壓倒遺傳漂變的效應，為理解基因組演化提供了全新視角。",
+      "en": "**Summary:** In an elegant challenge to long-standing evolutionary dogma, a whole-genome sequencing study of the spider genus *Stegodyphus* reveals that transitions to permanent sociality are systematically paired with an approximately 50% drop in germline mutation rates. Contrary to textbook predictions that genetic drift in small, inbreeding populations should degrade replication fidelity and drive mutation rates upward, all three independently evolved social spider lineages experienced a dramatic molecular slowdown. The findings suggest that radical reorganizations of an organism's life history—such as extended development and fewer germline cell divisions—can fundamentally reshape the tempo of molecular evolution and override the constraints of population genetics.\n\n**Problem:** A foundational paradigm in population genetics is Michael Lynch’s drift-barrier hypothesis, which posits that the power of natural selection to refine DNA repair systems is strictly bounded by effective population size ($N_e$). In large populations, selection efficiently purges error-prone replication machinery, yielding lower mutation rates; in small populations where genetic drift dominates, mutation rates are predicted to climb. Social spiders represent an evolutionary crucible for this theory: across the genus *Stegodyphus*, solitary, outbreeding ancestors independently gave rise to communal, highly inbred social species at least three times. These social lineages suffer catastrophic reductions in $N_e$, extreme female-biased sex ratios, and massive genomic decay, historically branding them as evolutionary dead-ends. Whether their germline mutation rates soared due to relaxed selection or dropped via uncharacterized mechanisms remained a crucial evolutionary unknown.\n\n**Approach:** The researchers implemented a rigorous phylogenetic pedigree design, conducting deep whole-genome sequencing across seven *Stegodyphus* species—comprising three convergent social-subsocial sister pairs and one subsocial outgroup. By sequencing 202 parent-offspring trios from 34 distinct families to an average coverage of 27×, they identified de novo mutations (DNMs) transmitted across generations. Stringent quality filtering yielded 165 high-confidence trios, uncovering 712 autosomal and 41 X-linked DNMs. Read-based phasing was employed to dissect parental mutational origins (paternal versus maternal bias), while comparative phylogenetic modeling evaluated whether current pedigree mutation rates could explain the shortened synonymous branch lengths ($d_S$) historically observed in social spider genomes.\n\n**Results:** The data revealed an unambiguous 1.8-fold reduction in germline mutation rates across all social spider lineages compared to their subsocial counterparts (dropping to as low as $1.34 \\times 10^{-9}$ per site per generation in *S. sarasinorum*, compared to $3.81 \\times 10^{-9}$ in subsocial *S. bicolor*). Furthermore, synonymous substitution rates ($d_S$) along terminal branches mirrored this slowdown, proving the reduction has persisted across evolutionary epochs. Shared DNMs among siblings—signatures of early germline mutations—accounted for 1% to 15% of mutations in subsocial species but were completely absent in social species. The authors argue that this decline is not an adaptive enhancement of DNA repair enzymes, but rather a direct mechanistic byproduct of social life history: social spiders produce fewer, larger eggs, undergo fewer germline cell divisions, and experience prolonged development, physically curbing the opportunities for replication errors."
+    },
+    "keyArticle": {
+      "title": "Repeated evolution of sociality is associated with reduced mutation rates in spiders",
+      "authors": [
+        "Jilong Ma",
+        "Anne Aagaard",
+        "Jesper Bechsgaard",
+        "Anja Ebert",
+        "Peter Soerud Porsborg",
+        "Iva Kovačić",
+        "Sarah S. T. Mak",
+        "Joseph Nesme",
+        "Marcus Thomas P. Gilbert",
+        "Peter Refsing Andersen",
+        "Palle Villesen",
+        "Trine Bilde",
+        "Mikkel Heide Schierup"
+      ],
+      "doi": "10.1126/science.aeb4028",
+      "pages": "eaeb4028"
+    },
+    "images": [
+      {
+        "url": "data/images/science/science-2026-12-17-02-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1126/science.aeb4028",
+      "doi": "https://doi.org/10.1126/science.aeb4028"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-22T23:40:58.992503+00:00",
+    "source": "openalex"
+  }
+}

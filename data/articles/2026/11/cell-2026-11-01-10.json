@@ -1,0 +1,106 @@
+{
+  "id": "cell-2026-11-01-10",
+  "journal": "Cell",
+  "volume": "189",
+  "issue": "23",
+  "date": "2026-11-01",
+  "coverImage": {
+    "url": "data/images/cell/cell-2026-11-01-10-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "解鎖深腦黑盒子的調控密碼：人類基底核首幅單細胞表觀遺傳與空間多組學全景圖",
+      "en": "Cracking the Deep Brain's Epigenetic Code: A Single-Cell Multi-Omic Blueprint of the Human Basal Ganglia"
+    },
+    "summary": {
+      "zh": "【總結】基底核深居大腦內部，是精準掌控人體動作、習慣養成、情緒激勵與成癮行為的「中樞控制台」；其功能紊亂是帕金森氏症、亨丁頓舞蹈症與思覺失調症等神經精神疾病的核心根源。然而，過去受限於技術瓶頸，科學界難以在單細胞層級釐清這套複雜神經網絡的基因調控開關。本研究由頂尖國際團隊合作，透過創新的單細胞多組學技術，同步測繪了來自正常人腦八大基底核區域、逾 60 萬個細胞核的轉錄組與三種關鍵組織蛋白修飾。這項里程碑研究不僅繪製出首幅高解析度的人類基底核表觀遺傳圖譜，揭示出由同源異形盒（Homeobox）轉錄因子構成的細胞身份編碼，更結合空間轉錄組與深度學習模型 EpiBRAIN，打通了從非編碼區致病基因突變到細胞功能異常的黑盒子。\n\n【研究問題】長久以來，神經科學界對基底核的認知存在巨大的「解析度斷層」。過往研究雖透過單細胞 RNA 定序或染色質開放性分析（snATAC-seq）描繪出部分細胞輪廓，但僅憑「染色質是否開放」無法精確區分該區域是處於驅動轉錄的「活躍增強子」狀態，還是處於被多梳蛋白複合體壓制的「沉默子」狀態。此外，基底核的神經元在解剖結構上呈現連續性的空間梯度，傳統組織切片無法反映微環境差異。最關鍵的是，全基因組關聯分析（GWAS）發現絕大多數與思覺失調症、成癮等神經疾病相關的風險變異，都落在難以解讀的非編碼 DNA 區域；在缺乏細胞特異性組織蛋白標記與染色質立體構象的情況下，科學家根本無法斷定這些致病突變究竟在何種細胞、透過關閉或開啟哪一個目標基因引發病變。\n\n【研究方法】研究團隊自 7 位神經典型成年捐贈者的 8 個基底核亞區取得樣本，採用了尖端的微滴式單細胞配對標記技術（Droplet Paired-Tag），在同一個細胞核內實現了轉錄組與三種表觀修飾的同步檢測：標記活性啟動子與增強子的 H3K27ac、代表兼性異染色質抑制的 H3K27me3，以及維持組成型異染色質沉默的 H3K9me3。團隊共分析了 608,879 個細胞核，並整合了 765,076 個細胞的原位空間轉錄組數據（MERFISH），在立體解剖空間中定位細胞亞型。接著，研究者運用 ChromHMM 演算法、活動-副產物接觸（ABC）模型與單細胞染色質三維結構資料，構建出覆蓋遠距調控元件的基因調控網絡。最後，團隊開發出名為 EpiBRAIN 的序列功能預測深度學習架構，直接從 DNA 序列預測細胞特異性染色質狀態與疾病突變的影響。\n\n【結果】研究成功定義出基底核中的 36 個亞類與 61 個細胞群，並標註出佔全基因組 61.3% 的表觀遺傳特徵，其中包括 532,547 個活性候選順式調控元件（cCREs）與近 18 萬個抑制性調控環路。分析發現，Homeobox 轉錄因子的模組化表現構成了決定神經元身份的獨特密碼，且表觀修飾在背腹軸與前後軸上表現出鮮明的空間連續漸變。在演化層面，人類與小鼠紋狀體神經元雖具有保守的基因表達，但調控元件已發生顯著分化。更重要的是，研究成功將思覺失調症等多種疾病的非編碼風險變異定位到特定的紋狀體投射神經元增強子中；深度學習模型 EpiBRAIN 亦精準預測出帕金森氏症風險位點 rs6581593 如何透過破壞微膠質細胞中的 ZEB2 結合基序調控 *LRRK2* 表現。這座多模態全景圖譜為神經發育、大腦演化及精準醫療提供了不可或缺的導航指南。",
+      "en": "**Summary:** The basal ganglia (BG) serve as the central processing unit of the human brain, orchestrating voluntary movement, habit formation, emotional regulation, and reward evaluation. Impairments within these subcortical circuits underlie severe neurological and psychiatric conditions, including Parkinson’s disease, Huntington’s disease, and schizophrenia. In a major technological leap, researchers have generated the first comprehensive single-cell multi-omic atlas of the human basal ganglia across eight distinct anatomical regions. By simultaneously profiling the transcriptome and three defining histone modifications within the same single nuclei, the team mapped over half a million active and repressive genomic elements. This multimodal framework decodes the combinatorial transcription factor networks dictating neuronal fate, unveils anatomical epigenetic gradients, and presents EpiBRAIN—a sequence-to-function deep-learning engine that predicts how noncoding risk variants disrupt brain function.\n\n**Problem:** Understanding the basal ganglia has long been hindered by a critical resolution bottleneck. While single-cell transcriptomics and chromatin accessibility profiling (snATAC-seq) have mapped cell diversity, chromatin accessibility alone is functionally ambiguous: it cannot distinguish whether an open regulatory site acts as an active transcriptional enhancer or as a Polycomb-repressed silencer. Furthermore, the basal ganglia feature continuous spatial transitions across complex anatomical axes that bulk tissue analyses entirely miss. Most importantly, more than 90% of disease-associated genetic risk variants identified through genome-wide association studies (GWAS) reside within noncoding regulatory sequences. Without a high-resolution, cell-type-resolved map of human histone modifications and 3D chromatin loops, pinning down the precise causal variants, their disrupted regulatory mechanisms, and their affected target genes in human brain cells has remained extraordinarily challenging.\n\n**Approach:** The investigators analyzed postmortem tissue from eight basal ganglia regions across seven neurotypical human donors. They utilized Droplet Paired-Tag, a cutting-edge platform capable of simultaneously capturing the transcriptome alongside one of three crucial histone modifications (H3K27ac for active enhancers/promoters, H3K27me3 for facultative heterochromatin, and H3K9me3 for constitutive silencing) from individual nuclei. Profiling 608,879 quality-controlled nuclei in parallel with matched MERFISH spatial transcriptomics across 765,076 cells, they projected epigenetic states directly onto anatomical coordinates. By integrating ChromHMM, Activity-by-Contact (ABC) modeling, and single-nucleus 3D genome conformation data (snm3C-seq), they linked distal regulatory switches to specific target genes. Finally, they built EpiBRAIN, a deep-learning sequence-to-function neural network trained to predict cell-type-specific epigenetic profiles and simulate variant-induced regulatory disruptions directly from DNA sequence.\n\n**Results:** The resulting atlas systematically resolved 36 subclasses and 61 cell groups, annotating 61.3% of the human genome and cataloging 532,547 active candidate cis-regulatory elements (cCREs) alongside 179,396 silencer-promoter loops. The team discovered that distinct combinations of Homeobox transcription factors serve as universal molecular identity codes for basal ganglia neuronal subtypes, exhibiting continuous epigenetic gradients along dorsoventral and anteroposterior axes. Comparative analysis with mice revealed that while neuronal gene expression profiles remain largely conserved across species, noncoding regulatory elements have undergone profound human-specific divergence. Crucially, the atlas linked noncoding psychiatric GWAS variants directly to specific spiny projection neuron enhancers. Furthermore, the EpiBRAIN deep-learning model outperformed existing models in prioritizing causal variants, successfully uncovering how the Parkinson’s risk variant rs6581593 disrupts a ZEB2 motif in microglia to deregulate *LRRK2*. This comprehensive atlas establishes a vital regulatory foundation for human neurobiology and neuropsychiatric genetics."
+    },
+    "keyArticle": {
+      "title": "Single-cell analysis of chromatin state and transcriptome in the human basal ganglia",
+      "authors": [
+        "Lei Chang",
+        "Kai Li",
+        "Yang Xie",
+        "Guojie Zhong",
+        "Jonathan A. Rink",
+        "Cindy Tatiana Báez-Becerra",
+        "Anita Lie",
+        "Hannah S. Indralingam",
+        "Timothy H. Loe",
+        "Keyi Dong",
+        "Xiaomeng Gao",
+        "Zhaoning Wang",
+        "Songpeng Zu",
+        "Joseph Colin Kern",
+        "Zoey Zhao",
+        "Eric Boone",
+        "Jesus Flores",
+        "Alexander Monell",
+        "Jacqueline Olness",
+        "Cesar Barragan",
+        "Emma Osgood",
+        "William S. Owens",
+        "Natalie M. Schenker-Ahmed",
+        "Wenjin Zhang",
+        "Di Liu",
+        "Ariana S. Barcoma",
+        "Jackson K. Willier",
+        "Kyle W. Knutson",
+        "Kaitlyn G. Russo",
+        "Jiayi Liu",
+        "Silvia Cho",
+        "Jessica Arzavala",
+        "Carissa K. Young",
+        "Guha V. Sundaram",
+        "Austin C. Manning",
+        "Yareli Sanchez",
+        "Aleksandra Bikkina",
+        "Jillian V. Berry",
+        "Carolyn O’Connor",
+        "Michelle Liem",
+        "Mikayla V. Marrin",
+        "Cynthia Rose",
+        "Shane N. Alt",
+        "Chenxu Zhu",
+        "Nathan R. Zemke",
+        "Wubin Ding",
+        "Amit Klein",
+        "Yuanyuan Fu",
+        "Nelson Johansen",
+        "Trygve E. Bakken",
+        "Rebecca D. Hodge",
+        "Christopher Dirk Keene",
+        "Ed S. Lein",
+        "Daofeng Li",
+        "Quan Zhu",
+        "Ting Wang",
+        "Xiangmin Xu",
+        "Joseph R. Ecker",
+        "M. Margarita Behrens",
+        "Bing Ren"
+      ],
+      "doi": "10.1016/j.cell.2026.09.008",
+      "pages": "7406-7427.e13"
+    },
+    "images": [
+      {
+        "url": "data/images/cell/cell-2026-11-01-10-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.cell.2026.09.008",
+      "doi": "https://doi.org/10.1016/j.cell.2026.09.008"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-22T23:44:09.889187+00:00",
+    "source": "openalex"
+  }
+}

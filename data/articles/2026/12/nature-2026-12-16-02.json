@@ -1,0 +1,84 @@
+{
+  "id": "nature-2026-12-16-02",
+  "journal": "Nature",
+  "volume": "660",
+  "issue": "8145",
+  "date": "2026-12-16",
+  "coverImage": {
+    "url": "data/images/nature/nature-2026-12-16-02-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "突破光互連算力瓶頸：首個可量產的 448 Gbps 矽光鍺探測器問世",
+      "en": "Shattering the Photonic Speed Limit: The First Mass-Manufacturable 448-Gbps Germanium Detector"
+    },
+    "summary": {
+      "zh": "【總結】隨著生成式人工智慧與超級運算的爆炸性增長，晶片間的光學互連已成為決定整體算力吞吐量的核心瓶頸。近日，格羅方德（GlobalFoundries）攜手多所頂尖研究機構，在《自然》（Nature）發表了一項顛覆性的矽光子（Silicon Photonics）突破：團隊成功在標準 300 毫米晶圓製造平台上，研發出單波長傳輸速率超過 448 Gbps（PAM4 調變）、最高可達 520 Gbps（PAM6）的單晶片矽基鍺（Ge-on-Si）光電探測器。這款元件不僅打破了「實驗室英雄元件無法量產」的魔咒，更創下了頻寬—響應度乘積超過 217 GHz·A/W 的世界紀錄，為下一代太位元級（Terabit-class）光收發模組、共封裝光學（CPO）及近封裝光學（NPO）奠定了商業化基石。\n\n【研究問題】在 AI 算力中心，資料傳輸速率正從每通道 100G、200G 急遽邁向 400G 甚至更高；考慮到前向糾錯碼（FEC）的開銷，實際單通道傳輸速率必須達到約 448 Gbps。然而，光接收端的「光電轉換」速度一直是難以跨越的物理障礙。過去學界雖曾以磷化銦等三五族化合物、電漿子元件或極端縮小鍺尺寸的方式衝高頻寬，但這類方案往往伴隨嚴苛的工藝限制、高暗電流、低響應度，或需要昂貴且良率極低的異質整合。產業界長期面臨殘酷的權衡：追求極致傳輸速率的探測器，幾乎無法相容於成熟的 300 毫米 CMOS 代工產線，導致高速與量產能力難以兼得。\n\n【研究方法】研究團隊採取了「元件—平台協同優化」策略，在完全相容於 CMOS 晶圓製程的前提下，重新平衡了載子渡越時間、電阻、電容與光吸收特性。他們設計了一種嵌入於矽波導內的「橫向 PIN 結」鍺探測器，將純鍺磊晶生長於極為緊湊的微小凹槽中（長 10 微米、寬 350 奈米）。這一微縮幾何將元件運行推進至「渡越時間主導」而非「RC延遲主導」的極速區間（RC 截止頻率高達約 582 GHz）。同時，製程優化成功將晶格失配引起的缺陷牢牢封鎖在鍺/矽異質界面底層，使主動吸收區保持極低的電活性缺陷密度；電極更巧妙配置於遠離光場的位置，在不增加光損耗的情況下大幅降低串聯電阻與結電容。\n\n【結果】在未依賴跨阻放大器（TIA）、突崩倍增（Avalanche）或電感峰值輔助的情況下，該探測器展現出無與倫比的原生性能：實測 3-dB 光電頻寬最高達 215 GHz，在 1310 nm 波段的響應度中位數超過 1.01 A/W（接近 100% 理想量子效率），暗電流在 -1V 偏壓下僅約 16 nA。在大訊號測試中，元件在約 2 mA 高光電流下穩定輸出清晰的 448 Gbps PAM4 與 520 Gbps PAM6 眼圖。更重要的是，該技術在全片 300 毫米晶圓上展現了極高的良率與均勻性，並與全矽馬赫-曾德爾調變器、氮化矽波分複用器及可拆卸微光學 I/O 完美單晶整合，徹底打通了通往 1.6T 至 6.4T 超大規模光互連晶片的量產之路。",
+      "en": "**Summary:** As the generative artificial intelligence boom pushes supercomputing clusters to their physical limits, the flow of data between processors has become the ultimate bottleneck. Writing in *Nature*, a collaborative team led by GlobalFoundries demonstrates a landmark breakthrough in integrated optics: a foundry-compatible, monolithically integrated germanium-on-silicon photodetector capable of operating at data rates exceeding 448 Gbps under PAM4 modulation and reaching up to 520 Gbps under PAM6. Manufactured on a standard 300-mm semiconductor wafer line, the device achieves a model-extracted 3-dB bandwidth of 215 GHz alongside near-unity quantum efficiency. By bridging the chasm between fragile academic records and commercial CMOS manufacturability, this work paves the immediate highway toward terabit-scale optical interconnects and co-packaged optics (CPO).\n\n**Problem:** Scaling per-lane data transfer from 100 and 200 Gbps to the elusive 400-Gbps frontier is essential to feed hungry neural network accelerators. When accounting for standard forward error correction (FEC) overhead, single-lane receivers must actually sustain roughly 448 Gbps. Historically, photodetectors attempting these blistering speeds ran into uncompromising trade-offs: exotic materials (like III–V semiconductors, lithium niobate, or plasmonics) require delicate heterogeneous integration that spoils standard silicon wafer yields, while aggressively miniaturized silicon-germanium diodes routinely sacrificed light absorption (responsivity), suffered high leakage noise (dark current), or required complex amplifier peaking circuits. An ultra-fast, robust optical receiver built natively on a high-yield CMOS silicon photonics line remained an unreachable holy grail.\n\n**Approach:** The authors broke this impasse through an elegant strategy of device-platform co-optimization. Rather than blindly shrinking physical dimensions to improve small-signal speed, they sculpted a laterally configured germanium PIN photodiode embedded in a crystalline silicon waveguide with precise dimensions (10 µm long and 350 nm wide). This geometry was strategically tailored to operate within a carrier transit-time-limited regime rather than being choked by capacitance-resistance (RC) delays, pushing the theoretical RC cutoff frequency to ~582 GHz. Crucially, refined epitaxial growth localized lattice-mismatch crystal dislocations near the bottom heterojunction interface, leaving the core optical absorption channel virtually defect-free. Contacts were placed outside the optical mode to eliminate free-carrier absorption, and wafer-scale inline optical and RF test macros evaluated performance across entire 300-mm silicon-on-insulator substrates.\n\n**Results:** The resulting photodiode established staggering benchmarks without using any transimpedance amplifier (TIA), avalanche gain, or inductive peaking. It achieved a record bandwidth-responsivity product exceeding 217 GHz·A·W⁻¹, a 3-dB bandwidth of up to 215 GHz, a median responsivity of 1.01 A·W⁻¹ in the O-band, and a whisper-quiet median dark current of just 16 nA at −1 V. In large-signal experiments, it resolved crisp, wide-open eye diagrams at 448 Gbps (PAM4) and 520 Gbps (PAM6) under practical receiver photocurrents (~2 mA). Furthermore, the 300-mm monolithic platform integrated these receivers alongside >400-Gbps all-silicon Mach–Zehnder modulators, high-precision SiN wavelength-division multiplexing filters, and detachable low-loss optical I/O. This cohesive blueprint unlocks mass-producible 1.6-Tbps to 6.4-Tbps optical transceivers for next-generation AI infrastructure."
+    },
+    "keyArticle": {
+      "title": "Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors",
+      "authors": [
+        "Yusheng Bian",
+        "Sujith Chandran",
+        "Qidi Liu",
+        "Abdelsalam A. Aboketaf",
+        "Won Suk Lee",
+        "Teodor K. Stanev",
+        "Hanyi Ding",
+        "James Garofolo",
+        "Michelle M. Zhang",
+        "Brian Popielarski",
+        "Madhuchhanda Brahma",
+        "Shaun Benjamin",
+        "Crystal Hedges",
+        "Massimo Sorbara",
+        "Jason Kim",
+        "Zahidur Chowdhury",
+        "Koushik Ramachandran",
+        "Shantanu Pal",
+        "Takako Hirokawa",
+        "Judson Robert Holt",
+        "Michał Rakowski",
+        "Ming Gong",
+        "Kevin K. Dezfulian",
+        "Mrunal Shah",
+        "Helen Wong",
+        "Paul Diglio",
+        "Ben Cadieux",
+        "Daniel Smith",
+        "Javier Ayala",
+        "Aslı Şahin",
+        "Eric Snow",
+        "Ken Giewont",
+        "Bob Mulfinger",
+        "Ryan William Sporer",
+        "Lukas Chrostowski",
+        "Graham T. Reed",
+        "K. Bergman",
+        "John Bowers"
+      ],
+      "doi": "10.1038/s41586-026-11314-9",
+      "pages": "712-720"
+    },
+    "images": [
+      {
+        "url": "data/images/nature/nature-2026-12-16-02-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1038/s41586-026-11314-9",
+      "doi": "https://doi.org/10.1038/s41586-026-11314-9"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-22T23:42:13.146676+00:00",
+    "source": "openalex"
+  }
+}
