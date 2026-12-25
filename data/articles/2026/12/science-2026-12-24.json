@@ -1,0 +1,70 @@
+{
+  "id": "science-2026-12-24",
+  "journal": "Science",
+  "volume": "394",
+  "issue": "6831",
+  "date": "2026-12-24",
+  "coverImage": {
+    "url": "data/images/science/science-2026-12-24-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "讓蛋白質為半導體「接生」：華盛頓大學從頭設計蛋白質模板，精準操控無機晶體成核",
+      "en": "Architects of the Inorganic: De Novo Proteins Programmed to Grow Semiconductors and Metal Oxides"
+    },
+    "summary": {
+      "zh": "【總結】大自然能運用蛋白質孕育出貝殼、骨骼等令人驚嘆的有機—無機複合結構，但生命演化從未涉足半導體或功能性金屬氧化物的精準合成。由諾貝爾獎得主 David Baker 領銜的華盛頓大學團隊，在《Science》發表了一項重磅突破：研究人員首次透過計算「從頭設計」（de novo design）出全新結構的蛋白質模板，能精確操控氧化鋅（ZnO，重要寬能隙半導體）與赤鐵礦（α-Fe2O3，光催化材料）的晶體成核與生長。這些人工合成蛋白質不僅能特異性結合金屬氧化物，還能打破熱力學偏好、決定晶體相態，並在奈米蛋白質籠的內部空腔中「框定」奈米晶體的誕生。這項成果打破了生物大分子與固態無機材料之間的鴻溝，為新一代蛋白質—半導體雜合材料及奈米電子元件鋪平了道路。\n\n【研究問題】長期以來，材料科學家一直渴望模仿生物礦化作用（biomineralization）製造高精度的無機材料。然而，過去的方法大多依賴噬菌體展示技術篩選出的 8 至 12 個胺基酸超短胜肽；這類胜肽在溶液中缺乏剛性構象，僅能吸附並修飾既有材料表面，無法像真正的分子模板那樣在均相溶液中獨立驅動非均相成核（heterogeneous nucleation）。若想打造能精準排列金屬離子、大於 50 個胺基酸的立體蛋白質界面，其序列可能性如同天文數字，無法靠盲目隨機篩選解決。如何從零開始設計出擁有特定曲率、週期性幾何形狀與化學官能基的大型蛋白質界面，進而降低晶核形成的介面自由能，是合成生物學與奈米材料領域悬而未決的巨大挑戰。\n\n【研究方法】研究團隊立足於三種無機晶體結合假說——週期性電荷陣列、金屬離子配位（利用組胺酸與半胱胺酸）以及有序水合層吸附（模仿抗凍蛋白的蘇胺酸排列），並將這些功能界面安置在 36 種具有不同對稱性與曲率的全新設計蛋白質骨架上（包括螺旋重複蛋白 DHR、α-β 拓撲結構及 β-螺線管 DBS），共建構出約 7,000 種候選設計的文庫。接著，他們開發了一種利用奈米顆粒光散射特性的酵母表面展示流式細胞分選技術，快速淘選出具備氧化鋅與赤鐵礦高親和力的蛋白質。針對脫穎而出的優秀設計（如 Z0、Z3、Z4 以及 H7、H9），團隊利用 RFdiffusion 與 ProteinMPNN 進行骨架移植與高階寡聚物組裝，構建出環狀結構（C3、C6）乃至外徑 18 奈米的 24 亞基八面體奈米籠，並結合冷凍電子顯微鏡（Cryo-EM）、X 射線繞射與等溫滴定量熱法（ITC）深入探討其結晶機制。\n\n【結果】研究發現了兩種截然不同的無機模板機轉：其一如 Z0 與 Z3，透過組胺酸陣列以奈米級親和力（Kd 達 nM 級）直接螯合 Zn²⁺；其二如 Z4，完全不依賴金屬配位，而是藉由類似天然抗凍蛋白的重複蘇胺酸基團組織結構化水分子層，間接誘導晶核生長。在過飽和溶液中，傳統抗體胜肽毫無效果，而這些設計蛋白質能顯著加速氧化鋅成核，並呈現出特徵光致發光（PL）光譜。更驚人的是，在厭氧且具磁場、通常只會生成黑色磁鐵礦（Fe3O4）的反應條件下，赤鐵礦結合蛋白 H7 與 H9 能顛覆熱力學選擇，引導溶液專一性長出鮮紅色的赤鐵礦（α-Fe2O3）。最後，高解析度冷凍電鏡（達 2.5–3.8 Å）直接捕捉到了八面體奈米籠 C3 對稱軸孔徑內部的溶劑有序層與隨機成核現象，親眼見證了半導體在蛋白質「子宮」中孕育生長。這項技術不僅提供了一套通用的無機界面設計法則，更預示著未來能以極低能耗的生物合成方式製造精密光電與催化晶片。",
+      "en": "**Summary:** Living systems display an exquisite ability to sculpt minerals like calcium carbonate and bone apatite, yet nature has never evolved biocatalysts to direct the synthesis of semiconductors or technologically vital metal oxides. In a landmark study published in *Science*, a team led by David Baker at the University of Washington demonstrated that de novo–designed proteins can serve as atomic-scale templates to bind, nucleate, and confine the growth of non-biological inorganic crystals, specifically zinc oxide (ZnO, an optoelectronic semiconductor) and hematite (α-Fe2O3, a solar photocatalyst). These computationally generated macromolecular templates not only dramatically accelerate mineral nucleation under mild, aqueous conditions where conventional binding peptides fail, but can also dictate crystal polymorph selection and corral crystal growth within engineered 18-nanometer protein cages. This work bridges structural biology and solid-state materials physics, heralding an era of programmable protein–semiconductor hybrid technologies.\n\n**Problem:** While natural biomineralization achieves microstructural perfection unmatched by industrial manufacturing, its chemical scope is biologically constrained. For decades, nanotechnologists attempted to breach this limitation using phage-display screening to uncover short (8–12 residue) inorganic-binding peptides. However, these flexible peptides merely modify crystal morphology by adsorbing onto pre-existing surfaces; lacking defined tertiary structure, they cannot act as self-contained bulk-solution templates to induce heterogeneous nucleation. Meanwhile, designing rigid, folded proteins (>50 residues) with atomically precise mineral interfaces has remained intractable because the sequence space is astronomically vast and structural data for protein–inorganic interfaces are scarce. The core challenge was learning how to pattern chemical functionalities—charges, chelating residues, and ordered hydration lattices—across structured protein geometries to lower the interfacial free energy barrier of nascent crystal nuclei.\n\n**Approach:** The authors formulated three mechanistic hypotheses for inorganic lattice recognition: (1) periodic charge arrays, (2) partially coordinating metal-binding residues (histidines and cysteines), and (3) ordered water layers inspired by antifreeze proteins (threonine-rich motifs). They deployed these interfacial chemistries across 36 computationally designed protein backbones spanning diverse curvatures and symmetries—including designed helical repeats (DHR), alpha-beta topologies, and designed beta-solenoids (DBS)—generating an initial library of ~7,000 distinct variants. To screen this library, they pioneered a yeast-display assay leveraging nanoparticle light-scattering via flow cytometry followed by next-generation sequencing. Top binders were biochemically profiled using isothermal titration calorimetry (ITC), ratiometric dye assays, and photoluminescence (PL) spectroscopy. Finally, using deep-learning tools RFdiffusion and ProteinMPNN, the functional nucleation motifs were grafted into novel folds, cyclic rings (C3, C6), and an 18 nm octahedral 24-mer nanocage, resolving the mineralization event at 2.5–3.8 Å resolution via Cryo-EM.\n\n**Results:** The screen yielded 13 distinct ZnO-binding interfaces and 7 hematite binders functioning through two non-overlapping mechanisms. Designs Z0-fiber and Z3 relied on histidine arrays directly coordinating Zn²⁺ with high affinity (Kd down to 3.8 nM), whereas design Z4 exhibited no detectable Zn²⁺ affinity, instead organizing a structured solvent shell via an ice-binding-like TXXXAXXXAXX threonine repeat. In supersaturated zinc solutions, these designs triggered rapid ZnO crystal growth with strong photoluminescence, whereas previously reported ZnO-binding peptides showed zero activity. Strikingly, hematite-binding designs H7 and H9 overrode the thermodynamic default under anaerobic magnetic conditions—which normally yield magnetite (Fe3O4)—to selectively nucleate brick-red hematite (α-Fe2O3). Cryo-EM imaging of the Z4-octahedral nanocage revealed ordered hydration density directly along the C3 symmetry pores, pinpointing the stochastic nucleation of ZnO restricted within the designed cavity. This breakthrough establishes a generalizable pipeline to craft synthetic bio-inorganic matter with atomic precision."
+    },
+    "keyArticle": {
+      "title": "Programmed mineralization of metal oxides by de novo–designed protein templates",
+      "authors": [
+        "Amijai Saragovi",
+        "Harley Pyles",
+        "Evelyn B Huddy",
+        "Andrew J. Borst",
+        "Nikita Hanikel",
+        "Paul S. Kwon",
+        "Fátima A. Dávila-Hernández",
+        "Xinqi Li",
+        "Alexis Courbet",
+        "Ryan D. Kibler",
+        "Wenzhao Dai",
+        "Lukasz Goldschmidt",
+        "Dionne K. Vafeados",
+        "Aza Allen",
+        "Kenneth D. Carr",
+        "Asim K. Bera",
+        "Alex Kang",
+        "Evans Brackenbrough",
+        "Sakshi Yadav Schmid",
+        "Yuna Bae",
+        "Lance J. Stewart",
+        "Shuai Zhang",
+        "James J. De Yoreo",
+        "David A. Baker"
+      ],
+      "doi": "10.1126/science.aef4193",
+      "pages": "eaef4193"
+    },
+    "images": [
+      {
+        "url": "data/images/science/science-2026-12-24-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1126/science.aef4193",
+      "doi": "https://doi.org/10.1126/science.aef4193"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-25T23:20:27.320706+00:00",
+    "source": "openalex"
+  }
+}

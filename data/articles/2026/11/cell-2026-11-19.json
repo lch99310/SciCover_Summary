@@ -1,0 +1,59 @@
+{
+  "id": "cell-2026-11-19",
+  "journal": "Cell",
+  "volume": "189",
+  "issue": "26",
+  "date": "2026-11-19",
+  "coverImage": {
+    "url": "data/images/cell/cell-2026-11-19-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "病毒工廠裡的分子密碼：伊波拉病毒如何借「RNA摺疊」劫持宿主免疫，以及蝙蝠為何能全身而退？",
+      "en": "The Architecture of Sequestration: How RNA Folding Lets Ebola Hijack Human Defenses While Bats Walk Away Unscathed"
+    },
+    "summary": {
+      "zh": "【總結】伊波拉病毒以其高達90%的致死率令人聞風喪膽，但同樣攜帶該病毒的果蝠卻能安然無恙。由沙費爾（Erica Ollmann Saphire）與布蘭溫（Clifford Brangwynne）等跨學科團隊發表於《Cell》的重磅研究，揭開了這場宿命差異的分子根源。研究發現，伊波拉病毒在細胞內透過相分離形成的「無膜病毒凝聚體」（condensates，即病毒工廠），並非只是被動的複製場所，而是一個精密的「RNA分子篩」。在受到干擾素刺激時，人體抗病毒基因（ISG）的mRNA會因其3′非轉譯區（3′ UTR）的高度摺疊二級結構，被大量吸入並困在凝聚體中，意外延長了mRNA的半衰期並引發致命的過度免疫風暴；相反地，果蝠的ISG mRNA在3′ UTR區域摺疊程度低，得以巧妙躲過凝聚體的捕捉，維持平衡而溫和的抗病毒反應。這項發現不僅破解了蝙蝠耐受致命病毒的古老演化謎題，更為針對相分離與RNA結構的抗病毒療法開闢了全新方向。\n\n【研究問題】RNA病毒入侵細胞後，常利用蛋白質相分離技術，在細胞質中搭建出無膜微米級液滴（凝聚體），將自身基因組與複製酶包裹其中以進行高效繁衍。然而，長久以來的未解之謎在於：這些病毒液滴究竟如何與宿主自身的成千上萬種mRNA互動？過去的研究多聚焦於蛋白質之間的交互作用，對RNA本身如何決定自身命運所知甚少。更關鍵的是，為何同一個病毒在人類體內會誘發毀滅性的免疫崩潰與器官衰竭，但在天然宿主埃及果蝠體內卻能「和平共存」？解答宿主mRNA進入病毒工廠的物理化學法則，是理解病毒致病性與物種演化屏障的關鍵缺口。\n\n【研究方法】研究團隊結合了尖端空間轉錄組學技術與生物物理學模型。他們運用超高解析度的多重抗錯螢光原位雜交技術（MERFISH），在亞細胞尺度下同時精準定位並定量了數萬個細胞中數十種宿主mRNA在細胞質與病毒凝聚體之間的分布比例。團隊構建了由伊波拉病毒核蛋白（NP）與VP35組裝的凝聚體模型，並在基準生理狀態與第一型干擾素（IFN）刺激下進行對比。進一步，研究人員結合RNA二級結構熱力學預測演算法，解析入選mRNA的長度校正摺疊自由能，並設計了一系列帶有不同摺疊程度CDS與3′ UTR的合成螢光報告mRNA（SABER-FISH），精準驗證RNA二級結構對凝聚體分配的驅動效應，最終跨物種比對了人類與果蝠同源基因的結構差異。\n\n【結果】研究揭示了令人驚嘆的雙重分選機制：在基準狀態下，編碼區（CDS）呈現低摺疊、單鏈狀態的宿主mRNA最容易被富集進凝聚體；而在干擾素警報響起後，分選規則切換為依賴3′ UTR的高複雜度摺疊結構（皮爾森相關係數高達 r = 0.65）。人類體內如EIF2AK2、IFI6等強效抗病毒基因（ISG）因具有高度摺疊的3′ UTR，在凝聚體中的濃度飆升至細胞質的數倍。被困在凝聚體內的宿主mRNA免受核酸外切酶降解，半衰期顯著延長，從而持續過度放大免疫訊號——這正是引發致命細胞激素風暴的推手。對照之下，演化給了埃及果蝠獨特的解方：果蝠對應ISG的3′ UTR摺疊自由能顯著較高（結構較鬆散），使得其mRNA不被捲入病毒液滴，從而避免了自我毀滅式的免疫過載。這項成果不僅重塑了病毒致病機制的理論認知，也指出破壞RNA特定摺疊或阻斷相分離分配有望成為新型抗病毒治療靶點。",
+      "en": "**Summary:** Ebola virus is infamous for causing devastating hemorrhagic fevers with lethality rates up to 90%, yet its natural reservoir, the fruit bat, carries the pathogen unharmed. In a landmark study published in *Cell*, a collaborative team led by Jingru Fang, Clifford Brangwynne, and Erica Ollmann Saphire deciphered the biophysical mechanism governing this species-level divergence. The researchers demonstrated that the membraneless biomolecular condensates formed by viral replication proteins act as selective molecular filters that partition host mRNAs according to their secondary RNA folding architecture. Under interferon (IFN) challenge, human interferon-stimulated gene (ISG) mRNAs harboring heavily folded 3′ untranslated regions (3′ UTRs) are avidly sequestered into viral condensates. Inside these droplets, they are shielded from cytoplasmic decay machinery, prolonging transcript half-life and perpetuating hyper-inflammatory cascades. In contrast, bat ISGs feature streamlined, minimally structured 3′ UTRs that evade condensate entrapment, orchestrating a measured and tolerant immune defense.\n\n**Problem:** Upon entering a host cell, negative-sense RNA viruses build replication hubs via liquid-liquid phase separation, concentrating viral polymerases and nucleoproteins into discrete, membraneless liquid compartments. While structural and functional properties of the viral proteome within these condensates have been thoroughly mapped, how host RNAs engage with these microenvironments remained an enigma. Historically, viral inclusions were assumed to either indiscriminately trap host machinery or entirely shut down host translation. What determines which cellular transcripts infiltrate these compartments, and whether this partitioning alters transcript stability or dampens versus amplifies host defenses, represented a fundamental blind spot. Crucially, resolving why primates suffer fatal immunopathology while bats endure persistent, asymptomatic infection required an exploration beyond sequence alignment to the spatial thermodynamics of viral-host RNA interactions.\n\n**Approach:** To map the subcellular choreography of host transcripts, the authors deployed multiplexed error-robust fluorescence in situ hybridization (MERFISH) coupled with high-resolution confocal microscopy across tens of thousands of human and Egyptian fruit bat cells. By quantifying transcript density inside versus outside Ebola nucleoprotein (NP) and VP35 condensates under basal and IFN-stimulated states, they generated high-dimensional spatial enrichment profiles. They combined thermodynamic ensemble RNA-folding simulations with single-molecule SABER-FISH and synthetic reporter mRNAs whose coding sequences (CDS) and 3′ UTRs were synthetically altered to manipulate structural folding free energy (kcal/mol/nt) without altering peptide output. Pharmacological transcription inhibition via Actinomycin D further enabled real-time kinetic tracking of transcript degradation in distinct subcellular milieus.\n\n**Results:** The study unveiled that RNA architecture dictates condensate entry through two distinct regimes. Under basal conditions, cellular transcripts with minimally structured, largely single-stranded coding sequences preferentially diffuse into condensates (Spearman r = 0.649, p = 0.0003). Upon type I interferon induction, however, recruitment switches: mRNAs from ISGs (such as EIF2AK2 and IFI6) featuring densely structured 3′ UTRs concentrate dramatically inside viral condensates. Strikingly, this partitioning does not silence host genes; rather, physical separation from exonucleases like XRN1 prolongs ISG mRNA half-life and sustains aberrant protein production, mimicking the cytokine storms seen in lethal infections. Remarkably, comparative transcriptomics revealed that fruit bat ISGs systematically exhibit lower 3′ UTR folding propensity, allowing bat transcripts to bypass viral condensates and sustain a controlled, non-pathological antiviral tone. These insights demonstrate that RNA structural thermodynamics co-evolves with phase-separated condensates to determine viral tropism and disease severity."
+    },
+    "keyArticle": {
+      "title": "RNA folding drives species-dependent host mRNA partitioning in Ebola virus condensates",
+      "authors": [
+        "Jingru Fang",
+        "Dylan C. Lam",
+        "Clarence K. Mah",
+        "Reika Watanabe",
+        "Hailey M. Tanner",
+        "Troy J. Comi",
+        "Cai Yuan",
+        "Cheng-Yi Chen",
+        "Aartjan J.W. te Velthuis",
+        "Clifford P. Brangwynne",
+        "Gene Wei-Ming Yeo",
+        "Erica Ollmann Saphire"
+      ],
+      "doi": "10.1016/j.cell.2026.10.047",
+      "pages": "8641-8659.e10"
+    },
+    "images": [
+      {
+        "url": "data/images/cell/cell-2026-11-19-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.cell.2026.10.047",
+      "doi": "https://doi.org/10.1016/j.cell.2026.10.047",
+      "preprint": "https://doi.org/10.2139/ssrn.5550456"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-25T23:23:06.047515+00:00",
+    "source": "openalex"
+  }
+}

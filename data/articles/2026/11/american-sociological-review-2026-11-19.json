@@ -1,0 +1,50 @@
+{
+  "id": "american-sociological-review-2026-11-19",
+  "journal": "American Sociological Review",
+  "volume": "91",
+  "issue": "6",
+  "date": "2026-11-19",
+  "coverImage": {
+    "url": "data/images/american-sociological-review/american-sociological-review-2026-11-19-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "告別貧窮線：美國「低薪工作」十年驟減三分之二背後的組織變革秘密",
+      "en": "The Great Wage Catch-Up: How Existing Employers Drove the Historic Collapse of Low-Wage Work in America"
+    },
+    "summary": {
+      "zh": "【總結】在經歷了長達三十多年的薪資停滯與貧富差距擴大後，美國勞動市場自 2015 年起出現了翻天覆地的轉折：實質時薪低於 15 美元的低薪勞工比例，在 2014 至 2024 年間從 38% 驟降至 13%，整整縮減了三分之二，逆轉了 1980 年以來約 40% 的薪資不平等升幅。麻省理工學院與哈佛大學的研究團隊指出，這場薪資躍升並非源於落後企業的大規模倒閉淘汰，也不是同工薪資差距的均等化，而是既有的中低薪雇主被迫且普遍地為低階職位大幅加薪。這項發現徹底打破了社會學界認為「企業組織慣性無法逆轉低薪常態」的悲觀論點。\n\n【研究問題】過去數十年來，新自由主義與組織印記理論（Imprinting Theory）普遍認為，現代勞動市場的低薪結構早已根深蒂固——企業一旦建立低薪、高流動率的「劣質僱傭模式」，除非面臨破產清算，否則難以主動改善待遇。然而，2015 年後的勞工薪資收斂現象挑戰了這項傳統假說。學界迫切需要解答：底層勞工跨越 15 美元門檻的推動力到底是什麼？究竟是高薪企業淘汰了低薪血汗工廠（創造性破壞）、是同一職位內部員工薪資被法定工資「擠壓」平準化，還是企業在勞動市場緊縮與制度壓力下主動調薪？\n\n【研究方法】研究團隊克服了以往調查僅依賴勞工家庭申報（如 CPS 數據常有申報誤差且欠缺雇主脈絡）的局限，深度結合了美國勞工統計局的兩大微觀數據庫：涵蓋全美約 40 萬家機構、詳列詳細職業代碼與薪資區間的「職業就業與工資統計」（OEWS），以及涵蓋全美機構連續追蹤紀錄的「就業與工資季度普查」（QCEW）。研究者設計了創新的兩向固定效應模型（Two-way Fixed Effects），將薪資變異嚴謹拆解為「職業溢價」、「職場溢價」、「兩者共變量」及「殘差」，進一步追蹤機構進退場、僱傭規模重組與既有企業內部加薪對整體薪資變化的邊際貢獻。\n\n【結果】實證分析得出顛覆性的核心發現：首先，低薪消失的主因是「不同職業間的薪資溢價大幅收縮」，餐飲、零售與倉儲等低階職業的薪資增長率遠超管理層與高薪專業人士，而「同職位內部的薪資不平等」幾乎維持不變。其次，「企業倒閉淘汰」對薪資成長的貢獻微乎其微，低薪企業並未因此面臨更高的倒閉潮。最關鍵的驅動力量來自「既有在營企業（Incumbent Workplaces）的主動調薪」：中低薪雇主為了招募與留才，直接拉高了底層職位的起薪。在此過程中，約三分之二的調薪來自雇主實質薪資總額的擴大（利潤重分配或價格轉嫁），另有約三分之一伴隨人員編制精簡與工作強度提升。這項研究證明，強勁的宏觀就業市場能有效迫使既有企業打破組織惰性，自發成為提升基層所得的主力引擎。",
+      "en": "**Summary:** Between 2014 and 2024, the proportion of U.S. hourly workers earning less than $15 an hour in real terms plummeted from 38 percent to just 13 percent, cutting the prevalence of poverty-wage jobs by two-thirds and reversing roughly 40 percent of the rise in labor market inequality accumulated since 1980. Analyzing administrative microdata across millions of workplaces, researchers Clem Aeppli, Soohyun Roh, and Nathan Wilmers demonstrate that this wage compression was not primarily driven by the creative destruction of low-paying businesses or pay equalization among coworkers in the same job. Instead, the compression emerged from broad-based pay hikes enacted by incumbent employers within historically low-wage occupations, proving that entrenched corporate compensation models are far more malleable under tight labor markets than social scientists previously believed.\n\n**Problem:** For decades, sociological and economic orthodoxies have viewed low-wage work as an intractable structural feature of modern capitalism. Theories of organizational imprinting and labor market fissuring posited that once firms institutionalize low-cost, high-turnover labor models, their internal compensation structures become path-dependent and cannot readily pivot toward higher pay. Conventional wisdom assumed that raising the wage floor required either massive firm bankruptcies (clearing out 'bad' employers) or extensive collective bargaining reforms. Determining the exact mechanisms through which millions of workers escaped poverty wages in less than a decade represents a crucial empirical and theoretical puzzle for inequality research.\n\n**Approach:** The authors linked two massive administrative datasets from the Bureau of Labor Statistics: restricted-use microdata from the Occupational Employment and Wage Statistics (OEWS)—capturing detailed employer-reported occupation codes and pay distributions across 400,000 establishments annually—and longitudinal firm-level panels from the Quarterly Census of Employment and Wages (QCEW). By deploying an adapted two-way fixed effects decomposition model, the researchers separated overall wage variation into components attributable to occupation premiums, workplace premiums, worker sorting, and within-job differentials. They then linked these classifications to longitudinal firm behavior to measure the exact shares of wage growth caused by establishment entry, exit, employment reallocation, and internal wage adjustments.\n\n**Results:** The study reveals that the collapse of wage inequality was overwhelmingly driven by compression between occupations, led by 10 to 15 percent real wage increases in frontline retail, food preparation, and logistics, while managerial pay growth slowed. Within-job inequality remained remarkably flat, refuting the notion that minimum wages simply bunched coworkers at the floor. Crucially, establishment exit contributed almost nothing to the wage surge at the bottom; low-wage employers were not driven out of business. Instead, incumbent low- and middle-paying employers raising pay accounted for the vast majority of wage growth. While one-third of this increase was absorbed through employment reductions and higher work intensity, two-thirds represented genuine expansions in employer payroll. These findings demonstrate that labor market tightness can compel even low-road employers to elevate frontline pay without requiring organizational collapse."
+    },
+    "keyArticle": {
+      "title": "Rising Wages and the Decline of Low-Wage Work",
+      "authors": [
+        "Clem Aeppli",
+        "Soohyun Roh",
+        "Nathan Wilmers"
+      ],
+      "doi": "10.1177/00031224261500693",
+      "pages": "934-965"
+    },
+    "images": [
+      {
+        "url": "data/images/american-sociological-review/american-sociological-review-2026-11-19-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1177/00031224261500693",
+      "doi": "https://doi.org/10.1177/00031224261500693",
+      "preprint": "https://doi.org/10.31235/osf.io/7tf3m_v1"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-25T23:25:59.182381+00:00",
+    "source": "openalex"
+  }
+}

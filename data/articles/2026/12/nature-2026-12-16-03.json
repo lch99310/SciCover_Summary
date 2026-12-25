@@ -1,0 +1,55 @@
+{
+  "id": "nature-2026-12-16-03",
+  "journal": "Nature",
+  "volume": "660",
+  "issue": "8146",
+  "date": "2026-12-16",
+  "coverImage": {
+    "url": "data/images/nature/nature-2026-12-16-03-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "逼近冰點的超導微雕術：高壓鑭-鈧三元氫化物實現 270 K 超導轉變",
+      "en": "Sculpting Superconductivity Near Freezing: 270 K Onset Unveiled in Pressurized Hydrides"
+    },
+    "summary": {
+      "zh": "【總結】在凝聚態物理學中，尋找「室溫超導」猶如追尋聖杯。近期德國馬克斯普朗克研究所與中國科學院等國際團隊在三元鑭-鈧-氫（La–Sc–H）體系中取得重磅進展：在 240 至 260 GPa（約地球核心壓力的一半）的極端高壓下，觀察到高達 258 K 至 267 K（約 −15 °C 至 −6 °C）的超導轉變起始溫度（Tc onset），零電阻溫度最高達到 243 K（−30 °C）。這項研究不僅逼近水的冰點，更透過高精度的微納加工技術化解了近年的可重複性爭議，並首次在該類氫化物中捕獲了磁通釘扎遲滯與約瑟夫森干涉振盪等典型的 II 類超導量子特徵，為高溫超導研究奠定了堅實的可信基石。\n\n【研究問題】富氫化合物被視為常規 BCS 聲子介導機制下達成室溫超導的最有力候選者，先前的硫化氫（203 K）與十氫化鑭（250 K）已驗證了這條路徑。然而，近來高壓超導領域籠罩在學術造假與爭議陰霾下；針對 La–Sc–H 三元體系，先前兩組團隊宣稱發現約 270 K 的超導訊號，但第三組團隊卻完全無法重現。這種矛盾源於極端高壓實驗如履薄冰——超過 200 GPa 的實驗往往依賴如同「手工藝」般的微米級金剛石壓砧手動裝樣，樣品比例、幾何形狀與應力分佈稍有偏差，便會導致合成結果天差地別，讓超導真相撲朔迷離。\n\n【研究方法】研究團隊一改傳統粗放的手動針尖挑樣，開創了一套基於氙電漿聚焦離子束（FIB）的微納加工與無污染原位轉移流程。他們先將共濺射製備的 LaSc2 合金薄膜精雕細琢成帶有約 2 微米中心孔洞的十字形微結構，再以鉑沉積將其牢固「錨定」在金剛石壓砧的微型砧面上並接上預製電極。這個帶孔幾何設計既能為產氫劑（氨硼烷）提供充分反應空間，又能釋放加壓應力。隨後，研究團隊在 240–260 GPa 下進行脈衝雷射加熱合成，並運用同步輻射 X 光繞射（XRD）進行微米級空間分佈分析，最後在兩地獨立實驗室展開跨越 9 個月的長期電輸運與磁阻量測。\n\n【結果】實驗結果顯示，樣品在 246 GPa 下的超導轉變起始於約 264 K，並在 237 K 達到真正的零電阻狀態（在統計極限下平均殘餘電阻僅 −12.8 nΩ，噪音起伏僅 40.2 μΩ），且該超導態歷經 280 天以上依然穩定。在磁場下，轉變溫度系統性向低溫偏移，外推的上臨界磁場 μ0Hc2(0) 高達 179 至 237 T。更關鍵的是，團隊在轉變區間首度觀察到磁滯現象，直接證實了磁通釘扎與 II 類超導電性；低場下的磁阻振盪則揭示了樣品內部微觀晶粒間形成的約瑟夫森弱耦合超導網絡。XRD 解析進一步確認六方 P6/mmm 相為優勢結構。這項工作以標準化微加工工藝破除了「不可重複」的魔咒，將高壓氫化物從單純的材料合成推進至可操控的量子器件維度。",
+      "en": "**Summary:** The quest for room-temperature superconductivity has long balanced between revolutionary physical promise and intense experimental scrutiny. In a milestone study published in *Nature*, an international consortium led by researchers from the Max Planck Institute and the Chinese Academy of Sciences has demonstrated superconducting onset temperatures (Tc onset) between 258 K and 267 K—peaking just degrees below the freezing point of water—in ternary lanthanum–scandium hydrides (La–Sc–H) subjected to extreme pressures of 240–260 GPa. Beyond setting a benchmark zero-resistance temperature of up to 243 K, the study introduces a deterministic microfabrication workflow that resolves recent reproducibility clashes, providing decisive transport evidence including magnetic vortex pinning and quantum interference signatures.\n\n**Problem:** Hydrogen-rich materials under megabar pressures exploit light atomic mass and strong electron-phonon coupling to drive critical temperatures skyward. However, the hydride frontier has been plagued by prominent controversies, data retractions, and irreproducible claims. In the specific case of ternary La–Sc–H, conflicting findings emerged: while two independent teams reported signatures near 270 K, a third team found no transition whatsoever above 250 K. This impasse stems directly from experimental fragility: at pressures exceeding 200 GPa, manual sample loading on diamond anvils resembles unpredictable micro-artisanship, where minute variations in reactant stoichiometric ratios, mechanical strain, or contact geometry yield wildly discordant chemical phases and transport artifacts.\n\n**Approach:** To eliminate human handling variance, the authors developed an automated, contamination-free xenon focused-ion-beam (FIB) micromachining protocol. They sculpted homogeneous LaSc2 precursor flakes into micro-cross geometries featuring an engineered 2-μm central aperture, designed to maximize contact with the hydrogen donor (ammonia borane) and relieve compressive stress. The microstructures were manipulated in situ, welded onto diamond culets using FIB-deposited platinum leads, sealed, pressurized to 240–260 GPa, and laser-heated. The team tracked electrical transport across magnetic fields up to 14 T over a nine-month period in two independent laboratories, combining four-terminal measurements with sub-micron synchrotron X-ray powder diffraction mapping at ESRF and PETRA III.\n\n**Results:** The microstructured La–Sc–H samples reliably exhibited sharp resistive transitions with Tc onset reaching 264–267 K and robust zero resistance below 237–243 K, persisting stably across 280 days with a vanishing residual resistance mean of −12.8 nΩ. Applied magnetic fields suppressed Tc as expected for conventional pairing, yielding immense extrapolated upper critical fields μ0Hc2(0) between 179 T and 237 T. Crucially, the authors uncovered magnetoresistance hysteresis below Tc onset, providing unambiguous hallmarks of magnetic vortex pinning typical of type-II superconductors, as well as periodic low-field magnetoresistance oscillations indicative of Josephson phase coherence across a percolating grain network. Diffraction identified a dominant hexagonal P6/mmm LaSc2H24-type lattice. By bridging pristine micro-device engineering with extreme high-pressure physics, this work transforms hydride synthesis from artisanal roulette into reproducible quantum material science."
+    },
+    "keyArticle": {
+      "title": "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H",
+      "authors": [
+        "Feng Du",
+        "Chunyu Guo",
+        "Vasily S. Minkov",
+        "P. P. Kong",
+        "Mohamed Mézouar",
+        "Björn Wehinger",
+        "Konstantin V. Glazyrin",
+        "Alexander P. Drozdov",
+        "Philip J. W. Moll"
+      ],
+      "doi": "10.1038/s41586-026-11367-w",
+      "pages": "1031-1037"
+    },
+    "images": [
+      {
+        "url": "data/images/nature/nature-2026-12-16-03-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1038/s41586-026-11367-w",
+      "doi": "https://doi.org/10.1038/s41586-026-11367-w"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-25T23:21:27.438051+00:00",
+    "source": "openalex"
+  }
+}

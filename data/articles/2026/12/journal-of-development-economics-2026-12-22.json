@@ -1,0 +1,49 @@
+{
+  "id": "journal-of-development-economics-2026-12-22",
+  "journal": "Journal of Development Economics",
+  "volume": "186",
+  "issue": "",
+  "date": "2026-12-22",
+  "coverImage": {
+    "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-12-22-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "看不見的危險與賣不掉的解藥：肯亞農民為何對「食品安全黑科技」猶豫不決？",
+      "en": "The Credence Trap: Why Farmers Hesitate to Pay for Invisible Protection"
+    },
+    "summary": {
+      "zh": "【總結】在發展中國家，許多改善健康與食品安全的技術屬於典型的「信任品」（credence goods）——其效益在事前看不見、在事後也難以直接感知。本研究在肯亞東部針對近兩千戶小農進行了隨機對照試驗（RCT）與激勵相容的拍賣實驗，評估生物防治資材「Aflasafe」在控制致癌黃麴毒素上的成效與市場接納度。結果顯示，Aflasafe 能顯著降低玉米毒素超標率，但在缺乏安全溢價的現實市場中，僅有 9% 的農民願意以市場零售價回購。更弔詭的是，先前免費獲得補助的農民平均出價反而更低；深入剖析發現，這並非因為技術失效或認知貶值，而是部分農民手中仍有未用完的庫存。這項研究揭示了推廣「隱性效益技術」時，補貼設計與市場機制的深層困境。\n\n【研究問題】傳統農業技術（如肥料或雜交種子）多屬「經驗品」，農民親自試用後能看見產量增加，進而願意掏錢購買。然而，黃麴毒素無色無味且致命，能導致肝癌與發育遲緩，全球數十億人深受其害。Aflasafe 雖能從源頭阻斷毒素，卻既不增產，也無法靠肉眼辨識，加上非正規市場從不為「安全糧食」支付溢價，使得農民缺乏「做中學」的正向回饋。過去學界極少探討：當一項技術的效益完全不可見時，短期的免費推廣或補助試用，究竟會激發長期的市場需求，還是反而破壞農民的付費意願？\n\n【研究方法】研究團隊在肯亞梅魯（Meru）與薩拉卡-尼西（Tharaka-Nithi）兩郡的 240 個村莊展開試驗，將 1,920 戶小農隨機分配至四組：產前防治組（免費獲得 4 公斤 Aflasafe 生物製劑）、產後防治組（免費獲得防潮乾燥帆布）、雙重防治組（兩者皆獲）及對照組。團隊在收成與儲藏期採集玉米樣本送交實驗室進行毒素檢測，並在產季結束數月後，運用貝克-德葛魯特-馬夏克（BDM）真實貨幣拍賣機制，結合流動性補貼與群體效益資訊，精準測量農民對 Aflasafe 的真實願付價格（WTP）。\n\n【結果】實驗室檢驗證實，Aflasafe 展現了實質保護力，將收成時玉米毒素超標（>10 ppb）的比例顯著降低約 3.5 至 3.9 個百分點。然而在後續拍賣中，儘管有 70% 的農民願意支付至少 250 肯亞先令（約零售價的 62%），卻僅有 9% 願意付出全額零售價（400 肯亞先令，約 3.45 美元）。令人意外的是，先前獲贈 Aflasafe 的農民平均願付價格比未獲贈者低了 32 至 42 先令。機制分析表明，這種負向效應並非由於「錨定效應」或對技術失去信心，而是因為高達 40% 的受贈農民上一季尚有囤貨未用。研究強調，推動預防性信任品不能單靠一次性補貼，若無透明檢測與優質優價的市場體系支撐，技術擴散終將面臨續航困境。",
+      "en": "**Summary:** In developing economies, technologies critical to preventive health and food safety often function as credence goods—innovations whose returns cannot be directly observed before or even after adoption. Investigating how exposure influences subsequent demand, this landmark randomized controlled trial and experimental auction involving nearly 2,000 smallholder maize farmers in Kenya evaluated Aflasafe, a biocontrol input that halts carcinogenic aflatoxin contamination. While Aflasafe dramatically reduced toxic contamination, commercial willingness to pay remained critically depressed: only 9% of farmers were willing to purchase it at prevailing retail prices. Counterintuitively, farmers who received the input for free earlier demonstrated lower average willingness to pay than those who did not, driven not by depreciation of perceived value, but by unused baseline inventory. The findings offer vital lessons for subsidizing technologies with unobservable private returns.\n\n**Problem:** Standard economic models of technology adoption assume experience goods, such as hybrid seeds or fertilizers, where farmers experiment, observe yield bumps, and update their beliefs. Credence technologies, however, break this learning-by-doing feedback loop. Aflatoxins—deadly fungal toxins pervasive across tropical staples—are invisible, odorless, and tasteless, causing chronic liver diseases and child stunting worldwide. Solutions like Aflasafe neutralize toxin-producing fungi in the field but do not enhance crop yields or visual quality. Because local informal markets lack affordable testing infrastructure and pay zero premium for safe grain, smallholders have no market incentive to invest. Whether temporary subsidies can catalyze long-term demand for such invisible protection has remained a crucial, unresolved puzzle in development economics.\n\n**Approach:** The authors implemented a clustered randomized controlled trial across 240 villages in upper Eastern Kenya, sampling 1,920 smallholder households. Villages were randomly assigned to four arms: pre-harvest biocontrol (free 4 kg pack of Aflasafe), post-harvest mitigation (a heavy-duty drying tarp), a combined bundle (both inputs), or a pure control group. Maize samples collected at harvest and during storage underwent laboratory ELISA testing against Kenya's regulatory threshold (10 ppb). Seven months post-distribution, researchers elicited farmers' incentive-compatible demand for Aflasafe using a Becker-DeGroot-Marschak (BDM) auction with real stakes, preceded by transparent scientific disclosures regarding the technology's community-level efficacy.\n\n**Results:** Biological testing confirmed Aflasafe's real-world power: it reduced the incidence of unsafe aflatoxin contamination at harvest by 3.5 to 3.9 percentage points (cutting contaminated samples nearly in half from the 11% baseline control rate). Yet economic adoption faced steep cliffs: although 70% of participants bid a positive price (at or above 62% of retail value), merely 9% reached the Nairobi retail price of 400 KSh (~$3.45). Participants who received free Aflasafe exhibited an apparent 32–42 KSh discount in average willingness to pay. Rather than habituation to handouts, hurdle regressions revealed this was driven by inventory overhang: roughly 40% of subsidized farmers held leftover stock. Conditional on wanting to buy, previous experience did not depress valuations. Credence technologies thus require policy interventions that resolve market information asymmetries and establish quality premiums, rather than relying solely on blunt one-off subsidies."
+    },
+    "keyArticle": {
+      "title": "Adoption of credence technologies: Experimental evidence from Kenya",
+      "authors": [
+        "Nina Jovanovic",
+        "Jacob E. Ricker-Gilbert",
+        "Jonathan Bauchet"
+      ],
+      "doi": "10.1016/j.jdeveco.2026.103991",
+      "pages": "103991"
+    },
+    "images": [
+      {
+        "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-12-22-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.jdeveco.2026.103991",
+      "doi": "https://doi.org/10.1016/j.jdeveco.2026.103991"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-25T23:26:54.021045+00:00",
+    "source": "openalex"
+  }
+}

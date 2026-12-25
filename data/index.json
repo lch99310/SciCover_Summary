@@ -1,6 +1,33 @@
 {
-  "lastUpdated": "2026-12-22T23:52:13.903140+00:00",
+  "lastUpdated": "2026-12-25T23:26:54.102683+00:00",
   "articles": [
+    {
+      "id": "science-2026-12-24",
+      "journal": "Science",
+      "date": "2026-12-24",
+      "path": "articles/2026/12/science-2026-12-24.json",
+      "title_zh": "讓蛋白質為半導體「接生」：華盛頓大學從頭設計蛋白質模板，精準操控無機晶體成核",
+      "title_en": "Architects of the Inorganic: De Novo Proteins Programmed to Grow Semiconductors and Metal Oxides",
+      "cover_url": "data/images/science/science-2026-12-24-cover.jpg"
+    },
+    {
+      "id": "political-geography-2026-12-23",
+      "journal": "Political Geography",
+      "date": "2026-12-23",
+      "path": "articles/2026/12/political-geography-2026-12-23.json",
+      "title_zh": "「安全勒索」還是「帝王交易」？川普如何將國家安全變成礦產與天然氣的提款機",
+      "title_en": "Geopolitical Extortion: How the White House Turned National Security into a Resource Protection Racket",
+      "cover_url": "data/images/political-geography/political-geography-2026-12-23-cover.jpg"
+    },
+    {
+      "id": "journal-of-development-economics-2026-12-22",
+      "journal": "Journal of Development Economics",
+      "date": "2026-12-22",
+      "path": "articles/2026/12/journal-of-development-economics-2026-12-22.json",
+      "title_zh": "看不見的危險與賣不掉的解藥：肯亞農民為何對「食品安全黑科技」猶豫不決？",
+      "title_en": "The Credence Trap: Why Farmers Hesitate to Pay for Invisible Protection",
+      "cover_url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-12-22-cover.jpg"
+    },
     {
       "id": "science-2026-12-17-02",
       "journal": "Science",
@@ -27,6 +54,15 @@
       "title_zh": "突破光互連算力瓶頸：首個可量產的 448 Gbps 矽光鍺探測器問世",
       "title_en": "Shattering the Photonic Speed Limit: The First Mass-Manufacturable 448-Gbps Germanium Detector",
       "cover_url": "data/images/nature/nature-2026-12-16-02-cover.jpg"
+    },
+    {
+      "id": "nature-2026-12-16-03",
+      "journal": "Nature",
+      "date": "2026-12-16",
+      "path": "articles/2026/12/nature-2026-12-16-03.json",
+      "title_zh": "逼近冰點的超導微雕術：高壓鑭-鈧三元氫化物實現 270 K 超導轉變",
+      "title_en": "Sculpting Superconductivity Near Freezing: 270 K Onset Unveiled in Pressurized Hydrides",
+      "cover_url": "data/images/nature/nature-2026-12-16-03-cover.jpg"
     },
     {
       "id": "nature-2026-12-16",
@@ -225,6 +261,24 @@
       "title_zh": "客廳就是教室：肯亞 4,373 名學童的電視實驗，揭開教育電視的希望與陷阱",
       "title_en": "Prime-Time Schooling: A Kenyan Experiment Tests Whether Television Can Actually Teach",
       "cover_url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-11-20-cover.jpg"
+    },
+    {
+      "id": "american-sociological-review-2026-11-19",
+      "journal": "American Sociological Review",
+      "date": "2026-11-19",
+      "path": "articles/2026/11/american-sociological-review-2026-11-19.json",
+      "title_zh": "告別貧窮線：美國「低薪工作」十年驟減三分之二背後的組織變革秘密",
+      "title_en": "The Great Wage Catch-Up: How Existing Employers Drove the Historic Collapse of Low-Wage Work in America",
+      "cover_url": "data/images/american-sociological-review/american-sociological-review-2026-11-19-cover.jpg"
+    },
+    {
+      "id": "cell-2026-11-19",
+      "journal": "Cell",
+      "date": "2026-11-19",
+      "path": "articles/2026/11/cell-2026-11-19.json",
+      "title_zh": "病毒工廠裡的分子密碼：伊波拉病毒如何借「RNA摺疊」劫持宿主免疫，以及蝙蝠為何能全身而退？",
+      "title_en": "The Architecture of Sequestration: How RNA Folding Lets Ebola Hijack Human Defenses While Bats Walk Away Unscathed",
+      "cover_url": "data/images/cell/cell-2026-11-19-cover.jpg"
     },
     {
       "id": "science-2026-11-19",
