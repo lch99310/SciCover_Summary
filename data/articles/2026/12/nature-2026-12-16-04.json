@@ -1,0 +1,57 @@
+{
+  "id": "nature-2026-12-16-04",
+  "journal": "Nature",
+  "volume": "660",
+  "issue": "8146",
+  "date": "2026-12-16",
+  "coverImage": {
+    "url": "data/images/nature/nature-2026-12-16-04-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "把地球當成外星世界來瞧：NASA太空船拍下「海洋閃爍」，為尋找第二個地球立下標竿",
+      "en": "Glitter on the Crescent Earth: How a Deep-Space Flyby Unlocked the Secret to Spotting Alien Oceans"
+    },
+    "summary": {
+      "zh": "【總結】在浩瀚宇宙中尋找宜居行星時，天文學家面臨一個巨大挑戰：未來的太空望遠鏡只能把遙遠的「系外地球」看成單一模糊的光點。我們該如何在沒有地圖的情況下，確認那顆光點上是否有孕育生命的汪洋？2025年秋天，NASA的APEX探測器（原OSIRIS-REx）在飛往小行星途中回望故鄉，將地球當作一顆未知的「系外行星模擬樣本」，在超過90度的高相位角（新月至半月視角）下進行了前所未有的全盤光譜觀測。研究團隊發現，地球在高相位角下的近紅外光譜出現了異常的反射增強，直接證實了來自液態水面的「海洋閃爍」（Ocean Glint）。這項發表於《自然》的研究，為未來的「宜居世界天文台」（Habitable Worlds Observatory）提供了首個真實且關鍵的觀測基準。\n\n【研究問題】長久以來，系外行星觀測模型大多建立在一種過度簡化的「朗伯散射」（Lambertian）假設上——即把行星假想成一顆均勻散射光線的光滑石膏球。然而，真實的行星擁有雲層、大氣氣膠、陸地與海洋，其光學反射行為極為複雜。雖然科學家推測，當行星處於月牙狀的高相位角時，恆星光線在液態海洋表面的鏡面反射會形成微弱但獨特的「閃光」，這可能是遠程確認地表液態水的唯一途徑；但在此之前，人類從未在深空中、於高相位角下對地球進行過連續的廣波段光譜驗證。近地觀測衛星視角太近，無法將地球視為單一光點；而以往深空探測器的重力助推任務則因操作繁忙，未能留下系統性的高相位角光譜資料，導致理論模型缺乏現實世界的校準錨點。\n\n【研究方法】研究團隊利用APEX太空船於2025年8月21日至9月18日進行「地球重力助推」（EGA）逼近地球的絕佳機會，展開了名為「地球作為系外行星」的專項觀測。太空船距離地球約1,700萬至300萬公里，視角隨之從90°平滑推進至115°的高相位角。科學家啟用了船載的OVIRS點光譜儀（覆蓋400至4,300奈米波段），採集整顆地球圓盤整合後的光譜；同時調動OCAMS相機系統（包括高解析度的PolyCam黑白相機與多波段的MapCam），獲取同步影像以鎖定地表特徵。透過將未滿視場的光譜數據進行面積填充因子校正，並結合NOAA-20衛星的氣象觀測與ERA5大氣再分析資料，團隊精準排除了高空雲層與冰層的干擾，分離出純粹的地表反射訊號。\n\n【結果】觀測數據展現了極具啟發性的物理現象。首先，在400至700奈米的可見光波段，地球的相位曲線完美符合具有前向散射特性的Henyey-Greenstein（H-G）模型（不對稱參數g = -0.30），粉碎了傳統的朗伯漫散射假設。更具突破性的是，在小於1,000奈米的短波長處，行星反射率隨相位角增加而減弱；但在大於1,500奈米的近紅外大氣窗口（特別是1,500–1,700奈米與2,000–2,400奈米處），地球反射率竟逆勢上升，在115°相位角時顯著增強，與預測海洋鏡面反射的模型高度吻合。同步影像亦在地球邊緣清晰捕捉到了低緯度海洋反射所呈現的獨特粉白光芒。這項成果證明，未來的旗艦級望遠鏡只要捕捉到系外行星在特定相位角下的紅外翹曲光譜，就有極高把握指認出覆蓋著液態水的宜居世界。",
+      "en": "**Summary:** To a telescope searching across interstellar distances, a living world like Earth appears only as a solitary, unresolved pixel of reflected starlight. Discernible maps of continents and seas are completely lost, leaving astronomers to decode the nature of the planet solely from subtle fluctuations in its composite glow. In a landmark study published in *Nature*, scientists turned NASA’s APEX spacecraft back toward its home planet during a 2025 flyby, treating Earth as an exoplanetary laboratory. By measuring Earth’s disk-integrated spectrum across extreme crescent phase angles (>90°), the team captured the elusive spectral fingerprint of \"ocean glint\"—sunlight specularly reflecting off liquid water. This direct, deep-space verification provides an essential empirical benchmark for next-generation missions designed to detect habitable, ocean-bearing exoplanets.\n\n**Problem:** Most classical algorithms used to simulate light curves from distant exoplanets rely on the idealized \"Lambertian\" approximation, which treats planets as perfectly diffuse, matte spheres. Yet real planetary atmospheres and surfaces deviate sharply from this toy model. Theoretical astrophysics has long predicted that when an exoplanet is viewed at crescent phase—where the angle between the host star, the planet, and the observer exceeds 90°—starlight glancing off vast liquid oceans should create a distinct flare of forward-scattered light. Detecting such an ocean glint is considered one of the primary avenues for confirming liquid surface water on extrasolar worlds with NASA’s future Habitable Worlds Observatory (HWO). However, observational data of our own planet under these high-phase geometries have been virtually nonexistent. Low-orbit satellites cannot integrate Earth’s entire illuminated disk, while past planetary missions undertaking Earth gravity assists rarely had the operational bandwidth for dedicated, broadband spectral campaigns.\n\n**Approach:** Exploiting the cruise phase of NASA’s OSIRIS-APEX (APEX) mission toward the asteroid Apophis, researchers conducted a dedicated \"Earth as an Exoplanet\" observation campaign from August 21 to September 18, 2025. As the spacecraft closed in from 17 million to 3 million kilometers, it tracked Earth across phase angles ranging from 90° to 115°. The team employed the OSIRIS-REx Visible and Infrared Spectrometer (OVIRS), capturing full-disk continuous spectra spanning 400 to 4,300 nm with 2–5 nm resolution, alongside simultaneous high-resolution panchromatic and multiband imaging from the OCAMS camera suite. By scaling the spectra to compensate for the instrument's changing field-of-view fill factor and integrating ground-truth meteorological data from NOAA-20 and ERA5 atmospheric reconstructions, the researchers systematically disentangled cloud dynamics, Rayleigh scattering, and gaseous absorption from true surface reflections.\n\n**Results:** The findings definitively overturn standard diffuse-reflection assumptions for habitable planets. In visible bands (400–700 nm), Earth's phase curve closely tracks an asymmetric Henyey-Greenstein scattering function with an asymmetry parameter of g = -0.30, demonstrating significant forward scattering driven by atmospheric aerosols and clouds. Crucially, while Earth's visual reflectance systematically dropped at sharper phase angles, the near-infrared continuum (specifically 1,500–1,700 nm and 2,000–2,400 nm) exhibited an anomalous inversion, brightening substantially at a 115° phase angle. Contemporaneous imaging confirmed this infrared excess stemmed from low-latitude ocean glint rather than high-altitude clouds or polar ice. By confirming that ocean specular reflection leaves an indelible, measurable imprint on disk-integrated planetary spectra, this work provides the physical foundation astronomers require to recognize oceans—and potential cradles of life—around distant stars."
+    },
+    "keyArticle": {
+      "title": "Spectral observations of Earth as a habitable exoplanet analogue",
+      "authors": [
+        "Amy A. Simon",
+        "T. D. Robinson",
+        "Laura C. Mayorga",
+        "R. Garcia",
+        "Daniella N. DellaGiustina",
+        "Dathon R. Golish",
+        "Scott D. Guzewich",
+        "H. H. Kaplan",
+        "M. C. Nolan",
+        "Anjani T. Polit",
+        "Mathilde M. Westermann"
+      ],
+      "doi": "10.1038/s41586-026-11395-6",
+      "pages": "1007-1011"
+    },
+    "images": [
+      {
+        "url": "data/images/nature/nature-2026-12-16-04-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1038/s41586-026-11395-6",
+      "doi": "https://doi.org/10.1038/s41586-026-11395-6"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-29T02:20:39.228239+00:00",
+    "source": "openalex"
+  }
+}

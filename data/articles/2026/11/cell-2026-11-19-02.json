@@ -1,0 +1,77 @@
+{
+  "id": "cell-2026-11-19-02",
+  "journal": "Cell",
+  "volume": "189",
+  "issue": "26",
+  "date": "2026-11-19",
+  "coverImage": {
+    "url": "data/images/cell/cell-2026-11-19-02-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "翻越血腦屏障的特洛伊木馬：CAR-T細胞療法如何深入中樞神經，重塑多發性硬化症的免疫防線？",
+      "en": "Crossing the Brain’s Citadel: How CAR T Cells Infiltrate the CNS to Rewrite the Autoimmune Playbook in Multiple Sclerosis"
+    },
+    "summary": {
+      "zh": "【總結】多發性硬化症（MS）長期以來是神經醫學界的頑疾。現有的單株抗體療法雖能清除血液中的致病B細胞並遏止急性復發，卻往往對「深居」在中樞神經系統內部的隱蔽發炎束手無策，無法阻絕神經功能的持續惡化。由漢堡-埃彭多夫大學醫學中心領銜的跨國團隊發表於《Cell》的突破性研究，首次向世人展示了自體CD19 CAR-T細胞療法在五位MS患者身上的深層免疫重構潛力。工程化的CAR-T細胞猶如裝備了特工導航，不僅安全穿越緊密的血腦屏障並在腦脊髓液中高度富集，更精準清剿了隱匿於中樞神經內的自體反應性B細胞。這項試驗不僅顯著降低了長年被視為MS不可逆標記的腦脊液寡複製條帶（OCB），還促使免疫系統重置為具有抗發炎特性的全新平衡，為徹底遏止神經退化開闢了全新的治療典範。\n\n【研究問題】傳統MS治療最大的盲點，在於「內外有別」的解剖屏障。血腦屏障宛如一道防禦森嚴的城牆，雖然隔絕了外來病原體，卻也將抗CD20單株抗體等大分子藥物阻擋在腦外。結果，聚集在腦脊液、軟腦膜異位淋巴濾泡中的自體反應性B細胞安然無恙，持續在神經中樞內部暗中放火，分泌發炎因子與自身抗體，驅動緩慢卻致命的軸突損傷與髓鞘剝落。醫學界迫切需要一種能夠「主動破門而入」、在實質組織內搜剿殘存病灶的活體細胞藥物，但CAR-T細胞能否順利穿透中樞神經屏障？在腦內清除標靶細胞時是否會誘發災難性的神經毒性？這些關鍵問題過去始終缺乏臨床證據。\n\n【研究方法】研究團隊招募了五位罹患復發緩解型或進行型MS、且對常規療法反應不佳的受試者，給予自體CD19 CAR-T細胞輸注。為了以單細胞解析度洞悉這場體內戰役，研究團隊設計了極為精密的縱向追蹤方案：運用數位微滴PCR（ddPCR）精確定量外周血與腦脊髓液（CSF）中的CAR拷貝數；同步結合單細胞RNA定序（scRNA-seq）與CITE-seq表面蛋白檢測技術，描繪腦脊液中免疫浸潤細胞的動態轉錄圖譜。此外，團隊還藉由高維光譜流式細胞術與BCR受體庫定序，嚴格監控B細胞清除後的重建進程，並配合高解析度腦部MRI容積分析與超靈敏生物標誌物（血清/腦脊液NfL、GFAP）測量，全面評估神經軸突受損程度與安全性。\n\n【結果】研究結果令人振奮：在輸注後第14天，CAR-T細胞展現出令人驚嘆的中樞趨向性，其在腦脊液白血球中的富集比例甚至大幅超越了外周血液（最高達每百萬白血球中含60萬個CAR拷貝）。更關鍵的是，單細胞定序揭示浸潤腦脊液的CD4+ CAR-T細胞特異性高表現第二信使水解酶「磷酸二酯酶7B」（PDE7B）與趨化受體CCR2，解開了細胞在中樞微環境存活與遷移的關鍵分子密碼。治療後，五位患者體內均實現徹底的B細胞清除，且安全性良好，僅出現輕度且可控的細胞因子釋放綜合徵（CRS），未發生嚴重神經毒性。伴隨而來的是中樞免疫微環境的徹底洗牌：腦脊液中長期存在的寡複製條帶（OCB）急劇減少（如受試者5由18條降至僅剩1條），局部游離輕鏈與抗病毒抗體指數顯著回落；待數月後周邊B細胞重新萌發時，新生的細胞轉而表現出高濃度的抑炎因子IL-10與截然不同的歸巢表型。臨床上，受試者的神經功能障礙（EDSS）保持穩定，部分運動步速及精細動作甚至有所進步，證明了活體細胞免疫療法直搗中樞病灶並重啟免疫耐受的非凡實力。",
+      "en": "**Summary:** Multiple sclerosis (MS) has long defied definitive disease-modifying therapies once it transitions into a progressive, compartmentalized neurodegenerative state. While standard anti-CD20 monoclonal antibodies effectively purge peripheral circulation of pathogenic B cells, they struggle to cross the blood-brain barrier (BBB), leaving smoldering, intrathecal inflammation unchecked. In an open-label translational study published in *Cell*, a multidisciplinary team reports on five individuals with progressive or relapsing MS treated with autologous CD19-directed chimeric antigen receptor (CAR) T cells. The living cell therapy not only breached the central nervous system (CNS) compartment safely, achieving extraordinary cerebrospinal fluid (CSF) bioavailability, but also systematically dismantled the entrenched intrathecal humoral machinery. By demonstrating the profound regression of CSF oligoclonal bands and an anti-inflammatory reset of repopulating B cells, this study provides proof-of-concept that cellular immunotherapies can penetrate privileged anatomical niches to arrest progressive neuroautoimmunity.\n\n**Problem:** The defining bottleneck in halting long-term MS disability lies in the impenetrable architecture of the blood-brain barrier. The central nervous system essentially acts as a sequestered garrison: pathogenic B cells, memory clones, and antibody-secreting plasma cells nestle within meningeal ectopic follicles and CSF spaces, orchestrating chronic, low-grade neuroaxonal destruction through localized cytokine storming and autoantibody synthesis. Because monoclonal antibodies are massive biomolecules with less than 0.1% CNS penetration, they merely sweep the systemic perimeter while compartmentalized disease continues unabated. The field faced two daunting, unresolved questions: Could engineered T cells actively traffic across the human BBB without igniting life-threatening neurotoxicity (such as severe ICANS), and if so, would eliminating CD19+ targets within the CNS successfully extinguish the self-sustaining intrathecal immune repertoire?\n\n**Approach:** The investigators addressed this frontier by administering a single infusion of autologous CD19 CAR T cells to five individuals with active relapsing or progressive MS who had exhausted conventional immunotherapies. To track this cellular vanguard across anatomical compartments, the team deployed high-precision digital droplet PCR (ddPCR) to trace CAR expansion simultaneously in peripheral blood mononuclear cells (PBMCs) and serial lumbar puncture CSF samples. Single-cell RNA sequencing coupled with feature barcoding (CITE-seq) unlocked the transcriptomic and surface-protein landscapes of rare CSF-infiltrating immune cells at multiple intervals. Complementing this, high-parameter spectral flow cytometry and high-throughput B cell receptor (BCR) repertoire sequencing charted the kinetics of absolute B cell depletion and subsequent de novo reconstitution, while automated MRI volumetrics and ultrasensitive Single Molecule Arrays (Simoa) tracked markers of structural and neuroaxonal injury, including neurofilament light (NfL) and glial fibrillary acidic protein (GFAP).\n\n**Results:** The findings established a remarkable biological milestone: by day 14 post-infusion, CAR T cells had robustly homed to and expanded within the CSF compartment, reaching up to 6 × 10⁵ CAR+ cells per million leukocytes—frequencies relative to total white cells that significantly outstripped those observed in matched peripheral blood. Crucially, single-cell profiling unveiled a compartment-specific evolutionary state: CSF-residing CD4+ CAR T cells selectively upregulated phosphodiesterase 7B (*PDE7B*) alongside chemokine receptor *CCR2*, identifying a molecular adaptation facilitating intrathecal trafficking and persistence. The therapy proved manageable, triggering only mild (grade 1) cytokine release syndrome without immune effector cell-associated neurotoxicity syndrome (ICANS). Intrathecally, the intervention led to unprecedented restructuring of humoral biomarkers: oligoclonal bands—the historical hallmark of permanent intrathecal clonality—plummeted (e.g., from 18 to 1 band in Individual 5), accompanied by a dramatic fall in locally synthesized kappa free light chains and viral-specific antibody indices. When naive B cells repopulated months later, they harbored an anti-inflammatory, regulatory phenotype characterized by heightened interleukin-10 production and altered homing receptors (α4β7 and CXCR5). Neuroaxonal damage biomarkers stabilized, and clinical metrics showed arrest of disease progression, signaling that CAR T cell therapy can safely remodel human central nervous system immunity from within."
+    },
+    "keyArticle": {
+      "title": "CD19 CAR T cell therapy alters disease-associated immune signatures in multiple sclerosis",
+      "authors": [
+        "Felix Fischbach",
+        "Lena Kristina Pfeffer",
+        "Jan Broder Engler",
+        "Tradite Neziraj",
+        "Johanna Richter",
+        "Neda Sattarnezhad",
+        "Kristina Berve",
+        "Anne-Catherine Lecourt",
+        "Felix Schlicht",
+        "Franz Felix Konen",
+        "Jana K. Sonner",
+        "Paul Saary",
+        "Anne Willing",
+        "Stefanie Reinhardt",
+        "Nina Meurs",
+        "Vanessa Vieira",
+        "Anita Badbaran",
+        "Berger Carolina",
+        "Dominic C. Borie",
+        "Johan Seibel",
+        "Jens Fiehler",
+        "Martin Daumer",
+        "Thomas Skripuletz",
+        "Jens Kuhle",
+        "Francis Ayuketang Ayuk",
+        "Christoph Heesen",
+        "Nicolaus Martin Kröger",
+        "Boris Fehse",
+        "Tobias Volker Lanz",
+        "Anne‐Katrin Pröbstel",
+        "Manuel Alexander Friese"
+      ],
+      "doi": "10.1016/j.cell.2026.10.044",
+      "pages": "8624-8640.e5"
+    },
+    "images": [
+      {
+        "url": "data/images/cell/cell-2026-11-19-02-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.cell.2026.10.044",
+      "doi": "https://doi.org/10.1016/j.cell.2026.10.044"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-29T02:24:25.154566+00:00",
+    "source": "openalex"
+  }
+}

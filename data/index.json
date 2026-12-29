@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-25T23:26:54.102683+00:00",
+  "lastUpdated": "2026-12-29T02:44:32.494423+00:00",
   "articles": [
+    {
+      "id": "science-2026-12-24-02",
+      "journal": "Science",
+      "date": "2026-12-24",
+      "path": "articles/2026/12/science-2026-12-24-02.json",
+      "title_zh": "像造骨一樣精準：AI從頭設計蛋白質「奈米模具」，首次實現磷酸鈣晶體的空間局限礦化",
+      "title_en": "Sculpting Living Stone: AI-Designed Proteins Cage and Guide Calcium Phosphate into Bone-Like Crystals",
+      "cover_url": "data/images/science/science-2026-12-24-02-cover.jpg"
+    },
     {
       "id": "science-2026-12-24",
       "journal": "Science",
@@ -65,6 +74,15 @@
       "cover_url": "data/images/nature/nature-2026-12-16-03-cover.jpg"
     },
     {
+      "id": "nature-2026-12-16-04",
+      "journal": "Nature",
+      "date": "2026-12-16",
+      "path": "articles/2026/12/nature-2026-12-16-04.json",
+      "title_zh": "把地球當成外星世界來瞧：NASA太空船拍下「海洋閃爍」，為尋找第二個地球立下標竿",
+      "title_en": "Glitter on the Crescent Earth: How a Deep-Space Flyby Unlocked the Secret to Spotting Alien Oceans",
+      "cover_url": "data/images/nature/nature-2026-12-16-04-cover.jpg"
+    },
+    {
       "id": "nature-2026-12-16",
       "journal": "Nature",
       "date": "2026-12-16",
@@ -110,6 +128,15 @@
       "cover_url": "data/images/science/science-2026-12-10-cover.jpg"
     },
     {
+      "id": "american-sociological-review-2026-12-09",
+      "journal": "American Sociological Review",
+      "date": "2026-12-09",
+      "path": "articles/2026/12/american-sociological-review-2026-12-09.json",
+      "title_zh": "當統計模型在「無人區」航行：社會學研究中被忽視的數據空洞與虛假結論",
+      "title_en": "The Phantom Effect: How Sociological Research Mistook Mathematical Extrapolation for Reality",
+      "cover_url": ""
+    },
+    {
       "id": "nature-2026-12-09",
       "journal": "Nature",
       "date": "2026-12-09",
@@ -117,6 +144,15 @@
       "title_zh": "「後天」寒冬不會降臨：大西洋洋流崩潰，能擋得住歐洲的暖化狂潮嗎？",
       "title_en": "No New Ice Age: Why a Slowing Atlantic Conveyor Won’t Freeze Europe",
       "cover_url": "data/images/nature/nature-2026-12-09-cover.jpg"
+    },
+    {
+      "id": "journal-of-development-economics-2026-12-07",
+      "journal": "Journal of Development Economics",
+      "date": "2026-12-07",
+      "path": "articles/2026/12/journal-of-development-economics-2026-12-07.json",
+      "title_zh": "把研究結果還給受試者，會換來更多支持嗎？一場越南田野實驗的慷慨效應與隱形代價",
+      "title_en": "Does Sharing Lead to Caring? The Generosity Effect and Hidden Costs of Returning Research to Participants",
+      "cover_url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-12-07-cover.jpg"
     },
     {
       "id": "political-geography-2026-12-04",
@@ -209,6 +245,15 @@
       "cover_url": ""
     },
     {
+      "id": "political-geography-2026-11-26",
+      "journal": "Political Geography",
+      "date": "2026-11-26",
+      "path": "articles/2026/11/political-geography-2026-11-26.json",
+      "title_zh": "歐盟綠色轉型的代價：在「氣候中和」的外衣下，被隱形的綠色殖民主義",
+      "title_en": "Green Promises, Imperial Blueprints: How Europe’s Energy Transition Reproduces Colonial Realities",
+      "cover_url": "data/images/political-geography/political-geography-2026-11-26-cover.jpg"
+    },
+    {
       "id": "science-2026-11-26-02",
       "journal": "Science",
       "date": "2026-11-26",
@@ -270,6 +315,15 @@
       "title_zh": "告別貧窮線：美國「低薪工作」十年驟減三分之二背後的組織變革秘密",
       "title_en": "The Great Wage Catch-Up: How Existing Employers Drove the Historic Collapse of Low-Wage Work in America",
       "cover_url": "data/images/american-sociological-review/american-sociological-review-2026-11-19-cover.jpg"
+    },
+    {
+      "id": "cell-2026-11-19-02",
+      "journal": "Cell",
+      "date": "2026-11-19",
+      "path": "articles/2026/11/cell-2026-11-19-02.json",
+      "title_zh": "翻越血腦屏障的特洛伊木馬：CAR-T細胞療法如何深入中樞神經，重塑多發性硬化症的免疫防線？",
+      "title_en": "Crossing the Brain’s Citadel: How CAR T Cells Infiltrate the CNS to Rewrite the Autoimmune Playbook in Multiple Sclerosis",
+      "cover_url": "data/images/cell/cell-2026-11-19-02-cover.jpg"
     },
     {
       "id": "cell-2026-11-19",

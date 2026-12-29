@@ -1,0 +1,40 @@
+{
+  "id": "american-sociological-review-2026-12-09",
+  "journal": "American Sociological Review",
+  "volume": "91",
+  "issue": "6",
+  "date": "2026-12-09",
+  "coverImage": {
+    "url": "",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "當統計模型在「無人區」航行：社會學研究中被忽視的數據空洞與虛假結論",
+      "en": "The Phantom Effect: How Sociological Research Mistook Mathematical Extrapolation for Reality"
+    },
+    "summary": {
+      "zh": "在量化社會科學的殿堂中，迴歸分析常被視為洞察社會規律的利器。然而，這項工具隱藏著一個致命盲點：當不同群體在控制變數上的分佈缺乏交集——即統計學上的「缺乏共同支撐」（lack of common support）時，模型並不會發出警報，而是會自動仰賴預設的線性假定，跨越數據的「無人區」強行連線。這種在缺乏觀測數據的真空帶進行的外推（extrapolation），本質上是用未經檢驗的數學假設替代了真實的人類行為，往往讓研究者在不知不覺中把演算法的幻影當作突破性發現。\n\n社會學家 Katrin Auspurg 與 Josef Brüderl 在本期《美國社會學期刊》中，對一項備受矚目的新近研究展開了俐落的「解剖」。原研究指出，當受訪者察覺周遭他人高度關心氣候變遷時，自身反而更不願意採取減碳行動。然而，當兩位學者重新檢驗該數據時，發現這項看似發人深省的「搭便車」結論，完全建立在嚴重缺乏共同支撐的脆弱基石之上：特定特徵組合的受訪者在現實資料中極為罕見甚至根本不存在，核心效應完全是由線性模型的盲目外推憑空捏造出來的。\n\n這場方法論的再檢驗敲響了沉重的警鐘：當研究者改採不依賴外推假設的穩健估計策略時，原本顛覆常理的結論隨即煙消雲散。Auspurg 與 Brüderl 疾呼，社會學界長期低估了共同支撐對因果推論的威脅。如果社會學家在建模前未能審慎檢驗數據分佈的重疊度，那麼昂貴的田野與問卷調查，最終可能只是讓未經證實的函數形式，替缺席的真實世界代言。",
+      "en": "In modern empirical sociology, linear regression is frequently treated as an all-terrain vehicle capable of navigating any dataset. Yet beneath its mathematical elegance lies a pervasive hazard: the lack of \"common support.\" When comparing groups that occupy entirely different pockets of the covariate space, standard parametric regressions do not concede ignorance. Instead, they bridge the data void with a straight line, silently extrapolating across sparse regions. When the underlying social dynamics do not conform to this rigid mathematical assumption, the resulting conclusions reflect the modeler's functional choices far more than observed human behavior.\n\nSociologists Katrin Auspurg and Josef Brüderl expose the real-world perils of this blind spot by reanalyzing a high-profile study recently published in the *American Sociological Review*. That original article advanced a provocative thesis: individuals become significantly less inclined to combat climate change when they perceive that others are deeply concerned. However, Auspurg and Brüderl reveal that this counter-intuitive finding was fundamentally an artifact of missing data overlap. The key statistical claims relied on projecting trends into sparse empirical terrain where comparable respondents simply did not exist.\n\nThe implications of this methodological intervention are sweeping. When Auspurg and Brüderl re-estimated the relationships using non-extrapolative techniques that restrict inference to areas where real data overlap, the original paradoxical effect dissolved. The authors issue an urgent call for methodological hygiene across quantitative sociology: researchers must actively diagnose covariate overlap and resist the temptation to let untested parametric assumptions substitute for genuine empirical evidence."
+    },
+    "keyArticle": {
+      "title": "Beyond Extrapolation: Addressing Lack of Common Support in Sociological Research",
+      "authors": [
+        "Katrin Auspurg",
+        "Josef Brüderl"
+      ],
+      "doi": "10.1177/00031224261502253",
+      "pages": "1062-1079"
+    },
+    "images": [],
+    "links": {
+      "official": "https://doi.org/10.1177/00031224261502253",
+      "doi": "https://doi.org/10.1177/00031224261502253"
+    }
+  },
+  "_meta": {
+    "summary_mode": "abstract-only",
+    "created_at": "2026-12-29T02:35:12.712104+00:00",
+    "source": "openalex"
+  }
+}

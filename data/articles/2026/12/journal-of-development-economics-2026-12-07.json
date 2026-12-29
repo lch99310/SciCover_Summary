@@ -1,0 +1,51 @@
+{
+  "id": "journal-of-development-economics-2026-12-07",
+  "journal": "Journal of Development Economics",
+  "volume": "186",
+  "issue": "",
+  "date": "2026-12-07",
+  "coverImage": {
+    "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-12-07-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "把研究結果還給受試者，會換來更多支持嗎？一場越南田野實驗的慷慨效應與隱形代價",
+      "en": "Does Sharing Lead to Caring? The Generosity Effect and Hidden Costs of Returning Research to Participants"
+    },
+    "summary": {
+      "zh": "【總結】在經濟學與社會科學研究中，學者們頻繁走入基層社區收集海量數據，卻極少將研究成果回饋給付出時間的受訪者。這項發表於《發展經濟學期刊》（Journal of Development Economics）的前沿田野實驗打破了這種單向索取模式。研究團隊在越南胡志明市追蹤了1,700多個家庭，探討「將研究結果回饋給受訪者」是否能轉化為大眾對未來科學研究與公共政策的實質支持。實驗發現，向家長回饋研究成果——特別是包含孩子健康與營養數據的個人化報告——大幅提升了真實金錢捐贈意願、調查配合度以及對公共營養政策的支持。然而，這種「知識共享」並非毫無代價：研究揭示了一種效率與質量的權衡，個人化資訊同時放大了受試者的社會期許偏誤，且在傳遞不良健康訊息時可能引發資訊迴避。\n\n【研究問題】長期以來，發展經濟學的田野調查面臨著嚴峻的倫理與實踐兩難。受訪家戶耗費時間配合訪談、提供隱私，卻往往在問卷填完後被遺忘於象牙塔之外，研究成果極少下沉至社區。這種「資料開採」式的互動不僅引發研究倫理爭議，也可能逐漸侵蝕大眾對科學研究的信任。究竟向受試者回饋研究發現能否激發大眾對科學的「互惠」與慷慨？一般性的宏觀研究發現與針對個人的精準反饋，效果有何差異？這種做法是否會引發受試者迎合研究者的社會期許效應（Demand Effects）？過去文獻多停留在質性訪談或無誘因的意向調查，缺乏真實利益掛鉤的因果實證。\n\n【研究方法】研究團隊在胡志明市6所小學展開精巧的隨機對照試驗（RCT），將1,763名學童家長隨機分為三組：積極控制組（僅接收常規的公共健康衛教資訊）、一般發現組（接收科學文獻與基線普查的宏觀營養發現），以及個人化發現組（除宏觀數據外，額外收到針對其子女身高、體重BMI、飲食及運動對比專家標準的客製化報告）。所有資訊均透過線上工作坊、影片與實體手冊發放。一個月後，研究團隊設計了具真實金錢誘因的捐款任務，給予家長20萬越南盾（相當於當地都會區日薪的65%），測試其自願捐贈給非關聯機構以支持「未來研究」與「大眾成果傳播」的具體金額，並追蹤催繳問卷的次數、對政策的支持度及一年後的長期留存效應。\n\n【結果】短期內，回饋研究成果展現了顯著的「慷慨效應」。相較於控制組平均約3萬越南盾的捐款，一般發現組對未來研究的捐款增加了約21%（約6,426越南盾），而個人化發現組的增幅更高達55%（約16,772越南盾），對成果傳播的捐款亦呈現同等躍升；同時，個人化反饋使需要多次催促填表才能收回問卷的比例暴跌38個百分點，大幅降低了資料蒐集成本，並增強了家長對含糖飲料稅等政策的支持。這種激勵在一整年後仍具微弱但顯著的殘留效應。然而，研究亦敲響了方法學警鐘：個人化反饋引發的捐款激增，在高度在意社會評價的家長中擴大了整整一倍，顯示出強烈的迎合偏誤；而當個人化報告揭示孩子體重不健康的「壞消息」時，家長的捐款熱情則顯著冷卻。這表明科學成果的回饋必須在提升受試者參與感與維持數據客觀真實性之間拿捏微妙平衡。",
+      "en": "**Summary:** Economists and social scientists routinely extract time and personal data from households across the globe, yet they rarely share the resulting knowledge with those who made the research possible. A groundbreaking field experiment published in the *Journal of Development Economics* directly challenges this extractive model. Tracking over 1,700 families in Ho Chi Minh City, Vietnam, the researchers investigated whether returning survey findings alters participants' willingness to support future scientific inquiry and related public policy. The study reveals a powerful \"generosity effect\": returning research findings—particularly in the form of personalized reports on child nutrition and growth—substantially boosted real-stakes monetary donations to science, increased survey compliance, and reinforced public health policy support. Crucially, however, the authors uncover a fundamental efficiency-quality trade-off: personalized feedback activates social-desirability biases and backfires when delivering unfavorable news.\n\n**Problem:** While field experiments in low- and middle-income nations have proliferated over the past two decades, researchers seldom close the loop with local communities. Dissemination beyond academic journals is frequently dismissed as too costly or logistically prohibitive. This dynamic poses profound ethical concerns regarding non-financial compensation and risks fraying public trust in empirical science. Prior literature had primarily examined dissemination preferences through descriptive surveys or small-scale qualitative work, leaving critical questions unanswered: Does returning scientific findings truly change subsequent civic behavior and engagement with research? Does granular personalization create genuine reciprocity, or does it merely introduce experimenter demand effects that compromise scientific data quality?\n\n**Approach:** The authors conducted a randomized controlled trial across six primary schools in urban Vietnam. Parents were randomly allocated to one of three arms: an active control group receiving standard government nutrition brochures; a general findings group receiving published academic literature and aggregate survey baselines; and a personalized findings group receiving tailored scorecards comparing their child’s BMI, diet, and physical activity against expert thresholds. Approximately one month later, participants completed an incentivized decision task where they could donate portions of a 200,000 VND endowment (about 65% of an urban daily wage) toward two unaffiliated causes: funding future research and disseminating scientific findings to the public. The team also tracked administrative data collection effort, public policy attitudes, and sustained behavioral impacts after twelve months.\n\n**Results:** The findings demonstrate that sharing research generates substantial short-term goodwill. Relative to the control group's baseline donations of roughly 30,000 VND, parents receiving general findings increased their donations by over 6,400 VND (a 21% increase), while those receiving personalized reports increased donations by over 16,700 VND (a 55% surge). Personalization also reduced the need for repeated contact attempts to secure survey completion by 38 percentage points and fostered greater endorsement of public health interventions, such as soda taxes. Modest donation premiums persisted even after one year. However, this scientific goodwill comes with significant caveats. The generosity boost was twice as pronounced among parents with high baseline social-desirability scores, pointing to experimenter demand or social-image motives. Furthermore, parents receiving \"bad news\" (confirming their child was underweight or overweight) displayed significantly muted generosity. Returning data thus enhances recruitment efficiency, but researchers must navigate the risk of systematic response bias."
+    },
+    "keyArticle": {
+      "title": "Does sharing lead to caring? The generosity effect of returning research results to participants",
+      "authors": [
+        "Duong Tien Ha My",
+        "Thi Tam Hien Nguyen",
+        "Pham Khanh Nam",
+        "Brandon J. Restrepo",
+        "Matthias Rieger"
+      ],
+      "doi": "10.1016/j.jdeveco.2026.103984",
+      "pages": "103984"
+    },
+    "images": [
+      {
+        "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-12-07-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.jdeveco.2026.103984",
+      "doi": "https://doi.org/10.1016/j.jdeveco.2026.103984"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-29T02:44:32.410618+00:00",
+    "source": "openalex"
+  }
+}

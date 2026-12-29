@@ -1,0 +1,63 @@
+{
+  "id": "science-2026-12-24-02",
+  "journal": "Science",
+  "volume": "394",
+  "issue": "6831",
+  "date": "2026-12-24",
+  "coverImage": {
+    "url": "data/images/science/science-2026-12-24-02-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "像造骨一樣精準：AI從頭設計蛋白質「奈米模具」，首次實現磷酸鈣晶體的空間局限礦化",
+      "en": "Sculpting Living Stone: AI-Designed Proteins Cage and Guide Calcium Phosphate into Bone-Like Crystals"
+    },
+    "summary": {
+      "zh": "【總結】脊椎動物的骨骼與牙齒生長，是自然界最精妙的生物礦化工程：無序的無機鈣磷離子如何在膠原基質中精準排列成高強度的羥基磷灰石（HAp）晶體，長久以來一直是分子生物學的黑箱。由諾貝爾化學獎得主 David Baker 團隊主導的最新研究，發表於頂尖期刊《Science》，首次運用生成式 AI 與蛋白質從頭設計技術，打造出能精確「模板化」並「空間局限」磷酸鈣生長的全新蛋白質組裝體。研究人員設計出在亞埃級精度上與 HAp 晶格完全互補的奈米環、一維奈米管及二維晶格，不僅將無機晶體牢牢鎖在奈米級孔腔內生長，更揭示了蛋白質界面主動驅動礦物相變的分子機制，並在人類幹細胞牙齒類器官中成功誘導仿生琺瑯質沉積，為下一代骨牙再生醫學與先進生物雜化材料開闢了嶄新航道。\n\n【研究問題】天然骨骼由微觀的磷酸鈣結晶與有機膠原蛋白交織而成，非膠原蛋白在調控礦物晶核形成與生長方向中扮演關鍵角色。然而，細胞外基質極其複雜，科學界始終難以在分子尺度解構蛋白質如何同時控制晶體生長的晶面方向、空間尺寸與相變歷程。過去的研究多依賴天然胜肽、DNA 奈米結構或合成高分子聚合物來模擬礦化，但這些系統大多僅透過表面靜電吸引引發無秩序的廣泛析出；材料界始終無法在特定的生物大分子組裝體內部實現「受限礦化（confined mineralization）」，導致晶體往往無限制蔓延生長，無法重現天然骨骼與牙齒內部奈米複合材料所具備的極致力學強韌度。\n\n【研究方法】研究團隊直接鎖定 HAp 最穩定的 {010} 晶面作為化學與幾何模板，計算出該晶面上鈣離子在晶格中的特定間距（c 軸方向約 6.88 Å、a/b 軸方向約 9.42 Å）。接著，他們利用深層學習模型 RFdiffusion2 與 LigandMPNN，在蛋白質骨架上以極高精度排布天冬氨酸（Asp）與穀氨酸（Glu）側鏈的羧基，精準模仿天然磷酸根對鈣離子的配位幾何構型。研究團隊首先構建出具備 C3 旋轉對稱性的環狀寡聚體（HAp1_C3），隨後層級化地擴展成 D3 寡聚體、具有 10–25 Å 前驅物擴散孔道的一維奈米管（HAp1_Nt），以及二維奈米陣列（HAp1_Ar）。團隊結合解析度達 3.08 Å 的冷凍電鏡（cryo-EM）、高解析穿透式電鏡（HRTEM）、原位液相原子力顯微鏡（LP-AFM）及時間解析紅外光譜（ATR-FTIR），細緻追蹤了從無定形磷酸鈣（ACP）經透鈣磷石（DCPD）轉變為成熟 HAp 的動態結晶動力學，並將其置入人類誘導多能幹細胞（hiPSC）衍生的牙釉質類器官中評估生物活性。\n\n【結果】冷凍電鏡結構證實，合成出的 HAp1_Nt 奈米管與計算設計模型的碳骨架偏差僅約 1.1 Å，內部完美排列著四組羧基配位點。在聚天冬氨酸穩定的無定形前驅體（pAsp-ACP）輔助下，奈米管成功實現管腔內礦化（intrafibrillar mineralization），將約 3.5 nm 的 HAp 奈米晶體嚴格束縛於內部通道中；時間解析光譜顯示，原初設計的配位界面主動加速了前驅物自無定形 ACP 經由 DCPD 中間相脫水結晶成 HAp 的進程，而若將關鍵羧基突變為不帶電殘基，礦化不僅停滯於磷酸三鈣相，亦完全喪失內部局限生長的能力。力學測試顯示，管腔內結晶使奈米管的楊氏模量自 5.1 MPa 驟增至 16.8 MPa，韌度提升逾 3 倍。更關鍵的是，在牙釉質類器官實驗中，HAp1_Nt 能在不擾動組織結構的前提下，特異性地引導微米級礦物沉積於成釉細胞頂端管腔表面（p < 0.0001），精確再現了天然牙齒發育過程中的琺瑯質沉積幾何構型。",
+      "en": "**Summary:** In the architecture of living organisms, the seamless integration of soft organic matrices with rigid inorganic minerals—epitomized by the formation of bone and dental enamel—represents one of nature's greatest manufacturing achievements. In a study published in *Science*, a team led by David Baker demonstrated that de novo computationally designed proteins can both template and geometrically confine the mineralization of hydroxyapatite (HAp), the primary crystalline component of the vertebrate skeleton. By training deep-learning architectures to build synthetic protein complexes matching specific crystal facets with atomic precision, the researchers constructed hierarchical rings, hollow nanotubes, and 2D arrays that govern exactly where, how, and into which crystallographic phase calcium phosphate matures. This advance directly unites atomic-level de novo protein design with bulk hybrid materials fabrication, even orchestrating targeted, biomimetic enamel mineral deposition in human stem cell-derived dental organoids.\n\n**Problem:** Biological bone formation requires the controlled crystallization of calcium phosphate inside a dense scaffold of collagen fibrils, a process governed in vivo by non-collagenous proteins that direct mineral nucleation and phase progression. Unraveling the exact molecular choreography of this phenomenon has proven exceedingly difficult because native extracellular matrices are structurally heterogeneous and biochemically opaque. Previous synthetic efforts using charged peptides, DNA origami, or synthetic polymers established that electrostatic charges could spur mineral nucleation on open surfaces; however, they consistently failed to achieve confined crystal growth within specific nanoscale macromolecular cavities. Consequently, mineral growth invariably spilled outward into unconstrained, amorphous aggregates, failing to emulate the ordered nanoscale reinforcement that gives natural skeletal tissues their remarkable toughness.\n\n**Approach:** The team cracked this long-standing biomineralization challenge by designing proteins from scratch to match the atomic lattice of HAp. Focusing on the calcium-rich {010} crystal facet—where calcium ions repeat at 6.88 Å along the c-axis and 9.42 Å along the perpendicular axes—they deployed deep-learning tools (RFdiffusion2, LigandMPNN, and ProteinMPNN) to place aspartate and glutamate carboxylate sidechains into coordinates that mirror the native phosphate coordination spheres. These binding motifs were packaged into a C3-symmetric ring, which was systematically scaled up into D3 oligomers, extended 1D nanotubes (HAp1_Nt) possessing engineered 10–25 Å diffusion pores, and expansive 2D protein arrays (HAp1_Ar). The structural fidelity was validated via a 3.08 Å cryo-EM map, while liquid-phase atomic force microscopy (LP-AFM), high-resolution TEM, and time-resolved ATR-FTIR tracked the structural and phase metamorphosis of calcium phosphate precursors. Finally, HAp1_Nt was integrated into human induced pluripotent stem cell (hiPSC)-derived dental organoids to evaluate its capacity to steer tissue-level mineralization.\n\n**Results:** Cryo-EM analysis demonstrated that HAp1_Nt folded with atomic fidelity, displaying a backbone RMSD of only 1.1 Å relative to the computational blueprint. When supplied with polymer-induced liquid-phase amorphous calcium phosphate (pAsp-ACP) precursors, the nanotubes executed strict intrafibrillar mineralization: ~3.5 nm HAp nanocrystals were selectively grown and sealed inside the nanotube lumens. Time-course ATR-FTIR revealed a progressive transformation from amorphous precursor clusters (1 hour) into dicalcium phosphate dihydrate (brushite, 3 hours) and ultimately into highly ordered, crystalline HAp (24 hours). Crucially, knockout mutations converting carboxylates to neutral asparagine stalled this evolution at β-tricalcium phosphate and abolished spatial confinement, demonstrating that the computational interface actively drives the final phase conversion. Liquid-phase AFM showed that luminal mineralization increased the nanotubes' Young's modulus from 5.1 MPa to 16.8 MPa—a more than threefold stiffening. In stem cell-derived dental organoids, the designer nanotubes specifically stimulated mineral deposition at the apical ameloblast lumen boundaries (p < 0.0001), faithfully capturing the biological secretion and mineralization geometry of natural tooth enamel development."
+    },
+    "keyArticle": {
+      "title": "Templating and confining calcium phosphate mineralization within designed protein assemblies",
+      "authors": [
+        "Le Tracy Yu",
+        "Xinqi Li",
+        "Harley Pyles",
+        "Anjali P. Patni",
+        "Andrew J. Borst",
+        "Neville P. Bethel",
+        "Paul S. Kwon",
+        "Connor Weidle",
+        "Ryan D. Kibler",
+        "Kenneth D. Carr",
+        "Yulai Liu",
+        "Dongsheng Li",
+        "Stanislav Moroz",
+        "Hannele Ruohola‐Baker",
+        "Shuai Zhang",
+        "James J. DeYoreo",
+        "David A. Baker"
+      ],
+      "doi": "10.1126/science.aef2946",
+      "pages": "eaef2946"
+    },
+    "images": [
+      {
+        "url": "data/images/science/science-2026-12-24-02-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1126/science.aef2946",
+      "doi": "https://doi.org/10.1126/science.aef2946"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2026-12-29T02:12:44.867176+00:00",
+    "source": "openalex"
+  }
+}
