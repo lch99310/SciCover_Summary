@@ -1,0 +1,79 @@
+{
+  "id": "cell-2026-11-02",
+  "journal": "Cell",
+  "volume": "189",
+  "issue": "26",
+  "date": "2026-11-02",
+  "coverImage": {
+    "url": "data/images/cell/cell-2026-11-02-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "鎖定「不死殭屍細胞」的脂肪酸引信：DGLA 如何透過鐵死亡精準逆轉衰老？",
+      "en": "A Fatty Acid Trigger for Cellular Demise: How DGLA Unlocks Ferroptosis to Purge Senescent Cells"
+    },
+    "summary": {
+      "zh": "【總結】\n衰老細胞（俗稱「殭屍細胞」）雖然停止分裂，卻會持續釋放有害的發炎因子（SASP），是誘發組織退化、器官纖維化與多種老年疾病的核心元凶。這項發表於頂級期刊《Cell》的研究揭示了一項出人意料的細胞命運開關：衰老細胞為了逃避死亡並維持生存，巧妙地重塑了自身的脂肪酸代謝。研究團隊發現，衰老細胞在大量吞入多元不飽和脂肪酸（PUFA）的同時，會刻意透過代謝酵素將中間產物「雙高-γ-亞麻酸」（DGLA）迅速消耗，壓低其在細胞膜上的含量。一旦人為回補 DGLA，便會直接引爆細胞內部的「鐵死亡」（Ferroptosis）連鎖反應，極具專一性地毒殺衰老細胞。在老年小鼠實驗中，口服 DGLA 成功清除了體內的衰老細胞、逆轉了肝臟纖維化並大幅改善器官機能，展現出以天然脂肪酸作為新型抗衰老（senolytic）藥物的巨大潛力。\n\n【研究問題】\n當人體細胞遭遇嚴重 DNA 損傷、致癌基因活化或粒線體功能障礙時，命運往往走向兩條截然不同的岔路：一種是走向細胞膜劇烈過氧化並破裂的「鐵死亡」；另一種則是頑固存活、長期滯留組織內的「細胞衰老」。令人困惑的是，衰老細胞內部本就充滿了大量游離鐵離子、高度表現脂質過氧化酵素，且伴隨低度脂質過氧化——從各種特徵來看，它們早已站在鐵死亡的懸崖邊緣，但為何卻能奇蹟般地存活數年之久？科學界過去始終未能解開細胞在「衰老」與「鐵死亡」十字路口的命運決策機制。搞清楚衰老細胞如何維持這種微妙的生存平衡，是找到精準清除這些致病細胞、實現延年益壽的關鍵缺口。\n\n【研究方法】\n研究團隊運用氣相層析（GC）與超高解析度質譜儀（FIA/UHPLC-QTOF-MS），深入分析了經游離輻射、致癌突變（RasV12）、端粒極限及藥物誘導的各類衰老細胞之膜脂質組學。為了拆解調控關鍵，研究人員聚焦於 Δ6-去飽和酶（FADS2）與 Δ5-去飽和酶（FADS1）的代謝通量，並藉由 shRNA 基因靜默脂肪酸轉運蛋白 CD36、利用 CRISPR 敲除鐵死亡重要基因 ACSL4 與 ALOX15，搭配多種細胞死亡路徑抑制劑（如 Ferrostatin-1、鐵螯合劑等）鎖定殺傷機制。在動物體內實驗中，團隊給予相當於人類古稀之年（22 至 24 個月大）的小鼠為期 5 天的口服 DGLA 乙酯處理，運用 p16-3MR 活體冷光成像與切片病理學評估衰老清除效果；最後，研究納入芬蘭大型人類肥胖世代（KOBS），分析人類脂肪組織的 FADS1 基因型（rs174547）與衰老標記的關聯。\n\n【結果】\n實驗證實，衰老細胞大幅提升 CD36 表現以大量吸收脂肪酸，但同時顯著上調 FADS1 相對 FADS2 的活性比率，將具致命潛力的 DGLA 迅速轉化為花生四烯酸，從而逃脫鐵死亡。當研究者外源性給予 200 μM DGLA 時，衰老細胞的保護傘被瞬間瓦解，DGLA 在 ALOX15 的氧化催化下誘發猛烈的脂質過氧化，選擇性消滅衰老細胞，而正常細胞則毫髮無傷。在活體小鼠中，短期口服 DGLA 顯著清除了內臟脂肪與肝臟中的衰老細胞，使衰老標記（p16、p21）與發炎 SASP 表現量銳減；小鼠脂肪中的發炎性冠狀結構顯著減少，肝臟纖維化與血清轉氨酶（AST）指標明顯改善，腎功能指標（血尿素氮）亦大幅好轉，其抗發炎療效甚至超越了經典臨床抗衰老候選藥物 ABT-263。最後，人類肥胖數據也證實，體內 FADS1 活性較低（即 DGLA 自主轉化率較慢、體內 DGLA 相對較高）的個體，其脂肪組織的衰老程度顯著較輕，印證了該脂質代謝調控在人體抗衰老機制中的普遍性。",
+      "en": "**Summary:** When cells suffer relentless stress or genomic damage, they often enter senescence—a permanent state of proliferative arrest wherein they refuse to die and instead secrete a toxic milieu of proinflammatory molecules known as the SASP, driving age-related tissue decay. In a compelling study published in *Cell*, Kuehnemann and colleagues reveal a fundamental metabolic gatekeeper that controls the survival of these damaged cells. Senescent cells actively reshape their lipidome, importing large volumes of polyunsaturated fatty acids (PUFAs) while deliberately depleting an intermediate species called dihomo-gamma-linolenic acid (DGLA, 20:3 ω-6) by accelerating its conversion into downstream metabolites. Supplying exogenous DGLA decisively breaches this survival adaptation, selectively driving senescent cells into ferroptosis—an iron-dependent, lipid-peroxidative form of cell death. Remarkably, oral DGLA supplementation cleared senescent cells in aged mice, reversed hepatic fibrosis, and restored tissue function, illuminating an entirely novel, nutrient-derived senolytic paradigm.\n\n**Problem:** At the crossroads of severe cellular stress, cells confront divergent fates: they can undergo lytic destruction through ferroptosis or survive indefinitely as non-dividing senescent cells. Paradoxically, senescent cells already possess the hallmark precursors of ferroptosis, including elevated pools of labile iron, heightened lipoxygenase expression, and persistent low-level lipid peroxidation. Yet, despite essentially balancing on the edge of ferroptotic collapse, senescent cells persist and accumulate across aging tissues. What molecular brake prevents these vulnerable cells from crossing the threshold into ferroptotic death? Unraveling this survival mechanism addresses a critical gap in cell biology and holds immense translational value, as pinpointing metabolic weaknesses that selectively kill senescent cells could unlock safer, highly targeted senolytic therapies for chronic aging diseases.\n\n**Approach:** The investigators deployed mass spectrometry and gas chromatography to dissect the membrane lipid profiles of fibroblasts and stromal cells across multiple senescence modalities (ionizing radiation, mitochondrial dysfunction, oncogenic Ras, and replicative exhaustion). They tracked desaturase kinetics, focusing on the ratio between delta-5-desaturase (FADS1) and delta-6-desaturase (FADS2). To isolate the cytotoxic pathway, the team used cell death inhibitors (such as ferrostatin-1, liproxstatin-1, and iron chelators) alongside genetic manipulations targeting the fatty acid translocase CD36, the acyl-CoA synthetase ACSL4, and lipoxygenases (ALOX15). Translating to mammals, aged mice (22–24 months old) and p16-3MR bioluminescent reporter mice were treated orally with DGLA ethyl ester for five days, followed by comprehensive histopathological, functional, and SASP transcriptomic analyses. Finally, the authors examined subcutaneous adipose biopsies and genetic data (rs174547 variant in FADS1) from the human Kuopio Obesity Surgery (KOBS) cohort.\n\n**Results:** The study demonstrated that senescent cells dramatically elevate CD36-mediated fatty acid import and preferentially upregulate FADS1 over FADS2, effectively draining intracellular DGLA to evade ferroptotic execution. Re-administering DGLA (200 μM) overloaded membrane phospholipids with 3-double-bond PUFAs, triggering rapid ALOX15- and ACSL4-dependent ferroptosis while sparing non-senescent controls. In geriatric mice, oral DGLA administration selectively purged senescent cells from adipose, liver, and kidney tissues. This clearance lowered classic senescence hallmarks (p16, p21, p15) and SASP transcripts, reduced adipose inflammatory crown-like structures, reduced hepatic fibrosis and circulating liver enzymes (AST), and enhanced renal filtration (reducing blood urea). Notably, DGLA outperformed the established senolytic ABT-263 in subduing the SASP. Crucially, human cohort data mirrored these findings: obese individuals carrying FADS1 loss-of-function variants with lower DGLA desaturation exhibited markedly lower adipose senescence, confirming that DGLA metabolism directly governs the senescence-ferroptosis equilibrium across species."
+    },
+    "keyArticle": {
+      "title": "Fatty acid desaturation controls cellular fate decisions between senescence and ferroptosis",
+      "authors": [
+        "Chisaka Kuehnemann",
+        "Samantha T. Jezak",
+        "Bronwyn A. Mogck",
+        "Niharika Kura",
+        "Rushmeen Tariq",
+        "Yuheng Che",
+        "Maija Vaittinen",
+        "Ioannis Siokas",
+        "Sharvari Deshpande",
+        "Carlyn Guthrie",
+        "Xuejuan Tan",
+        "Eliézer Aïmontché",
+        "Aleksandra Aljakna Kahn",
+        "Peter Reifsnyder",
+        "Gung Lee",
+        "Amene Majidipur",
+        "A. H. Kung",
+        "QiaoLing Wang",
+        "Diana Jurk",
+        "Tong Zheng",
+        "Andrew S. Greenberg",
+        "Xiang-Dong Wang",
+        "Koji Kitazawa",
+        "Gregory Dolnikowsi",
+        "Yong Cheng",
+        "Nirupa Rachel Matthan",
+        "Arvind Ramanthan",
+        "Jennifer Lee",
+        "Daniel Roh",
+        "Howard H. Chen",
+        "Jussi Pihlajamäki",
+        "Ron Korstanje",
+        "Christopher D. Wiley"
+      ],
+      "doi": "10.1016/j.cell.2026.09.036",
+      "pages": "8417-8432.e9"
+    },
+    "images": [
+      {
+        "url": "data/images/cell/cell-2026-11-02-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.cell.2026.09.036",
+      "doi": "https://doi.org/10.1016/j.cell.2026.09.036"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2027-01-02T00:43:58.608229+00:00",
+    "source": "openalex"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "journal-of-development-economics-2026-12-24",
+  "journal": "Journal of Development Economics",
+  "volume": "186",
+  "issue": "",
+  "date": "2026-12-24",
+  "coverImage": {
+    "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-12-24-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "賦權的內部覺醒：巴基斯坦全女性基層組織如何重塑女性領袖的政治想像",
+      "en": "The Power Within: How Female Leadership in Rural Pakistan Reshapes Political Agency"
+    },
+    "summary": {
+      "zh": "【總結】本研究深入巴基斯坦極度保守的農村地區，透過一項全女性「社區驅動發展」（CDD）項目的隨機對照試驗，揭示了擔任基層領袖對女性自身的深遠轉變。過去的發展經濟學多關注女性領袖能為「選民」或「社群」帶來什麼好處，卻極少檢視領導職位對「領袖本人」的心理與地位產生何種實質重塑。研究發現，擔任基層組織的民選領袖，讓農村婦女對自身公民與政治權利的認同感躍升了0.57個標準差，顯著提升她們對女性參政、自主投票與表達公共訴求的正當性信念。然而，這項賦權效應目前主要停留在「內在認知」的覺醒，尚未能突破家庭與社會父權結構的重重關卡，轉化為外在的家庭話語權或具體政治行動。\n\n【研究問題】在諸如巴基斯坦等性別規範嚴苛的發展中國家，傳統的社區發展項目常將女性置於男女混合的組織中。在男性主導的公共審議下，婦女往往迫於社會壓力保持沉默或附和，難以獲得實質賦權。更關鍵的盲點在於，學界以往多評估女性配額對公共品分配的影響，或者僅關注組織普通成員的福利，甚少探討「擔任領袖」本身對女性的因果衝擊。要釐清這一點極為困難，因為誰能成為領袖通常受到個人能力、財富等內生特質干擾，傳統研究難以在對照組中找到完美的參照對象。\n\n【研究方法】研究團隊利用歐洲聯盟資助的 SUCCESS 計畫，在信德省坦多阿拉亞爾縣的23個村級組織（涵蓋148個聚落、2,298戶家庭）中展開隨機分階推進實驗（Staggered Rollout）。該計畫構建了由基層婦女自主選舉、全女性參與的三級治理體系。實驗巧妙之處在於，對照組在完成中期調查後才啟動計畫，研究者因此能在控制組中精準識別出「未來的女性領袖」，並將「當前在任領袖」與「未來同職位領袖」進行對比，化解了領導者自我篩選的內生性偏誤。研究團隊結合了傾向評分匹配、逆概率加權與野集群自助法（Wild Cluster Bootstrap），並追蹤至期末調查以驗證效果的收斂性。\n\n【結果】中期評估顯示，擔任領袖使婦女的公民參與認知指數顯著提高0.57個標準差。具體而言，在任領袖認為女性「有權參選」的比例高出23個百分點、「可討論政治」高出18個百分點、「應當投票」高出23個百分點、「能自主選擇候選人」高出26個百分點，且主張女性「應公開表達公共品訴求」的比例更高出30個百分點；當對照組隨後推行計畫時，兩組領袖的認知水準迅速齊平，證實效應源於領導角色的歷練而非固有特質。然而，研究並未發現家庭內部決策權、經濟資產、社會信任或實際公民參與行動出現顯著飛躍。這表明賦權是一場非線性的長跑：賦予職位能迅速喚醒女性的「內在能動性」，但在缺乏男性參與和深層制度變革的外部環境下，內在覺醒仍受制於門禁森嚴的社會機會結構。",
+      "en": "**Summary:** In patriarchal contexts where women are systematically sidelined from public deliberation, can elevating rural women to formal leadership roles transform their sense of citizenship? Evaluating the SUCCESS program—a women-only community-driven development (CDD) initiative in rural Sindh, Pakistan—this study breaks new ground by examining the causal impact of holding office on the leaders themselves, rather than on their constituents. Using an innovative staggered randomized controlled trial, the authors find that serving as an elected leader increases women's perceptions of their civic and political legitimacy by a massive 0.57 standard deviations. While leadership profoundly alters subjective norms regarding women's rightful place in the political sphere, it leaves intra-household bargaining power and observed civic behaviors unchanged, highlighting both the power and the boundaries of institutional role-creation.\n\n**Problem:** Most participatory development programs place women into mixed-gender bodies where entrenched patriarchal norms and informal male gatekeeping render female participation tokenistic. Even when women attend meetings, social sanctions often compel strategic deference and silence. Furthermore, existing literature primarily asks what female leaders do for others—such as altering local public goods or inspiring younger girls—leaving a critical empirical void regarding how the rigorous demands of office affect the women who lead. Causal identification has long been stymied by selection bias: leaders possess unobserved drive, charisma, or social status that standard cross-sectional comparisons cannot disentangle from the experience of leadership itself.\n\n**Approach:** The authors evaluated a three-tiered, all-female governance architecture implemented across 23 village organization clusters (spanning 148 settlements and 2,298 households) in Pakistan. To resolve the identification dilemma, the study exploited a staggered rollout design: early-treatment villages launched immediately, while control villages received the identical program after the midline survey. Crucially, this allowed the researchers to observe endogenous leadership selection in both treatment arms and directly benchmark early female leaders against their counterparts in the control group who were slated to hold the exact same leadership positions later. Impacts were estimated using inverse-covariance-weighted indices, extensive poverty score adjustments, nearest-neighbor matching, and wild cluster bootstrapping.\n\n**Results:** Midline results demonstrate that leadership experience substantially expands women's internal political agency. Compared to future leaders, early leaders were 23 percentage points more likely to deem it appropriate for women to contest elections, 18 percentage points more likely to endorse discussing politics, 23 percentage points more likely to support voting, 26 percentage points more likely to advocate voting for their own preferred candidate, and 30 percentage points more likely to favor voicing demands for public goods. By endline, after control villages received the program, control leaders fully caught up to treatment levels, confirming that effects attach to the institutional role rather than pre-existing selection. However, the intervention generated no significant effects on intra-household decision-making, asset accumulation, or observed civic actions. The authors conclude that while creating leadership positions effectively cultivates the \"power within,\" transforming that internal awakening into external agency requires simultaneously reshaping the external opportunity structures maintained by male gatekeepers."
+    },
+    "keyArticle": {
+      "title": "Women leaders in community-driven development: Experimental evidence from Pakistan",
+      "authors": [
+        "Andreas Landmann",
+        "Muhammad Karim",
+        "Waqar Ahmed Wadho",
+        "Fazal Ali Khan"
+      ],
+      "doi": "10.1016/j.jdeveco.2026.103995",
+      "pages": "103995"
+    },
+    "images": [
+      {
+        "url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-12-24-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1016/j.jdeveco.2026.103995",
+      "doi": "https://doi.org/10.1016/j.jdeveco.2026.103995",
+      "preprint": "https://doi.org/10.2139/ssrn.5363589"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2027-01-02T00:55:47.843840+00:00",
+    "source": "openalex"
+  }
+}

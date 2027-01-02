@@ -1,0 +1,40 @@
+{
+  "id": "american-sociological-review-2026-12-09-02",
+  "journal": "American Sociological Review",
+  "volume": "91",
+  "issue": "6",
+  "date": "2026-12-09",
+  "coverImage": {
+    "url": "",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "當未來的氣候撞上統計的邊界：我們如何描摹明天？",
+      "en": "Mapping Tomorrow's Climate: The Fragile Art of Sociological Forecasting"
+    },
+    "summary": {
+      "zh": "氣候變遷不僅是冰川融化與碳排數據的物理過程，更是人類社會如何感知、預期並佈局「未來」的心理與文化地圖。然而，當社會學家試圖將這種交織的期待量化為模型時，往往會撞上經驗資料的邊界。阿爾瓦雷斯-本胡梅亞（Amalia Álvarez-Benjumea）與森德羅伊（Ioana Sendroiu）在回應奧斯普格與布呂德爾（Auspurg & Brüderl）的方法論質疑時，掀開了一場關於「社會學如何丈量未來」的深刻辯論。\n\n爭論的核心聚焦於統計學中的「正值假設」（positivity assumption）——即在模型估計交互作用時，某些極端的數據角落是否擁有足夠的樣本支撐。批評者指出模型在稀疏數據區域的推論脆弱性，但兩位作者強調，這僅涉及原論文中枝節性的四句話，核心論點依然穩固。更關鍵的啟示在於：面對氣候危機這種前所未有的生存威脅，人類對未來的想像往往是高度斷裂且非線性的。當定量模型試圖捕捉這些交纏的期待時，極端情境的資料匱乏本身，正是社會現實與認知盲點的投射。\n\n這場交鋒超越了單純的計量經濟學技術細節，觸及了社會科學如何概念化「氣候未來性」（climate futurity）的本質難題。作者呼籲，研究者在擁抱嚴謹統計規範的同時，不能因追求完美的模型假定而窄化了想像力。在氣候地圖尚未定型的時代，社會學真正的任務，是在數據邊界與不可預知的未來之間，建立更具彈性且富有洞察力的對話架構。",
+      "en": "How societies anticipate climate change is rarely a matter of linear extrapolation; it is an intricate web of cultural anxieties, institutional commitments, and contested horizons. In their reply to methodological critiques by Auspurg and Brüderl, sociologists Amalia Álvarez-Benjumea and Ioana Sendroiu defend their exploration of how people construct temporal maps of the climate crisis. While welcoming heightened scrutiny around methodological axioms—specifically the 'positivity assumption,' which demands sufficient empirical coverage across all observational combinations—the authors argue that technical disputes over sparse data corners must not overshadow the broader conceptual challenge: modeling climate futurity itself.\n\nThe methodological debate centers on interpreting complex interactions within thinly populated segments of empirical datasets. Yet, as Álvarez-Benjumea and Sendroiu demonstrate, narrowing the sociological gaze to statistical friction risks missing the substantive reality of climate expectations. Human perceptions of existential threats naturally produce uneven, fragmented distributions of belief, where extreme scenarios defy tidy probabilistic modeling. The challenge is not merely avoiding econometric pitfalls, but recognizing that gaps in empirical space reflect the genuinely unprecedented nature of our ecological predicament.\n\nUltimately, this exchange illuminates the delicate equilibrium modern social science must maintain between analytical rigor and theoretical ambition. As climate change reshapes political and social realities, researchers must develop frameworks capable of grasping how collective expectations are forged under conditions of radical uncertainty. Navigating the statistical limits of empirical modeling is essential, but the deeper imperative is to expand sociology's toolkit for envisioning a rapidly transforming world."
+    },
+    "keyArticle": {
+      "title": "Entangled Expectations in Temporal Maps of Climate Change",
+      "authors": [
+        "Amalia Álvarez-Benjumea",
+        "Ioana Sendroiu"
+      ],
+      "doi": "10.1177/00031224261501373",
+      "pages": "1080-1089"
+    },
+    "images": [],
+    "links": {
+      "official": "https://doi.org/10.1177/00031224261501373",
+      "doi": "https://doi.org/10.1177/00031224261501373"
+    }
+  },
+  "_meta": {
+    "summary_mode": "abstract-only",
+    "created_at": "2027-01-02T00:48:16.954193+00:00",
+    "source": "openalex"
+  }
+}

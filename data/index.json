@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-29T02:44:32.494423+00:00",
+  "lastUpdated": "2027-01-02T00:55:47.927447+00:00",
   "articles": [
+    {
+      "id": "journal-of-development-economics-2026-12-24",
+      "journal": "Journal of Development Economics",
+      "date": "2026-12-24",
+      "path": "articles/2026/12/journal-of-development-economics-2026-12-24.json",
+      "title_zh": "賦權的內部覺醒：巴基斯坦全女性基層組織如何重塑女性領袖的政治想像",
+      "title_en": "The Power Within: How Female Leadership in Rural Pakistan Reshapes Political Agency",
+      "cover_url": "data/images/journal-of-development-economics/journal-of-development-economics-2026-12-24-cover.jpg"
+    },
     {
       "id": "science-2026-12-24-02",
       "journal": "Science",
@@ -9,6 +18,15 @@
       "title_zh": "像造骨一樣精準：AI從頭設計蛋白質「奈米模具」，首次實現磷酸鈣晶體的空間局限礦化",
       "title_en": "Sculpting Living Stone: AI-Designed Proteins Cage and Guide Calcium Phosphate into Bone-Like Crystals",
       "cover_url": "data/images/science/science-2026-12-24-02-cover.jpg"
+    },
+    {
+      "id": "science-2026-12-24-03",
+      "journal": "Science",
+      "date": "2026-12-24",
+      "path": "articles/2026/12/science-2026-12-24-03.json",
+      "title_zh": "噬菌體的致命陷阱：細菌如何將宿主DNA碎片化為警報，組裝免疫長絲斷絕病毒生機",
+      "title_en": "When Host DNA Becomes an Immune Alarm: How Shredded Chromosomes Trigger Antiviral Filaments",
+      "cover_url": "data/images/science/science-2026-12-24-03-cover.jpg"
     },
     {
       "id": "science-2026-12-24",
@@ -83,6 +101,15 @@
       "cover_url": "data/images/nature/nature-2026-12-16-04-cover.jpg"
     },
     {
+      "id": "nature-2026-12-16-05",
+      "journal": "Nature",
+      "date": "2026-12-16",
+      "path": "articles/2026/12/nature-2026-12-16-05.json",
+      "title_zh": "綠色光環下的「碳轉移」：全球金屬回收鏈中被隱形的跨境碳排放",
+      "title_en": "The Blind Spot of the Circular Economy: How Global Metal Recycling Displaces Carbon Across Borders",
+      "cover_url": "data/images/nature/nature-2026-12-16-05-cover.jpg"
+    },
+    {
       "id": "nature-2026-12-16",
       "journal": "Nature",
       "date": "2026-12-16",
@@ -126,6 +153,15 @@
       "title_zh": "邊施壓邊通電的晶體「降魔術」：科學家攻克壓電與透光不可兼得的世紀難題",
       "title_en": "Squeezing Symmetry: How Mechanical Force Unlocks Transparent, Super-Piezoelectric Crystals",
       "cover_url": "data/images/science/science-2026-12-10-cover.jpg"
+    },
+    {
+      "id": "american-sociological-review-2026-12-09-02",
+      "journal": "American Sociological Review",
+      "date": "2026-12-09",
+      "path": "articles/2026/12/american-sociological-review-2026-12-09-02.json",
+      "title_zh": "當未來的氣候撞上統計的邊界：我們如何描摹明天？",
+      "title_en": "Mapping Tomorrow's Climate: The Fragile Art of Sociological Forecasting",
+      "cover_url": ""
     },
     {
       "id": "american-sociological-review-2026-12-09",
@@ -270,6 +306,15 @@
       "title_zh": "給免疫殺手戴上「分子手銬」：T細胞接合器會是自體免疫疾病的終極解藥嗎？",
       "title_en": "Handcuffing Rogue Cells: How T Cell Engagers Could Eclipse CAR-T in the Battle Against Autoimmunity",
       "cover_url": "data/images/science/science-2026-11-26-cover.jpg"
+    },
+    {
+      "id": "political-geography-2026-11-25",
+      "journal": "Political Geography",
+      "date": "2026-11-25",
+      "path": "articles/2026/11/political-geography-2026-11-25.json",
+      "title_zh": "綠色轉型的法律殖民：歐盟如何藉由自由貿易協定「預先鎖定」智利的能源未來？",
+      "title_en": "The Legal Capture of Green Transitions: How the EU Locks In Chile’s Energy Future",
+      "cover_url": "data/images/political-geography/political-geography-2026-11-25-cover.jpg"
     },
     {
       "id": "journal-of-development-economics-2026-11-24",
@@ -450,6 +495,15 @@
       "title_zh": "看透脊椎受壓的祕密：全新 X 光三維成像「TomoSAXS」，揭開椎間盤纖維的微觀力學玄機",
       "title_en": "How the Spine Holds Up: TomoSAXS Peers Inside Loaded Discs to Unravel Nanoscale Fiber Mechanics",
       "cover_url": "data/images/nature/nature-2026-11-04-cover.jpg"
+    },
+    {
+      "id": "cell-2026-11-02",
+      "journal": "Cell",
+      "date": "2026-11-02",
+      "path": "articles/2026/11/cell-2026-11-02.json",
+      "title_zh": "鎖定「不死殭屍細胞」的脂肪酸引信：DGLA 如何透過鐵死亡精準逆轉衰老？",
+      "title_en": "A Fatty Acid Trigger for Cellular Demise: How DGLA Unlocks Ferroptosis to Purge Senescent Cells",
+      "cover_url": "data/images/cell/cell-2026-11-02-cover.jpg"
     },
     {
       "id": "cell-2026-11-01-02",

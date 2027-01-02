@@ -1,0 +1,54 @@
+{
+  "id": "nature-2026-12-16-05",
+  "journal": "Nature",
+  "volume": "660",
+  "issue": "8145",
+  "date": "2026-12-16",
+  "coverImage": {
+    "url": "data/images/nature/nature-2026-12-16-05-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "綠色光環下的「碳轉移」：全球金屬回收鏈中被隱形的跨境碳排放",
+      "en": "The Blind Spot of the Circular Economy: How Global Metal Recycling Displaces Carbon Across Borders"
+    },
+    "summary": {
+      "zh": "【總結】金屬回收長期以來被奉為擺脫資源枯竭與高碳排的環保利器，但這項發表於頂級期刊《自然》（Nature）的研究揭露了一個系統性盲區：金屬二次生產雖然總碳排遠低於開採原生礦石，卻因深度依賴錯綜複雜的跨國供應鏈，引發了龐大且被忽視的「碳洩漏」（carbon leakage）。研究團隊構建 TRACE 模型追蹤全球 160 個地區，發現全球金屬回收每年產生約 11.7 億噸二氧化碳當量，其中高達 23.9% 至 40.8% 的碳排放並非發生在最終產出再生金屬的國家，而是被轉移至海外的上游環節。更驚人的是，在單位產量上，再生金屬的跨境碳洩漏強度普遍高於原生金屬。這項突破性發現提醒我們：若缺乏全球協同的供應鏈減碳機制，富裕國家的循環經濟繁榮，很可能只是將高碳排代價暗中外包給發展中經濟體的數字遊戲。\n\n【研究問題】長期以來，國際社會依循《巴黎協定》的「屬地原則」（territorial accounting）計算減碳責任，各國僅關注自己國境內的煙囪排放了多少溫室氣體。在這種視角下，歐美等後工業化國家大舉發展二次金屬冶煉，順理成章宣稱自己達成綠色循環目標。然而，過去的生命週期評估（LCA）大多假設廢料處理發生在國內，忽略了廢金屬的回收、分揀、高純度稀釋劑的熔煉以及跨洲航運早已高度全球化。這導致嚴重的地理錯配——享受「低碳循環金屬」美名的是終端生產國，承擔高污染初級加工與化石電力消耗的卻是提供原料的上游國家。此外，現行的「歐盟碳邊境調整機制」（CBAM）等政策完全將廢料與再生前驅物排除在定價邊界之外，造成制度漏洞，迫切需要跨國尺度的全鏈路核算。\n\n【研究方法】為精確還原這張隱密的跨國碳網，研究團隊研發了名為 TRACE（追蹤回收相關碳排放）的整合模型體系。首先，他們基於 GTAP-Power 構建出 GTAP-CE 全球多區域投入產出模型，細緻解構全球 160 個地區、99 個產業部門，首次在宏觀數據庫中將鋼鐵、鋁、銅及其他金屬拆分為「原生開採」、「廢料回收處理」與「二次再生生產」三大獨立部門。其次，針對金屬多數作為中間投入品（而非終端消費品）的特性，研究引入「假設抽取法」（HEM），追蹤金屬從搖籃到大門的全部跨國間接排放。最後，研究團隊進一步耦合動態可計算一般均衡模型 ENVISAGE，前瞻模擬至 2035 年的經濟結構、能源轉型與各國 NDC 目標，並交叉推演 3,500 種涵蓋製程優化、綠電替代、產品壽命延長及消費轉向的政策組合情境。\n\n【結果】研究發現，2017 年全球二次金屬生產共誘發 1,171.1 百萬噸二氧化碳當量，約為原生金屬排放量的四分之一。然而，從跨境碳洩漏強度來看，每生產一噸再生鋁、再生鋼鐵及其他金屬，其導致的海外碳洩漏竟比原生金屬分別高出 29.3%、11.0% 與 3.6%。歐洲是典型的碳淨輸入中心（如義大利再生鋼高度依賴印度的材料投入，瑞士其他金屬回收嚴重依賴非洲能源），而中國、印度、南非與智利等則扮演主要的碳淨輸出國，承擔了不成比例的環境包袱。動態預測顯示，若按現有趨勢，2035 年金屬回收碳洩漏將不減反增；但若能結合供應端製程提效、清潔能源供電、企業耐用設計與採購來源調整（FullBundle 情境），全球回收碳洩漏可顯著降低 62.0% 至 63.8%。這項成果強烈呼籲政策制定者必須將再生材料納入碳邊境機制，讓循環經濟真正兼顧資源效率與全球氣候正義。",
+      "en": "**Summary:** Metal recycling has long been hailed as the silver bullet of the circular economy, capable of untethering industrial demand from virgin resource depletion while minimizing direct greenhouse gas emissions. However, a landmark study published in *Nature* reveals a profound systemic paradox: because modern recycling relies on intricate, hyper-globalized supply chains, it generates vast and historically neglected \"carbon leakage\" by displacing residual emissions across national borders. Using the newly developed TRACE modeling framework across 160 regions, researchers discovered that secondary metal production accounted for 1,171.1 Mt CO2-eq in 2017, with 23.9% to 40.8% of these emissions occurring outside the countries where final recycling is completed. On a per-tonne basis, carbon leakage from recycling actually outstrips that of primary production across most metals. This insight fundamentally reframes circularity: unless international supply networks are systematically decarbonized, recycling may simply shift territorial mitigation burdens to developing economies under the guise of green progress.\n\n**Problem:** Current international climate frameworks—most notably Nationally Determined Contributions (NDCs) under the Paris Agreement—are structured around territorial emission inventories, which measure emissions physically released within a nation's borders. Under this regime, developed regions claim credit for low-carbon, circular commodities while externalizing the carbon-intensive upstream activities required to make scrap usable. Standard life-cycle assessments (LCAs) have historically compounded this blind spot by assuming domestic recycling loops, obscuring the reality that scrap collection, sortation, residual dilution, and energy-intensive preparation are dispersed worldwide. Consequently, advanced post-industrial hubs import scrap-based value while relying on fossil-heavy industrial grids abroad. Furthermore, regulatory tools like the European Union's Carbon Border Adjustment Mechanism (CBAM) systematically omit scrap and secondary precursors from their pricing boundaries, creating a hazardous policy vacuum that misaligns climate accountability.\n\n**Approach:** To bring these transnational flows into focus, the authors built TRACE (Tracing Recycling-Associated Carbon Emissions), an integrated modeling architecture consisting of four specialized modules. First, they developed GTAP-CE, an expanded multi-region input-output (MRIO) dataset spanning 160 regions and 99 sectors that explicitly disaggregates scrap-based secondary production, virgin primary production, and scrap recovery for four metal groups: iron/steel, aluminium, copper, and other metals. Second, because metals flow primarily into intermediate industrial processes rather than final household demand, they implemented the Hypothetical Extraction Method (HEM) to trace cradle-to-gate embodied carbon without distortion. Finally, the authors calibrated ENVISAGE, a recursive dynamic computable general equilibrium model, simulating macroeconomic, demographic, and NDC policy trajectories to 2035 across 3,500 unique policy pathways that explore supply-side technology shifts, supplier re-sourcing, and demand-side behavioral modifications.\n\n**Results:** The findings demonstrate that while secondary production produces far lower total emissions than primary routes (1,171.1 vs. 4,574.4 Mt CO2-eq), its geographical displacement is far more acute. On a per-tonne basis, secondary aluminium, iron and steel, and other metals generate 29.3%, 11.0%, and 3.6% more leakage emissions than their primary counterparts. European nations act as dominant net emission importers (for example, 15.4% of Italy's net imported emissions for recycled steel originate in India's material sector, while Switzerland and the UK draw heavily on African energy grids). Conversely, emerging economies like China, India, Chile, and South Africa are major net carbon exporters. Under business-as-usual, leakage will rise across most metals by 2035. However, coordinated interventions uniting supply-side process efficiency and clean power with demand-side material efficiency and product lifetime extension (the FullBundle scenario) can slash recycling-related carbon leakage by 62.0% to 63.8%. The authors urge policymakers to extend carbon border adjustments to secondary supply chains, ensuring that circularity delivers genuine global decarbonization rather than mere geographical displacement."
+    },
+    "keyArticle": {
+      "title": "Neglected carbon leakage across global metal recycling supply chains",
+      "authors": [
+        "Quanzhi Xia",
+        "Maksym G. Chepeliev",
+        "Xin Sun",
+        "Peng Wang",
+        "Shijun Ma",
+        "Heran Zheng",
+        "Dabo Guan",
+        "Jing Meng"
+      ],
+      "doi": "10.1038/s41586-026-11371-0",
+      "pages": "752-759"
+    },
+    "images": [
+      {
+        "url": "data/images/nature/nature-2026-12-16-05-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1038/s41586-026-11371-0",
+      "doi": "https://doi.org/10.1038/s41586-026-11371-0"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2027-01-02T00:39:19.476267+00:00",
+    "source": "openalex"
+  }
+}

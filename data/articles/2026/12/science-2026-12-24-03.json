@@ -1,0 +1,60 @@
+{
+  "id": "science-2026-12-24-03",
+  "journal": "Science",
+  "volume": "394",
+  "issue": "6831",
+  "date": "2026-12-24",
+  "coverImage": {
+    "url": "data/images/science/science-2026-12-24-03-cover.jpg",
+    "credit": ""
+  },
+  "coverStory": {
+    "title": {
+      "zh": "噬菌體的致命陷阱：細菌如何將宿主DNA碎片化為警報，組裝免疫長絲斷絕病毒生機",
+      "en": "When Host DNA Becomes an Immune Alarm: How Shredded Chromosomes Trigger Antiviral Filaments"
+    },
+    "summary": {
+      "zh": "【總結】在微生物與噬菌體的演化軍備競賽中，細菌演化出了驚人精巧的分子陷阱。這項發表於《科學》（Science）期刊的研究揭示了一種由 PUA 結構域、Calcineurin-CE 磷酸酯酶與 HAD 磷酸酶組成的三元防禦系統（PUA-Cal-HAD）。當噬菌體侵入宿主並大肆降解宿主基因組以掠奪原料時，原本帶有表觀遺傳標記（Dam 甲基化）的細菌染色體碎片會釋放出修飾核苷酸 $m^6$-dAMP。這個特殊的代謝碎屑精準扮演了「危險信號」：它與 PUA 結構域結合，誘導處於自抑制狀態的六聚體複合物快速組裝成超大尺度的螺旋狀免疫長絲。活化的長絲化身為高通量的核苷酸黑洞，藉由雙酶串聯反應抽乾細胞內的脫氧核糖核苷三磷酸（dNTP），透過焦土作戰式的流產感染（abortive infection）將病毒的複製徹底扼殺在搖籃中。\n\n【研究問題】細菌免疫系統面臨的核心挑戰之一，是如何精準識別入侵威脅，而不誤傷正常的細胞生理代謝。近年生物資訊學預測出大量候選抗病毒基因座，但許多系統感知病毒的「扳機」（danger signal）究竟是什麼，學界依然知之甚少。以往研究多認為細菌只能被動偵測外源 DNA 斷裂或病毒特有蛋白；然而，噬菌體在感染初期會派遣核酸酶全面摧毀細菌染色體以回收核苷酸，宿主能否反過來利用自體表觀基因組被瓦解的信號來發起反擊？此外，新穎的 Calcineurin-CE 與 HAD 磷酸酶如何協同摧毀代謝物，也是長期未解的分子謎題。\n\n【研究方法】研究團隊以大腸桿菌 ECOR28 株系的 PUA-Cal-HAD 模組為對象，整合了結構生物學、代謝體學與噬菌體遺傳學展開跨尺度研究。他們利用冷凍電鏡（cryo-EM）解析了 PUA-Cal 在基態六聚體與活化長絲態的結構（解析度達到 3.04 Å），釐清構形轉變的細節；為尋找活化扳機，團隊篩選了能夠突破防禦的 T2 噬菌體逃逸突變株並進行全基因組測序，鎖定噬菌體早期的宿主 DNA 降解酶基因 *denA*。隨後，研究人員結合 Dam 甲基化缺陷菌株與液相層析串聯質譜（LC-MS），在體內與體外定量分析核苷酸的代謝流，並藉由 AlphaFold 3 與生化交聯鑑定 HAD 與 Calcineurin 的互作界面與級聯水解機制。\n\n【結果】研究發現，噬菌體內切酶 DenA 降解宿主 Dam 甲基化 DNA 所產生的 $m^6$-dAMP，是觸發該防禦系統的專一性配體。$m^6$-dAMP 嵌入 PUA 結構域的芳香族口袋後，引發 Trp38 側鏈旋轉約 40° 並鎖定柔性連接環，促使雜亂取向的 PUA-Cal 六聚體迅速轉變為均一構形，頭尾相連聚合成延伸的微米級長絲。長絲組裝解除了催化自抑制，啟動致命的雙酶水解級聯：外圍的 HAD 磷酸酶首先切除 dNTP 的 $\\gamma$ 磷酸生成 dNDP，隨後內部的 Calcineurin-CE 將 dNDP 切割為 dNMP，導致細胞內 dNTP 池在感染 15 分鐘內暴跌 4 至 20 倍。噬菌體因徹底斷絕複製原料而無法組裝，宿主則以單細胞休眠或死亡保全了整個菌群。研究同時發現噬菌體演化出了多種 DNA 模擬蛋白來阻斷長絲聚合，證明這一以表觀基因組碎片為觸發器的長絲免疫機制是原核生物界廣泛存在的防禦典範。",
+      "en": "**Summary:** In the relentless evolutionary conflict between bacteria and their viral predators, microbes deploy intricate molecular tripwires to sense infection. This study reveals a sophisticated bacterial immune mechanism mediated by a tripartite PUA-Calcineurin-CE-HAD module from *Escherichia coli*. When phages degrade the host genome to scavenge replication blocks, the breakdown of Dam-methylated host DNA liberates $N^6$-methyl-deoxyadenosine monophosphate ($m^6$-dAMP). Sensing this methylome-derived fragment converts autoinhibited PUA-Cal hexamers into high-order helical filaments. The resulting immune suprastructure acts as a catalytic sink, orchestrating a two-enzyme cascade that rapidly starves the cell of essential deoxyribonucleotide triphosphates (dNTPs) and enforces abortive infection to halt the viral epidemic.\n\n**Problem:** A foundational dilemma in biological defense is distinguishing pathogenic intrusion from harmless cellular turnover. While computational mining has uncovered diverse anti-phage defense systems harboring Calcineurin-conflict effector (CE) and haloacid dehalogenase (HAD) domains, the definitive danger signals that switch these machineries from latency to cytotoxicity have remained elusive. It was unclear whether bacteria could exploit their own epigenetic signatures as immune beacons, and precisely how these phosphoesterase effectors coordinate metabolically to arrest phage proliferation without relying on direct nucleic acid targeting.\n\n**Approach:** The authors investigated the PUA-Cal-HAD system from *E. coli* ECOR28 using an integrated structural, genetic, and metabolomic pipeline. They used cryo-electron microscopy (cryo-EM) to determine structures of PUA-Cal in both resting hexameric states and active helical filaments at 3.04-Å resolution. Whole-genome sequencing of phage T2 escape mutants identified viral endonuclease II (*denA*) as the genetic determinant required for activation. Liquid chromatography–mass spectrometry (LC-MS) tracked cellular nucleotide flux during phage challenge and confirmed the enzymatic roles of HAD and Calcineurin-CE in reconstituted in vitro assays across varied methylated substrates.\n\n**Results:** Phage-mediated host chromosome destruction generates free $m^6$-dAMP, which specifically docks into the deeply recessed aromatic pocket of the PUA domain. Ligand binding prompts a 40° rotation of Trp38, stabilizing the flexible interdomain linker and driving preassembled PUA-Cal hexamers—decorated with six peripheral HAD phosphatases—to polymerize into extensive, regular filaments. Once polymerised, the assembly unleashes a sequential enzymatic pipeline: HAD removes the terminal $\\gamma$-phosphate from dNTPs to yield dNDPs, after which Calcineurin-CE cleaves the $\\alpha$-$\\beta$ phosphoanhydride bond to generate dNMPs. This coordinated depletion collapses cellular dNTP pools by 4- to 20-fold within 15 minutes of infection, arresting viral DNA replication at the expense of host viability. Furthermore, the identification of phage DNA-mimic proteins that directly inhibit filament formation underscores a conserved cross-kingdom paradigm where higher-order supramolecular assembly drives antiviral metabolic starvation."
+    },
+    "keyArticle": {
+      "title": "Methylome-derived m 6 -dAMP triggers nucleotide-depleting PUA-Cal+HAD filaments for phage defense",
+      "authors": [
+        "Zhiying Zhang",
+        "Yi Wu",
+        "Yan‐Jiun Lee",
+        "Gianlucca Gonçalves Nicastro",
+        "Arpita Chakravarti",
+        "Hui Fang",
+        "D. Taverner",
+        "Chengliang Liu",
+        "James Andy Milton",
+        "Matthew J. Cooper",
+        "Peter Weigele",
+        "L. Aravind",
+        "Dinshaw J. Patel",
+        "Franklin L. Nóbrega"
+      ],
+      "doi": "10.1126/science.aeg3532",
+      "pages": "eaeg3532"
+    },
+    "images": [
+      {
+        "url": "data/images/science/science-2026-12-24-03-cover.jpg",
+        "caption": {
+          "zh": "",
+          "en": ""
+        }
+      }
+    ],
+    "links": {
+      "official": "https://doi.org/10.1126/science.aeg3532",
+      "doi": "https://doi.org/10.1126/science.aeg3532"
+    }
+  },
+  "_meta": {
+    "summary_mode": "full-text",
+    "created_at": "2027-01-02T00:32:59.017399+00:00",
+    "source": "openalex"
+  }
+}
